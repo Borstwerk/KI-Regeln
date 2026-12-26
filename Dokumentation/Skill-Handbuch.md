@@ -95,6 +95,7 @@ Der optionale Index ersetzt keinen Router-Read und ist keine Voraussetzung für 
 | „Entwickle, kritisiere oder überarbeite ein Logo / Brand Mark.“ | Bildarbeit → `logo-design` |
 | „Baue oder prüfe diese Website.“ | Webentwicklung |
 | „Finde die Ursache dieses Fehlers.“ | Programmieren / Diagnose, je nach System weitere Fachdomänen |
+| „Räum diesen gewachsenen Code auf, er soll danach dasselbe tun.“ / „Wie steht es um unsere Codequalität?“ | Programmieren → `refactoring` |
 | „Was steckt in dieser kompilierten EXE/DLL ohne Quellcode?“ | Reverse Engineering und Binäranalyse → `binary-triage` für unbekannten Typ, `binary-analysis` für konkrete Verhaltensfragen |
 | „Dokumentiere diese Datenbanktabelle.“ | Dokumentationserstellung + Datenbanken |
 | „Mach diese komplexe Erklärung, Entscheidung oder Review auf einen Blick erfassbar.“ | Dokumentationserstellung → `visual-answer` |

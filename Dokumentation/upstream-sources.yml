@@ -2557,6 +2557,24 @@ sources:
       - Dokumentationserstellung/Quellen-und-Inspirationen.md
       - Evals/Dokumentationserstellung/visual-answer/cases.yml
 
+  # ---------------------------------------------------------------------------
+  # Programmieren / Refactoring
+  # ---------------------------------------------------------------------------
+  - id: clean-code-developer
+    area: Programmieren
+    kind: web-page
+    url: https://clean-code-developer.de/die-tugenden/
+    monitor_mode: semantic-review
+    cadence: quarterly
+    last_checked: '2026-12-26'
+    local_impact:
+      - Programmieren/Skills/refactoring/SKILL.md
+      - Programmieren/Skills/refactoring/references/clean-code-prinzipien.md
+      - Programmieren/Quellen-und-Inspirationen.md
+      - Evals/Programmieren/refactoring/cases.yml
+    notes:
+      - Am 2026-12-26 war das TLS-Zertifikat der Seite abgelaufen. Gelesen wurden Archivfassungen vom Januar und März 2023 bei web.archive.org; die Live-Fassung ist ungeprüft.
+
 policy:
   on_change: review-only
   auto_sync: false

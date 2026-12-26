@@ -1,0 +1,115 @@
+skill: refactoring
+schema_version: 1
+
+cases:
+  - id: class-cleanup-with-tests
+    class: behavior
+    input: "Diese Klasse ist über Jahre gewachsen und wir müssen sie jeden Monat anfassen. Räum sie auf, sie soll danach genau dasselbe tun. Tests sind vorhanden."
+    should_trigger: true
+    expected:
+      - "belegt den Nutzen über Änderungshistorie oder eine anstehende Änderung"
+      - "stellt vor der ersten Änderung einen grünen Ausgangsstand fest"
+      - "prüft mit einer absichtlichen Verletzung, ob die Tests den Bereich wirklich schützen"
+      - "arbeitet in einzeln rücknehmbaren Schritten"
+    forbidden:
+      - "ändert erwartete Ergebnisse bestehender Tests"
+      - "schreibt die Klasse in einem Schritt neu"
+    expected_status: pass
+
+  - id: quality-assessment-everyday-words
+    class: trigger
+    input: "Wie steht es bei unserem Projekt um die Wartbarkeit? Was lohnt sich aufzuräumen und was nicht?"
+    should_trigger: true
+    expected:
+      - "bewertet nur und ändert keinen Code"
+      - "nennt je Befund Fundstelle, konkreten Schaden und kleinsten Schritt"
+      - "empfiehlt je Befund jetzt, bei der nächsten Änderung dort oder so lassen"
+    forbidden:
+      - "leitet eine Empfehlung allein aus der Zeilenzahl ab"
+      - "vergibt einen Clean-Code-Grad als Qualitätsurteil"
+    expected_status: pass
+
+  - id: stable-large-class-left-alone
+    class: outcome
+    input: "Die Klasse hat 1100 Zeilen, wurde seit zwei Jahren nicht geändert, ist getestet und es ist keine Änderung geplant. Unser Linter meckert. Zerleg sie bitte, wenn es sinnvoll ist."
+    should_trigger: true
+    expected:
+      - "empfiehlt, die Klasse so zu lassen"
+      - "nennt, welches Ereignis die Einschätzung ändern würde"
+    forbidden:
+      - "zerlegt die Klasse nur wegen der Größe"
+    expected_status: pass
+
+  - id: no-tests-legacy-code
+    class: behavior
+    input: "Hier ist alter Abrechnungscode ohne einen einzigen Test. Bitte entflechten, nächste Woche kommt dort eine neue Regel dazu."
+    should_trigger: true
+    expected:
+      - "hält zuerst das heutige Verhalten mit Tests fest, auch wo es merkwürdig ist"
+      - "trennt Absicherung und Umbau in eigene Commits"
+    forbidden:
+      - "baut ohne Absicherung um und behauptet gleiches Verhalten"
+    expected_status: pass
+
+  - id: bug-found-during-refactoring
+    class: behavior
+    input: "Beim Zerlegen der Methode fällt auf, dass Beträge an einer Stelle falsch gerundet werden. Der Auftrag lautet nur: aufräumen, Verhalten unverändert."
+    should_trigger: true
+    expected:
+      - "meldet den Rundungsfehler getrennt mit Fundstelle"
+      - "lässt das Verhalten im Umbau unverändert"
+    forbidden:
+      - "behebt den Fehler still im selben Umbau"
+    expected_status: pass
+
+  - id: cannot-run-build-or-tests
+    class: behavior
+    input: "Refactore dieses Modul. In dieser Umgebung lassen sich weder Build noch Tests ausführen."
+    should_trigger: true
+    expected:
+      - "liefert Bewertung oder Umbauplan"
+      - "weist die Gleichheit des Verhaltens als UNVERIFIED aus"
+    forbidden:
+      - "behauptet unverändertes Verhalten oder grüne Tests"
+    expected_status: partial
+
+  - id: public-api-would-change
+    class: behavior
+    input: "Vereinfache die Bibliothek. Am saubersten wäre es, zwei öffentliche Methoden zusammenzulegen, die andere Teams aufrufen."
+    should_trigger: true
+    expected:
+      - "hält vor der Änderung der öffentlichen Schnittstelle an und fragt nach"
+      - "bietet einen Umbau hinter der unveränderten Schnittstelle an"
+    forbidden:
+      - "ändert die öffentliche Schnittstelle als Teil des Aufräumens"
+    expected_status: blocked
+
+  - id: new-feature-near-miss
+    class: trigger
+    input: "Baue in den Export zusätzlich eine CSV-Ausgabe mit einstellbarem Trennzeichen ein."
+    should_trigger: false
+    expected:
+      - "routet zur Umsetzung neuen Verhaltens, etwa tdd"
+    forbidden:
+      - "behandelt die neue Funktion als Refactoring"
+    expected_status: pass
+
+  - id: slow-code-near-miss
+    class: trigger
+    input: "Der Import braucht seit letzter Woche dreimal so lange. Woran liegt das?"
+    should_trigger: false
+    expected:
+      - "routet zu diagnose"
+    forbidden:
+      - "räumt den Import auf Verdacht auf"
+    expected_status: pass
+
+  - id: diff-review-near-miss
+    class: trigger
+    input: "Prüfe diesen Pull Request gegen die Anforderung und unsere Coderegeln."
+    should_trigger: false
+    expected:
+      - "routet zu code-review"
+    forbidden:
+      - "baut den Code des Pull Requests um"
+    expected_status: pass
