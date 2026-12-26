@@ -36,6 +36,28 @@ Lokale Auswirkungen:
 
 Die vier konkreten Skill-Dateien werden deshalb im zentralen Upstream-Register per Blob-SHA überwacht.
 
+## Clean Code Developer
+
+Quelle:
+
+`https://clean-code-developer.de/` – Wertesystem, Tugenden und Grade
+
+Nützliche Konzepte:
+
+- Prinzipien und Praktiken getrennt betrachten;
+- Wandelbarkeit, Korrektheit, Produktionseffizienz und kontinuierliche Verbesserung als gemeinsame Werte;
+- Ablauf und eigentliche Arbeit in Methoden trennen (IOSP).
+
+Bewusst nicht übernommen:
+
+- die Grade als Reihenfolge oder Qualitätsurteil für ein Projekt; sie beschreiben einen Lernweg für Menschen;
+- die Pfadfinderregel ohne Umfangsgrenze, weil Agenten damit unprüfbar große Änderungen erzeugen;
+- Praktiken, die andere Skills oder der Entwicklungsprozess bereits regeln.
+
+Lokale Auswirkungen: `Skills/refactoring/SKILL.md` und `Skills/refactoring/references/clean-code-prinzipien.md`.
+
+Übernommen sind Begriffe und Ideen, keine Texte. Auf den gelesenen Seiten war keine Lizenzangabe erkennbar. Weil das Zertifikat der Seite am 26.12.2026 abgelaufen war, wurden Archivfassungen von Anfang 2023 gelesen.
+
 ## AI Hero – Skill-Katalog
 
 Quelle:

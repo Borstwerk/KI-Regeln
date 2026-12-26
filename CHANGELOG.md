@@ -6,6 +6,13 @@ Die Versionierung ist datumsbasiert. Eine Version beschreibt einen bewusst nutzb
 
 ## Unreleased
 
+### Programmieren: Skill `refactoring` (26.12.2026)
+
+- neuer Skill [`refactoring`](Programmieren/Skills/refactoring/SKILL.md): bestehenden Code bewerten und bei unverändertem Verhalten überarbeiten. Bisher deckten `tdd`, `diagnose` und `code-review` nur neue Umsetzung, Fehlersuche und Diffs ab;
+- [Referenz](Programmieren/Skills/refactoring/references/clean-code-prinzipien.md) mit Clean-Code-Prinzipien als Suchfragen samt Gegenanzeigen, Begriffe nach Clean Code Developer, Texte eigenständig;
+- Evalpack mit zehn Fällen, darunter drei Near-Misses. **Definiert, nicht als Behavioral Evals ausgeführt**; Start als `experimental`;
+- Bestandszahlen in Skill-Katalog und Regelsuche auf 156 Skills nachgeführt. Der Skill-Katalog stand noch auf 154.
+
 ### PT-01 – Ponytail: überprüfbare Minimalismus-/Review-Piloten (27.10.2026)
 
 - [Ponytail-Vorprüfung](Dokumentation/Reviews/Ponytail-2026-10-27.md):

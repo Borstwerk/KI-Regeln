@@ -14,15 +14,15 @@ Der Skill-Katalog beantwortet zusätzlich:
 
 ## Aktueller Bestand
 
-Der Katalog enthält aktuell 154 zentrale Skills:
+Der Katalog enthält aktuell 156 zentrale Skills:
 
-- Arbeitsweisen: 3;
+- Arbeitsweisen: 4;
 - Agentenarbeit: 8;
 - Schreiben: 6;
 - Storyentwicklung und Fiktion: 5;
 - Finanzen: 9;
 - Bildarbeit: 5;
-- Programmieren: 4;
+- Programmieren: 5;
 - Reverse Engineering und Binäranalyse: 2;
 - Webentwicklung: 11;
 - Recherche: 7;
@@ -144,7 +144,9 @@ Der vertiefte Anthropic-Finance-Upstream-Audit ergänzt drei weitere Finance-Ski
 
 Der Inhaltsprovenienz-/Metadatenhygiene-Hardening-Lauf ergänzt im Bereich Sicherheit zwei neue Skills – `inhaltsprovenienz-review` und `metadaten-hygiene` – jeweils als `experimental` mit `partial` Evalabdeckung. Dafür sind zwei Evalpacks mit jeweils sechs Startfällen definiert, insgesamt 12. Diese Fälle sind **definiert, aber nicht als Behavioral Evals ausgeführt oder bestanden**. Detector-Evasion, Watermark-Stealing und die Verschleierung verpflichtender Provenienz oder Disclosure bleiben ausdrücklich außerhalb des lokalen Produktziels.
 
-Aktueller Gesamtstand: 154 Skills, davon 133× `partial` und 21× `none`, 0× `core`/`broad`; 133 Skill-Evalpacks. Die genaue Zahl definierter Cases wird durch die jeweiligen Evaldateien bestimmt und ist kein Qualitätsnachweis.
+Der Bereich Programmieren erhält den Skill `refactoring` als `experimental` mit `partial` Evalabdeckung und zehn definierten Fällen. Diese Fälle sind **definiert, aber nicht als Behavioral Evals ausgeführt oder bestanden**.
+
+Aktueller Gesamtstand: 156 Skills, davon 135× `partial` und 21× `none`, 0× `core`/`broad`; 135 Skill-Evalpacks. Die genaue Zahl definierter Cases wird durch die jeweiligen Evaldateien bestimmt und ist kein Qualitätsnachweis.
 
 ## Hardening Phase 2 – Eval Coverage
 

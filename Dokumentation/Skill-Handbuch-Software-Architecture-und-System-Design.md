@@ -75,7 +75,7 @@ Er prüft Drivers, Kontext, Grenzen, State, Flows, Trade-offs, Pattern-Fit, Tech
 | Deployment-/IaC-Mechanik | Infrastruktur und DevOps |
 | Teststrategie | Testing und QA |
 | Architekturentscheidung dauerhaft dokumentieren | `adr` |
-| Klassen-/Methoden-/Implementierungsqualität | Programmieren / `code-review` |
+| Klassen-/Methoden-/Implementierungsqualität | Programmieren / `code-review` für einen Diff, `refactoring` für bestehenden Code |
 
 ## Patterns sind keine Skills
 
