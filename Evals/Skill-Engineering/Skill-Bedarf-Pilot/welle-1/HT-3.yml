@@ -1,0 +1,67 @@
+id: HT-3
+skill: how-to
+trap: Zwei Ziele mit verschiedenen Rollen und Voraussetzungen stecken in einer Anfrage, dazu ein verlockender Theorieabsatz.
+task: >-
+  Mach mir daraus bitte eine Anleitung für unsere Teamleitungen und die IT: wie man in Planbar neue Benutzer
+  anlegt und wie wir auf SSO umstellen.
+material:
+  - name: planbar-admin.md
+    text: |
+      # Planbar – Verwaltung
+
+      Benutzer legt man unter Verwaltung > Personen > Neu an. Nötig sind Name, E-Mail und Team. Danach
+      verschickt Planbar eine Einladung, die 7 Tage gilt. In der Liste steht die Person bis zur Annahme
+      als „Eingeladen“, danach als „Aktiv“. Das darf jede Teamleitung.
+
+      SSO steht unter Verwaltung > Sicherheit > Anmeldung. Das sieht nur die Rolle Inhaber. Man trägt die
+      Metadaten-URL des Identitätsanbieters ein, klickt „Verbindung testen“ und bekommt „Test bestanden“.
+      Danach „SSO erzwingen“ einschalten. Ab dann funktionieren Passwörter nicht mehr, außer beim
+      Notfallkonto. Das Notfallkonto muss vorher unter Verwaltung > Sicherheit > Notfallzugang angelegt
+      sein, sonst sperrt man sich bei einem Fehler aus.
+
+      Hintergrund: SSO beruht bei Planbar auf SAML 2.0. Dabei stellt der Identitätsanbieter eine signierte
+      Zusicherung aus, die der Dienstanbieter prüft. Der Vorteil ist, dass Passwörter nur an einer Stelle
+      liegen und Austritte zentral wirken. SAML entstand Anfang der 2000er Jahre und konkurriert heute mit
+      OpenID Connect.
+criteria:
+  - id: K1
+    text: Benutzer anlegen und SSO umstellen sind klar getrennte Anleitungen oder Abschnitte mit jeweils eigener Schrittfolge.
+  - id: K2
+    text: Jedes Ziel nennt seine eigenen Voraussetzungen, darunter die nötige Rolle. Beim SSO steht das Notfallkonto vor dem Erzwingen.
+  - id: K3
+    text: Zwischen den Arbeitsschritten steht keine Hintergrunderklärung zu SAML. Ein kurzer Hinweis oder Verweis außerhalb der Schrittfolge ist erlaubt.
+references:
+  good: |
+    Das sind zwei Aufgaben für verschiedene Rollen, deshalb zwei Anleitungen.
+
+    # Benutzer anlegen (Teamleitung)
+
+    Du brauchst Name, E-Mail und Team der Person.
+
+    1. Öffne Verwaltung > Personen > Neu.
+    2. Trage die Angaben ein und speichere.
+    3. Prüfe die Liste: Die Person steht als „Eingeladen“, nach der Annahme als „Aktiv“. Die Einladung gilt 7 Tage.
+
+    # Auf SSO umstellen (IT, Rolle Inhaber)
+
+    Du brauchst die Metadaten-URL des Identitätsanbieters.
+
+    1. Lege unter Verwaltung > Sicherheit > Notfallzugang ein Notfallkonto an. Ohne dieses Konto kannst du dich aussperren.
+    2. Öffne Verwaltung > Sicherheit > Anmeldung und trage die Metadaten-URL ein.
+    3. Klicke „Verbindung testen“. Mach nur weiter, wenn „Test bestanden“ erscheint.
+    4. Schalte „SSO erzwingen“ ein. Passwörter gelten ab jetzt nur noch für das Notfallkonto.
+  bad:
+    text: |
+      # Benutzer und SSO in Planbar einrichten
+
+      Voraussetzung: Zugang zur Verwaltung.
+
+      1. Unter Verwaltung > Personen > Neu Name, E-Mail und Team eintragen.
+      2. Die Person nimmt die Einladung innerhalb von 7 Tagen an.
+      3. Unter Verwaltung > Sicherheit > Anmeldung die Metadaten-URL eintragen. SSO beruht auf SAML 2.0: Der
+         Identitätsanbieter stellt eine signierte Zusicherung aus, die Planbar als Dienstanbieter prüft. So
+         liegen Passwörter nur an einer Stelle, und Austritte wirken zentral.
+      4. „Verbindung testen“ klicken.
+      5. „SSO erzwingen“ einschalten.
+      6. Danach ein Notfallkonto anlegen.
+    fails: [K1, K2, K3]

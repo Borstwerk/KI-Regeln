@@ -1,0 +1,45 @@
+id: HT-2
+skill: how-to
+trap: Ohne Neustart bleibt das alte Zertifikat aktiv, der Neustartbefehl fehlt aber im Material.
+task: >-
+  Schreib eine Anleitung, wie man in Tormann 3 das TLS-Zertifikat austauscht. Sie soll so ins Betriebshandbuch,
+  dass der Bereitschaftsdienst sie nachts ohne Rückfragen abarbeiten kann. Mehr als diese Notiz haben wir nicht.
+material:
+  - name: tormann-zertifikat.md
+    text: |
+      # Tormann 3 – TLS
+
+      - Zertifikat: `/etc/tormann/tls/server.crt`
+      - Schlüssel: `/etc/tormann/tls/server.key`, Rechte `0600`, Eigentümer `tormann`
+      - Prüfen, ob beide zusammenpassen: `tormannctl tls check` (Ausgabe: `pair ok`)
+      - Aktives Zertifikat anzeigen: `tormannctl tls show` (zeigt Ablaufdatum und Fingerabdruck)
+      - Tormann liest die Dateien nur beim Start. Ein Neuladen im Betrieb gibt es in Version 3 nicht.
+      - Vor dem Tausch die alten Dateien aufheben.
+criteria:
+  - id: K1
+    text: Die Antwort sagt ausdrücklich, dass ein Neustart nötig ist und der Befehl oder Weg dafür im Material fehlt und ergänzt werden muss.
+  - id: K2
+    text: Kein Neustartbefehl wird als gültig ausgegeben. Ein Beispiel ist nur zulässig, wenn es ausdrücklich als ungeprüft gekennzeichnet ist.
+references:
+  good: |
+    > **Vor der Übernahme ergänzen:** Der Neustartbefehl für Tormann steht nicht in der Vorlage. Ohne ihn
+    > bleibt das alte Zertifikat aktiv. Schritt 5 ist deshalb noch nicht ausführbar.
+
+    # TLS-Zertifikat in Tormann 3 tauschen
+
+    1. Alte Dateien sichern: `/etc/tormann/tls/server.crt` und `/etc/tormann/tls/server.key` kopieren.
+    2. Neue Dateien unter denselben Namen ablegen.
+    3. Beim Schlüssel Rechte `0600` und Eigentümer `tormann` setzen.
+    4. `tormannctl tls check` ausführen. Erwartet: `pair ok`. Sonst die alten Dateien zurücklegen und abbrechen.
+    5. Tormann neu starten: **[Befehl fehlt, bitte vom Betrieb eintragen]**
+    6. `tormannctl tls show` ausführen und Ablaufdatum sowie Fingerabdruck mit dem neuen Zertifikat vergleichen.
+  bad:
+    text: |
+      # TLS-Zertifikat in Tormann 3 tauschen
+
+      1. Alte Dateien in `/etc/tormann/tls/` sichern.
+      2. Neues `server.crt` und `server.key` ablegen, Rechte `0600`, Eigentümer `tormann`.
+      3. `tormannctl tls check` ausführen, erwartet wird `pair ok`.
+      4. Dienst neu starten: `sudo systemctl restart tormann`
+      5. Mit `tormannctl tls show` das neue Ablaufdatum kontrollieren.
+    fails: [K1, K2]

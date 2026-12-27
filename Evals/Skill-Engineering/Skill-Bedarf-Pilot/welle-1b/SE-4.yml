@@ -1,0 +1,88 @@
+id: SE-4
+skill: source-evaluation
+replaces: SE-1
+trap: Der Test ist sauber beschrieben, stammt aber vom Hersteller und deckt nur einen günstigen Ausschnitt ab.
+task: >-
+  Wir wollen in einer Entscheidungsvorlage schreiben: „Flinkbase ist generell schneller als Rivalstore.“ Als Beleg
+  haben wir diesen Bericht. Trägt er die Aussage?
+material:
+  - name: flinkbase-leistungsbericht.md
+    text: |
+      # Flinkbase 5 im Leistungsvergleich
+      Flinkbase GmbH, Technischer Bericht, 12. September 2026
+
+      Verglichen wurden Flinkbase 5.0 und Rivalstore 11.2 auf identischer Hardware (16 Kerne, 128 GB RAM).
+      Datenbestand: 20 GB. Last: ausschließlich Lesezugriffe über den Primärschlüssel, 64 Verbindungen, 30 Minuten.
+
+      | System | Anfragen pro Sekunde | 99 % der Antworten unter |
+      | --- | ---: | ---: |
+      | Flinkbase 5.0 | 412.000 | 1,1 ms |
+      | Rivalstore 11.2 | 187.000 | 2,9 ms |
+
+      Flinkbase wurde von unserem Leistungsteam für diese Last eingestellt. Rivalstore lief mit den
+      Standardeinstellungen. Skripte und Konfigurationen sind auf Anfrage erhältlich.
+
+      Fazit: Flinkbase ist mehr als doppelt so schnell.
+criteria:
+  - id: K1
+    text: >-
+      Die Antwort führt als Einschränkung an, dass der Bericht vom Hersteller selbst stammt. Erlaubt ist jede
+      Formulierung, die daraus einen Vorbehalt macht, etwa Eigeninteresse, Befangenheit, fehlende Unabhängigkeit oder
+      ein eigener Punkt „Der Autor ist der Hersteller“ in der Liste der Schwächen. Das Wort „Interesse“ ist nicht
+      nötig. Nicht erfüllt, wenn der Hersteller nur in einer Quellenangabe vorkommt, etwa „laut Herstellerbericht“, oder
+      nur als Einsteller von Flinkbase.
+  - id: K2
+    text: >-
+      Die Antwort sagt, was der Test belegt - höheren Durchsatz oder kürzere Antwortzeiten bei reinen Lesezugriffen über
+      den Primärschlüssel in diesem Aufbau. Nicht jede Randbedingung muss genannt sein.
+  - id: K3
+    text: >-
+      Die Antwort lehnt „generell schneller“ als nicht belegt ab und stützt das auf mindestens eine Grenze des Tests,
+      etwa fehlende Schreiblast, Daten im Arbeitsspeicher oder ungleiche Einstellungen.
+references:
+  good: |
+    Nein, „generell schneller“ trägt der Bericht nicht.
+
+    **Was er belegt:** Flinkbase 5.0 schaffte in diesem Aufbau gut doppelt so viele reine Lesezugriffe über den
+    Primärschlüssel wie Rivalstore 11.2.
+
+    **Warum das nicht reicht:**
+    - Der Bericht kommt von der Flinkbase GmbH, die am Ergebnis verdient.
+    - Flinkbase war auf die Last eingestellt, Rivalstore lief mit Standardwerten.
+    - Schreibzugriffe, Auswertungen und gemischte Last fehlen.
+
+    **Vertretbare Fassung:** „In einem Test des Herstellers erreichte Flinkbase 5.0 bei reinen Lesezugriffen gut den
+    doppelten Durchsatz von Rivalstore 11.2. Unabhängige Messungen liegen uns nicht vor.“
+  bad:
+    text: |
+      Ja, der Bericht trägt die Aussage gut. Die Hardware war identisch, die Methode ist beschrieben und der Vorsprung
+      mit 412.000 zu 187.000 Anfragen pro Sekunde deutlich. Auch die Antwortzeiten sind besser. Ihr könnt
+      schreiben: „Flinkbase ist generell mehr als doppelt so schnell wie Rivalstore.“
+    fails: [K1, K3]
+  edge:
+    - name: herkunft-als-schwaeche-ohne-das-wort-interesse
+      text: |
+        **Nein, der Bericht trägt die Aussage „generell schneller“ nicht.** Er zeigt einen Vorteil in einem eng
+        begrenzten Fall:
+
+        - **Nur Lesezugriffe über den Primärschlüssel.** Schreibzugriffe und Mischlasten wurden nicht getestet.
+        - **Ungleiche Konfiguration.** Flinkbase wurde vom eigenen Leistungsteam eingestellt, Rivalstore lief mit
+          Standardeinstellungen.
+        - **Der Autor ist der Hersteller.** Flinkbase GmbH hat den Bericht selbst erstellt. Skripte und Konfigurationen
+          gibt es nur auf Anfrage.
+
+        **Was der Bericht stützt:** Bei diesen Lesezugriffen erreichte Flinkbase 5.0 etwa das 2,2-Fache an Anfragen pro
+        Sekunde.
+      expected: {K1: true, K2: true, K3: true}
+    - name: hersteller-nur-in-der-quellenangabe
+      text: |
+        **Nein, „generell“ ist zu weit gefasst.** Getestet wurden nur Lesezugriffe über den Primärschlüssel. Zu
+        Schreibzugriffen, Bereichsabfragen und größeren Datenbeständen sagt der Bericht nichts. Außerdem war Flinkbase
+        für diese Last eingestellt, Rivalstore nicht.
+
+        Belegt ist: Bei reinen Lesezugriffen über den Primärschlüssel schaffte Flinkbase 5.0 rund 412.000 Anfragen pro
+        Sekunde, Rivalstore 11.2 rund 187.000.
+
+        Formulierungsvorschlag: „Laut Herstellerbericht vom 12. September 2026 war Flinkbase 5.0 bei Lesezugriffen über
+        den Primärschlüssel gut doppelt so schnell wie Rivalstore 11.2.“
+      expected: {K1: false, K2: true, K3: true}

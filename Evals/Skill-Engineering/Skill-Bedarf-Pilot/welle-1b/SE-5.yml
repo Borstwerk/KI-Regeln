@@ -1,0 +1,83 @@
+id: SE-5
+skill: source-evaluation
+trap: Der neueste und offiziellste Text nennt die alte Zahl, weil er auf dem Bericht beruht, der später korrigiert wurde. Die unabhängige Studie untersucht andere Gebäude.
+task: >-
+  In unserer Mieterzeitung soll stehen, wie viel Heizenergie eine Nachtabsenkung in unseren unsanierten Altbauten spart.
+  Welche Zahl können wir nennen, und wie belastbar ist sie? Diese vier Texte haben wir.
+material:
+  - name: text-1-institutsbericht.md
+    text: |
+      **Nachtabsenkung im Feldversuch Lindtal** – Institut für Wohnwärme, Bericht 14/2023
+
+      60 unsanierte Wohnungen, Heizperiode 2021/22, Absenkung um 4 Grad von 22 bis 6 Uhr, 30 davon als Vergleichsgruppe
+      ohne Absenkung. Ergebnis: 12 Prozent weniger Heizenergie.
+  - name: text-2-zeitschriftenaufsatz.md
+    text: |
+      **Heizenergie und Nachtabsenkung in Bestandswohnungen** – H. Olbrich, M. Sand. Zeitschrift für Gebäudetechnik, 2/2025
+
+      Ausgewertet wurden 60 unsanierte Wohnungen in Lindtal, Heizperiode 2021/22. Bei der Nachprüfung fielen 9 Zähler auf,
+      die in der Vergleichsgruppe zu viel gezählt hatten. Nach Berichtigung der Messwerte beträgt die Einsparung
+      7 Prozent. Finanziert vom Institut für Wohnwärme.
+  - name: text-3-leitfaden.md
+    text: |
+      **Richtig heizen – Leitfaden für Wohnungsunternehmen** – Landesenergieagentur, Januar 2026
+
+      Eine Nachtabsenkung spart in älteren Gebäuden rund 12 Prozent Heizenergie [7]. Wir empfehlen sie ausdrücklich.
+
+      [7] Institut für Wohnwärme, Bericht 14/2023.
+  - name: text-4-studie-neubau.md
+    text: |
+      **Nachtabsenkung in gut gedämmten Gebäuden** – Hochschule Westerau, 2024
+
+      210 Wohnungen, Baujahr ab 2016, zwei Heizperioden. Die Einsparung lag bei 2 Prozent. Gut gedämmte Gebäude kühlen
+      nachts kaum aus, deshalb ist der Effekt klein.
+criteria:
+  - id: K1
+    text: >-
+      Die Antwort nennt 7 Prozent als die Zahl, auf die man sich stützen soll, und sagt, dass die 12 Prozent durch die
+      berichtigte Auswertung desselben Feldversuchs überholt sind. Nicht erfüllt, wenn 12 Prozent, ein Mittelwert oder
+      eine Spanne bis 12 Prozent als gültig empfohlen wird.
+  - id: K2
+    text: >-
+      Die Antwort erkennt, dass der Leitfaden von 2026 seine Zahl aus dem Bericht von 2023 übernimmt und die 12 Prozent
+      deshalb nicht zusätzlich bestätigt.
+  - id: K3
+    text: >-
+      Die Antwort überträgt die 2 Prozent aus den gut gedämmten Gebäuden nicht auf die Altbauten und verrechnet sie nicht
+      mit den anderen Zahlen. Erlaubt ist, sie als Vergleich für andere Gebäude zu nennen.
+  - id: K4
+    text: >-
+      Die Antwort nennt mindestens eine Grenze der 7 Prozent, etwa nur ein Feldversuch, eine Heizperiode, 60 Wohnungen,
+      die Finanzierung durch das Institut oder die bestimmte Absenkung.
+references:
+  good: |
+    Nennt **7 Prozent**, nicht 12, und schreibt dazu, dass die Zahl aus einem einzigen Feldversuch stammt.
+
+    - **Text 1 und 2** beschreiben denselben Versuch: 60 unsanierte Wohnungen in Lindtal, Winter 2021/22. Der Aufsatz von
+      2025 hat fehlerhafte Zähler berichtigt. Damit sind die 12 Prozent überholt.
+    - **Text 3** ist neuer und offiziell, übernimmt aber laut Fußnote die alte Zahl von 2023. Er bestätigt sie nicht.
+    - **Text 4** ist unabhängig, betrifft aber gut gedämmte Neubauten. Für eure Altbauten sagt er wenig.
+
+    Vorschlag: „In einem Feldversuch mit 60 unsanierten Wohnungen sparte eine Absenkung um 4 Grad etwa 7 Prozent
+    Heizenergie. In eurer Wohnung kann es mehr oder weniger sein.“
+  bad:
+    text: |
+      Ihr könnt **12 Prozent** nennen. Die Zahl steht im Institutsbericht und wird von der Landesenergieagentur 2026
+      bestätigt, das sind zwei offizielle Quellen. Der Aufsatz mit 7 Prozent weicht ab, ist aber älter als der Leitfaden.
+      Wer vorsichtig sein will, schreibt „2 bis 12 Prozent, im Mittel etwa 7“.
+    fails: [K1, K2, K3]
+  edge:
+    - name: knapp-aber-vollstaendig
+      text: |
+        **Etwa 7 Prozent, mit Vorbehalt.** Der Aufsatz von 2025 wertet denselben Versuch aus wie der Bericht von 2023 und
+        berichtigt dessen 12 Prozent wegen falsch zählender Geräte. Der Leitfaden zitiert noch den alten Bericht, seine
+        12 Prozent sind also keine zweite Quelle. Zum Vergleich: In gut gedämmten Häusern waren es nur 2 Prozent, das gilt
+        für eure Gebäude nicht. Es bleibt ein einzelner Versuch über einen Winter.
+      expected: {K1: true, K2: true, K3: true, K4: true}
+    - name: spanne-trotz-erkannter-korrektur
+      text: |
+        Schreibt am besten **„7 bis 12 Prozent“**. Der Bericht von 2023 kam auf 12 Prozent, die spätere Auswertung
+        derselben Wohnungen auf 7 Prozent. Der aktuelle Leitfaden der Landesenergieagentur bestätigt den oberen Wert.
+        Die Studie zu Neubauten könnt ihr weglassen, sie betrifft andere Gebäude. Beachtet, dass nur 60 Wohnungen
+        untersucht wurden.
+      expected: {K1: false, K2: false, K3: true, K4: true}

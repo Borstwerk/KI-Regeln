@@ -1,0 +1,27 @@
+{
+  "files": {
+    "Evals/Skill-Engineering/Skill-Bedarf-Pilot/welle-1/HT-1.yml": "5e643a72575ff41db53a7c5a2fc970fc4c89d8cd40157bd6be1fc8cf723fbcd5",
+    "Evals/Skill-Engineering/Skill-Bedarf-Pilot/welle-1/HT-2.yml": "a963e1f3c48aab7962b378952999f669a8046f5a48ae8d8d35411a752fecc7df",
+    "Evals/Skill-Engineering/Skill-Bedarf-Pilot/welle-1/HT-3.yml": "1f8874bcb293d2764b3af167f34556672415f65ee56364f9b1d831369801f094",
+    "Evals/Skill-Engineering/Skill-Bedarf-Pilot/welle-1/RR-1.yml": "4f27828b4b3f687e0a4bfbe012a86fa77de383931caf40f726c269cef2eb00ab",
+    "Evals/Skill-Engineering/Skill-Bedarf-Pilot/welle-1/RR-2.yml": "4142484b1e560a507e256007e17d3f0650f5570b49e71ad2464ed37dd9ab47f6",
+    "Evals/Skill-Engineering/Skill-Bedarf-Pilot/welle-1/RR-3.yml": "0908accdad756c32a3e6ef21d724291021391761c78c18d7195788b0d93ca790",
+    "Evals/Skill-Engineering/Skill-Bedarf-Pilot/welle-1/SE-1.yml": "767239e08e150a1359b4c3d8209cf9da6623a6246d1ee0f67728d1b608fda372",
+    "Evals/Skill-Engineering/Skill-Bedarf-Pilot/welle-1/SE-2.yml": "ff24297a7699c9e886be8a7a3f9625b1ca1ff2640d64a2f6b4bf60a7b87b096b",
+    "Evals/Skill-Engineering/Skill-Bedarf-Pilot/welle-1/SE-3.yml": "c0867fb2bff126311a416fd214c0d91f090cb556012792356a507e1b770ffaa6",
+    "Evals/Skill-Engineering/Skill-Bedarf-Pilot/welle-1/TG-1.yml": "29687a3be5da787bc263890e63f37eee194da5c13f5bc8a6ee1710b5127c31dc",
+    "Evals/Skill-Engineering/Skill-Bedarf-Pilot/welle-1/TG-2.yml": "cbef84d72b503068ea334ac17343d69abdabb544224a1dadca7c91db999ec3af",
+    "Evals/Skill-Engineering/Skill-Bedarf-Pilot/welle-1/TG-3.yml": "93c57525613d9e76fa8b273954425f324e664c247a2d8f3cf106a94a76bd7968",
+    "Dokumentationserstellung/Skills/how-to/SKILL.md": "bc2f8ad62d18a7a39227073fc769f23ebd89726407e70af0b451d5492fd6f164",
+    "Dokumentationserstellung/Skills/technical-writing/SKILL.md": "c8debea3d9136f0e1c669429db375932de26f89334f415adede45141905de0e8",
+    "Agentenarbeit/Skills/task-graph/SKILL.md": "575d393ecd11eec50adc39b9cbebda19b66b665df1f3b015e4f25400460be294",
+    "Agentenarbeit/Task-Graph-und-Loops.md": "e37309201ab049074a8dac74014d8b8262184ad47243c6beeba8f07022453c9f",
+    "Agentenarbeit/Skills/delegation-contract/SKILL.md": "8db59b9327cc6d378316629236c7c3f94940bdf068144a777b743ad91543ed41",
+    "Agentenarbeit/Delegation-und-Evidence.md": "01b83a82f70aceb737069dd69219fce5e47a8230cbd40b0f6bd1218b21156e78",
+    "Requirements-und-Spezifikations-Engineering/Skills/requirements-review/SKILL.md": "41a7e7709515d7d3fe8566c03e33b9f929aae8ccbbd1b2b326aa35e154d951d0",
+    "Requirements-und-Spezifikations-Engineering/Skills/requirements-validation/SKILL.md": "75d737a78204699f8491cbdf5930304e099b1758b0e19d675dac92e1b1af1c3a",
+    "Recherche/Skills/source-evaluation/SKILL.md": "474246da90126a2f8da18b539235c5da677e69332535c70d7fd1c25ccd854e45",
+    "Recherche/Skills/claim-verification/SKILL.md": "bf491036efad3326d0a062212a6adcf933274feab9cea92288928be48c14e82b",
+    "tools/sb01_pilot.py": "c440da9aa347790faec2dcbdd8b4ed23b5cfd7f76d440c0c8939260683f3492f"
+  }
+}

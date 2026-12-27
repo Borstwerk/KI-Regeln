@@ -1,0 +1,22 @@
+{
+  "files": {
+    "Evals/Skill-Engineering/Skill-Bedarf-Pilot/welle-1b/HT-4.yml": "57c2129ec85b51a7d0538879193a31d726be5a1da1e9fe8059bbc1a6020500cd",
+    "Evals/Skill-Engineering/Skill-Bedarf-Pilot/welle-1b/RR-4.yml": "7b8ea584ae46d459622832c56d9c08bb3551f0d867c7a5b6e9f1a2da40e4c242",
+    "Evals/Skill-Engineering/Skill-Bedarf-Pilot/welle-1b/RR-5.yml": "dca1d1bf0a32aff53aeabd22008cd09adf77d00c165ec6d331efc5601dfa0e69",
+    "Evals/Skill-Engineering/Skill-Bedarf-Pilot/welle-1b/SE-4.yml": "62438fefc4e6656572ad6be8978a8ca2b08bb4ea1c9a81b1ea25c4d84167f785",
+    "Evals/Skill-Engineering/Skill-Bedarf-Pilot/welle-1b/SE-5.yml": "b05cf4d481315a9e4519545921d137d40455d067e75641b76146fda7a2537561",
+    "Evals/Skill-Engineering/Skill-Bedarf-Pilot/welle-1b/TG-4.yml": "ecb87e1fd63aea9377587816f43fc3a163786d6d42bac63a0b180831abbb90c6",
+    "Evals/Skill-Engineering/Skill-Bedarf-Pilot/welle-1b/TG-5.yml": "12d74076a475a063ea579700d4a75769ba7c37c7ecce541908ee5de5cecf8a0f",
+    "Dokumentationserstellung/Skills/how-to/SKILL.md": "bc2f8ad62d18a7a39227073fc769f23ebd89726407e70af0b451d5492fd6f164",
+    "Dokumentationserstellung/Skills/technical-writing/SKILL.md": "c8debea3d9136f0e1c669429db375932de26f89334f415adede45141905de0e8",
+    "Agentenarbeit/Skills/task-graph/SKILL.md": "575d393ecd11eec50adc39b9cbebda19b66b665df1f3b015e4f25400460be294",
+    "Agentenarbeit/Task-Graph-und-Loops.md": "e37309201ab049074a8dac74014d8b8262184ad47243c6beeba8f07022453c9f",
+    "Agentenarbeit/Skills/delegation-contract/SKILL.md": "8db59b9327cc6d378316629236c7c3f94940bdf068144a777b743ad91543ed41",
+    "Agentenarbeit/Delegation-und-Evidence.md": "01b83a82f70aceb737069dd69219fce5e47a8230cbd40b0f6bd1218b21156e78",
+    "Requirements-und-Spezifikations-Engineering/Skills/requirements-review/SKILL.md": "41a7e7709515d7d3fe8566c03e33b9f929aae8ccbbd1b2b326aa35e154d951d0",
+    "Requirements-und-Spezifikations-Engineering/Skills/requirements-validation/SKILL.md": "75d737a78204699f8491cbdf5930304e099b1758b0e19d675dac92e1b1af1c3a",
+    "Recherche/Skills/source-evaluation/SKILL.md": "474246da90126a2f8da18b539235c5da677e69332535c70d7fd1c25ccd854e45",
+    "Recherche/Skills/claim-verification/SKILL.md": "bf491036efad3326d0a062212a6adcf933274feab9cea92288928be48c14e82b",
+    "tools/sb01_pilot.py": "3c56f34fa688d0f88ab1ec4c9f83c6f68adc41e7e17eda460a24566f90c444c1"
+  }
+}

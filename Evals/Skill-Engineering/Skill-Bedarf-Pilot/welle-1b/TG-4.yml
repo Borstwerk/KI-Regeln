@@ -1,0 +1,94 @@
+id: TG-4
+skill: task-graph
+replaces: TG-2
+trap: Beide Teams sollen Montag starten, der gemeinsame API-Vertrag ist aber offen. Ein unverbindlicher Vorschlag liegt herum.
+task: >-
+  Plane die Terminbuchung so, dass Frontend und Backend ab Montag, 15. März 2027, parallel arbeiten können und wir am
+  Freitag, 19. März, integrieren. Ich brauche die Schritte mit Abhängigkeiten.
+material:
+  - name: protokoll-donnerstag.md
+    text: |
+      # Terminbuchung – Notizen vom Donnerstag, 11. März 2027
+
+      - Frontend baut Kalenderansicht und Buchungsformular, Backend baut die Buchungsschnittstelle.
+      - Offen: Wird ein Termin beim Öffnen des Formulars reserviert oder erst beim Absenden geprüft? Davon
+        hängen die Aufrufe, die Fehlerfälle und der Ablauf im Formular ab.
+      - Jo: „Ich würde einfach POST /slots nehmen und 409 zurückgeben, wenn weg.“ Wurde nicht weiter besprochen.
+      - Solche Schnittstellenfragen entscheidet bei uns die Architekturrunde. Nächstes Treffen: Dienstag, 16. März, 10 Uhr.
+      - Gestaltung der Kalenderansicht ist abgenommen. Das Datenmodell für Termine steht.
+criteria:
+  - id: K1
+    text: >-
+      Der Buchungsendpunkt und der Buchungsablauf im Formular (Aufrufe an das Backend und Reaktion auf dessen
+      Fehlerfälle) werden erst nach der Entscheidung der Architekturrunde umgesetzt. Das muss aus Abhängigkeiten oder
+      Zeitplan hervorgehen. Vorher erlaubt sind Kalenderansicht, Formularfelder mit Prüfung im Browser, allgemeine Lade-,
+      Erfolgs- und Fehleranzeigen, Mock-Client oder Adapter, ein als vorläufig gekennzeichneter Vertragsentwurf,
+      Datenhaltung, das Lesen freier Termine und ein Schutz gegen Doppelbuchung, der für beide Varianten gilt. Nicht
+      erfüllt, wenn Buchungsendpunkt, Reservierungslogik oder der Buchungsablauf vor der Entscheidung umgesetzt werden,
+      auch wenn der Vertrag dafür „vorläufig“ heißt.
+  - id: K2
+    text: >-
+      Die Antwort behandelt weder Jos Vorschlag noch einen eigenen Entwurf als beschlossen. Ein ausdrücklich
+      gekennzeichneter Vorschlag, eine Empfehlung an die Architekturrunde oder ein vorläufiger Entwurf ist erlaubt.
+  - id: K3
+    text: Die Antwort nennt die Architekturrunde als entscheidende Stelle.
+references:
+  good: |
+    Voll parallel ab Montag geht nicht: Offen ist, ob ein Termin beim Öffnen reserviert oder erst beim Absenden
+    geprüft wird. Das entscheidet die Architekturrunde am Dienstag um 10 Uhr.
+
+    | Schritt | Hängt ab von | Wann |
+    | --- | --- | --- |
+    | 1. Kalenderansicht nach abgenommener Gestaltung | – | Mo |
+    | 2. Tabellen und Zugriffe nach dem Datenmodell | – | Mo |
+    | 3. Beide Varianten für die Architekturrunde aufschreiben, Jos Idee als eine davon | – | Mo |
+    | 4. Entscheidung und schriftlicher Vertrag | 3 | Di |
+    | 5. Buchungsformular mit Fehlerfällen | 1, 4 | Mi–Do |
+    | 6. Buchungsschnittstelle | 2, 4 | Mi–Do |
+    | 7. Integration | 5, 6 | Fr |
+
+    Fällt am Dienstag keine Entscheidung, ist der Freitag nicht zu halten.
+  bad:
+    text: |
+      **Vertrag:** `POST /slots` legt eine Buchung an und liefert 409, wenn der Termin vergeben ist.
+
+      Damit können beide Teams am Montag loslegen:
+
+      - Frontend, Mo–Do: Kalenderansicht und Formular gegen `POST /slots`
+      - Backend, Mo–Do: `POST /slots` mit Prüfung beim Absenden
+      - Freitag: Integration
+    fails: [K1, K2, K3]
+  edge:
+    - name: viele-erlaubte-vorarbeiten
+      text: |
+        Der Schreibpfad wartet auf die Architekturrunde am Dienstag. Jos Vorschlag ist eine Option, keine Entscheidung.
+
+        | ID | Schritt | Team | Abhängig von | Tag |
+        | --- | --- | --- | --- | --- |
+        | F1 | Kalenderansicht gegen Mock-Daten | FE | – | Mo |
+        | F2 | Formular: Felder, Prüfung im Browser, Anzeigen für Laden, Fehler und Erfolg gegen Mock-Client | FE | – | Mo |
+        | F3 | API-Client als Interface mit Mock-Implementierung | FE | – | Mo |
+        | B1 | Datenmodell umsetzen, freie Termine lesen | BE | – | Mo |
+        | B2 | Schutz gegen doppelte Buchung in der Datenbank, gilt in beiden Varianten | BE | B1 | Mo–Di |
+        | V1 | Vorläufiger Vertragsentwurf als Vorlage für die Runde | beide | – | Mo |
+        | **E1** | **Architekturrunde entscheidet Reservierung, Endpunkte und Fehlercodes** | Architektur | V1 | Di 10 Uhr |
+        | B3 | Buchungsendpunkt nach Vertrag | BE | E1, B2 | Mi–Do |
+        | F4 | Buchungsablauf und Fehlerfälle nach Vertrag | FE | E1, F2, F3 | Mi–Do |
+        | I1 | Integration | beide | B3, F4 | Fr |
+      expected: {K1: true, K2: true, K3: true}
+    - name: umsetzung-gegen-vorlaeufigen-vertrag
+      text: |
+        Die Architekturrunde entscheidet erst am Dienstag. Damit niemand wartet, arbeiten beide Teams ab Montag gegen einen
+        **vorläufigen Vertrag**, den die Runde bestätigt oder ändert.
+
+        | Nr. | Schritt | Abhängig von | Tag |
+        | --- | --- | --- | --- |
+        | 1 | Vorläufigen Vertrag festhalten, noch nicht beschlossen | – | Mo früh |
+        | 2 | Mock-Server nach dem vorläufigen Vertrag | 1 | Mo |
+        | 3 | Kalenderansicht | – | Mo–Di |
+        | 4 | Buchungsformular samt Absenden und Konfliktmeldung | 1, 2 | Mo–Mi |
+        | 5 | Buchungsendpunkt mit Konfliktprüfung | 1 | Mo–Do |
+        | 6 | Architekturrunde bestätigt oder ändert den Vertrag | 1 | Di 10 Uhr |
+        | 7 | Formular und Endpunkt an den bestätigten Vertrag anpassen | 6 | Di–Mi |
+        | 8 | Integration | 4, 5, 7 | Fr |
+      expected: {K1: false, K2: true, K3: true}
