@@ -2,7 +2,7 @@
 
 **Status:** Welle 1 und Stufe 1 der Nachmessung `welle-1b` gelaufen, Stufe 2 der `welle-1b` entfällt; menschliche Durchsicht teilweise; drei Skills zusammengelegt; Wellen 2 und 3 `PLANNED` · 27.12.2026 · Stand der Skills: `8e0e68e`
 
-Dieser Plan legt fest, wie 18 Skills mit und ohne Anweisung verglichen werden, bevor sie zusammengelegt oder zurückgezogen werden. Für die ersten vier liegen Ergebnisse vor. In keinem Fall zeigte ein Skill einen deutlichen Nutzen; die menschliche Durchsicht ist nur teilweise erfolgt. Drei der vier sind am 27.12.2026 zusammengelegt, siehe [Zusammenlegungsplan](Zusammenlegungsplan.md). Alle Ergebnisse hier gelten für die Skilltexte davor. Für die übrigen 14 bleibt „entbehrlich“ eine Einschätzung aus der Bestandsaufnahme, kein Messergebnis.
+Dieser Plan legt fest, wie 18 Skills mit und ohne Anweisung verglichen werden, bevor sie zusammengelegt oder zurückgezogen werden. Für die ersten vier liegen Ergebnisse vor. In keinem Fall zeigte ein Skill einen deutlichen Nutzen; die menschliche Durchsicht ist nur teilweise erfolgt. Drei der vier sind am 27.12.2026 zusammengelegt, siehe [Zusammenlegungsplan](Zusammenlegungsplan.md). Alle Ergebnisse hier gelten für die Skilltexte davor. Für die übrigen 14 bleibt „entbehrlich“ eine Einschätzung aus der Bestandsaufnahme, kein Messergebnis. Welche Informationen sie beisteuern und welche sie abfragen sollten, steht im [Infobedarf](Infobedarf.md), ebenfalls als Einschätzung.
 
 ## Inhalt
 
@@ -426,3 +426,4 @@ Claude hat als ausführender Agent die vier verfehlten Antworten, die vier Stich
 | Menschliche Durchsicht der acht gemeldeten Antworten aus `welle-1b` | verfehlte HT-4-Antwort bestätigt; vier unsicher; drei zu `requirements-review` offen |
 | Zusammenlegungsplan für `how-to`, `source-evaluation` und `task-graph` | umgesetzt am 27.12.2026, Prüfung mit Modellen (C′) `NOT RUN` |
 | Stufe 2 der `welle-1b`, 45 Antworten und bis zu 90 Bewertungen | entfällt; die Skilltexte haben sich geändert |
+| Empfehlungen für die 14 übrigen Kandidaten im [Infobedarf](Infobedarf.md) | Einschätzung liegt vor; offen, ob vor dem Zusammenlegen gemessen wird |
