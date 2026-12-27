@@ -9,7 +9,7 @@ Ein Feature kontrolliert von Anforderung und Domänenverständnis bis zu verifiz
 ```text
 Anforderung / Projektwahrheit
 → optional domain-modeling
-→ Planung / task-graph bei Komplexität
+→ Planung, bei Komplexität mit Task Graph
 → delegation-contract bei Delegation
 → tdd oder passende Implementierungsdisziplin
 → verification-loop
@@ -34,7 +34,7 @@ Nicht für jede kleine Änderung erzwingen.
 
 ## 3. Planung
 
-Bei größeren Features `task-graph` nutzen.
+Bei größeren Features [Task Graph und Loops](../Agentenarbeit/Task-Graph-und-Loops.md) nutzen.
 
 Abhängigkeiten vor Parallelisierung klären.
 

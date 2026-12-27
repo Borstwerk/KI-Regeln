@@ -146,5 +146,5 @@ Die Skills unter `Skills/` sind Arbeitsweisen, keine Projektwahrheit:
 Für agentische Steuerung stehen ergänzend unter `../Agentenarbeit/Skills/` zur Verfügung:
 
 - `context-engineering`;
-- `task-graph`;
+- `delegation-contract`;
 - `verification-loop`.

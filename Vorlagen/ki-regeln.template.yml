@@ -23,7 +23,6 @@ skills:
   # - Agentenarbeit/Skills/context-audit
   # - Agentenarbeit/Skills/context-compaction
   # - Agentenarbeit/Skills/session-handoff
-  # - Agentenarbeit/Skills/task-graph
   # - Agentenarbeit/Skills/verification-loop
   # - Agentenarbeit/Skills/delegation-contract
   # - Agentenarbeit/Skills/agent-eval
@@ -32,7 +31,6 @@ skills:
   # - Recherche/Skills/web-search
   # - Recherche/Skills/research-plan
   # - Recherche/Skills/deep-research
-  # - Recherche/Skills/source-evaluation
   # - Recherche/Skills/claim-verification
   # - Recherche/Skills/research-synthesis
   # - Recherche/Skills/citation-audit
@@ -118,7 +116,6 @@ skills:
   # - Dokumentationserstellung/Skills/technical-writing
   # - Dokumentationserstellung/Skills/readme
   # - Dokumentationserstellung/Skills/tutorial
-  # - Dokumentationserstellung/Skills/how-to
   # - Dokumentationserstellung/Skills/reference-docs
   # - Dokumentationserstellung/Skills/explanation-docs
   # - Dokumentationserstellung/Skills/adr

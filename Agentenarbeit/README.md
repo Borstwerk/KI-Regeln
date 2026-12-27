@@ -253,9 +253,9 @@ Unter `Skills/` liegen kompakte Arbeitsdisziplinen für konkrete Agenteneinsätz
 - `context-audit` – Context-Footprint, Signalqualität und Bloat analysieren;
 - `context-compaction` – gewachsenen Kontext mit hoher Fidelity verdichten;
 - `session-handoff` – eigenständig nutzbaren Fortsetzungszustand für neue Sessions oder Agenten erzeugen;
-- `task-graph` – komplexe Arbeit in abhängige, überprüfbare Knoten zerlegen;
+- `task-graph` – abgelöst durch `delegation-contract`; Hintergrund steht in `Task-Graph-und-Loops.md`;
 - `verification-loop` – Arbeit innerhalb eines freigegebenen Scopes iterativ prüfen und reparieren;
-- `delegation-contract` – Auftrag, Scope, Rechte, Stop-Bedingungen und Evidence vorab definieren;
+- `delegation-contract` – Auftrag, Scope, Rechte, Stop-Bedingungen und Evidence vorab definieren, auch für mehrere Teilaufträge;
 - `agent-eval` – reproduzierbar prüfen, ob Agenten Ergebnis- und Prozessanforderungen einhalten.
 
 Diese Skills ersetzen keine fachlichen oder projektspezifischen Regeln.

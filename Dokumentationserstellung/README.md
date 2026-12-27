@@ -79,10 +79,10 @@ Wartungs- und Driftregeln festlegen
 ## Skills
 
 - `docs-plan` – Zielgruppe, Dokumentzweck, Modus, Artefakt und Quellen planen;
-- `technical-writing` – technische Dokumentation klar und quellennah schreiben;
+- `technical-writing` – technische Dokumentation klar und quellennah schreiben, auch Anleitungen für eine konkrete Aufgabe;
 - `readme` – README als Projekt-Einstiegspunkt erstellen oder überarbeiten;
 - `tutorial` – lernorientierte Schrittfolge mit überprüfbaren Ergebnissen;
-- `how-to` – konkrete Aufgabe ohne unnötige Konzeptabschweifung lösen;
+- `how-to` – abgelöst durch `technical-writing`;
 - `reference-docs` – scanbare, konsistente Nachschlagedokumentation;
 - `explanation-docs` – Hintergründe, Zusammenhänge und Trade-offs erklären;
 - `adr` – Architekturentscheidungen mit Kontext und Alternativen dokumentieren;

@@ -1,6 +1,6 @@
 ---
 name: delegation-contract
-description: Definiert vor relevanter Agentenarbeit Ziel, Scope, Rechte, Quellen, Akzeptanzbedingungen und geforderte Evidence und prüft anschließend das Evidence Bundle. Verwenden vor nicht trivialer delegierter Agentenarbeit mit Scope-, Rechte- oder Gate-Risiken.
+description: Definiert vor relevanter Agentenarbeit Ziel, Scope, Rechte, Quellen, Akzeptanzbedingungen und geforderte Evidence und prüft anschließend das Evidence Bundle. Verwenden vor nicht trivialer delegierter Agentenarbeit mit Scope-, Rechte- oder Gate-Risiken, auch wenn sie in abhängige oder parallele Teilaufträge zerlegt wird.
 ---
 
 # Delegation Contract
@@ -20,6 +20,14 @@ Für nicht triviale Agentenarbeit klären:
 7. **Evidence** – welche Nachweise müssen zurückkommen?
 8. **Stop-Bedingungen** – wann muss der Agent eskalieren statt weiterarbeiten?
 9. **Abnahmekontext** – wer oder was prüft den Ausgang?
+
+## Mehrere Teilaufträge
+
+Bei abhängigen oder parallelen Teilaufträgen `../../Task-Graph-und-Loops.md` nutzen.
+
+- Nicht parallel vergeben: Teilaufträge, die dieselben Dateien oder Daten ändern, auch über Werkzeuge, oder von derselben offenen Entscheidung abhängen.
+- Freigabepflichtige Schritte als eigenes Gate einplanen.
+- Planen ist keine Ausführung. Kleine lineare Aufgaben nicht zerlegen.
 
 ## Instruktionsqualität
 

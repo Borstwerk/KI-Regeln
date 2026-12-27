@@ -6,6 +6,13 @@ Die Versionierung ist datumsbasiert. Eine Version beschreibt einen bewusst nutzb
 
 ## Unreleased
 
+### Drei Skills zusammengelegt (27.12.2026)
+
+- `how-to` geht in `technical-writing` auf, `source-evaluation` in `claim-verification`, `task-graph` in `delegation-contract`. Die alten Skills sind `deprecated`, bleiben am selben Pfad und verweisen auf den Ersatz;
+- **Umstellung in lokalen Projekten:** Verweise auf die drei alten Skills durch den Ersatz austauschen. Das Ergebnisformat von `source-evaluation` mit stark, mittel und schwach entfällt. Für Planung ohne Delegation gibt es keinen Skill mehr, `Agentenarbeit/Task-Graph-und-Loops.md` bleibt;
+- Grundlage ist der [Bedarfstest SB-01](Evals/Skill-Engineering/Skill-Bedarf-Pilot/README.md): Kein deutlicher Nutzen der drei Skills in den geprüften Fällen. Die übernommenen Regeln sind Vorsorge;
+- vier Evalfälle von `task-graph` zu `delegation-contract` verschoben, drei neue Fälle für `technical-writing` und `claim-verification`, sechs neue Routing-Fälle. **Kein Modelllauf mit den geänderten Skills**; Maturity der Zielskills unverändert.
+
 ### Programmieren: Skill `refactoring` (26.12.2026)
 
 - neuer Skill [`refactoring`](Programmieren/Skills/refactoring/SKILL.md): bestehenden Code bewerten und bei unverändertem Verhalten überarbeiten. Bisher deckten `tdd`, `diagnose` und `code-review` nur neue Umsetzung, Fehlersuche und Diffs ab;

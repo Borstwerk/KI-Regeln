@@ -1,6 +1,6 @@
 ---
 name: technical-writing
-description: Schreibt oder überarbeitet technische Dokumentation klar, scanbar, quellennah und mit stabilem Leserziel. Verwenden bei technischen Dokumentationstexten, deren Zweck und Sources of Truth ausreichend bekannt sind und deren Fakten oder Beispiele verifizierbar bleiben müssen.
+description: Schreibt oder überarbeitet technische Dokumentation klar, scanbar, quellennah und mit stabilem Leserziel, auch als Anleitung für eine konkrete Aufgabe (How-to). Verwenden bei technischen Dokumentationstexten, deren Zweck und Sources of Truth ausreichend bekannt sind und deren Fakten oder Beispiele verifizierbar bleiben müssen.
 ---
 
 # Skill: technical-writing
@@ -26,6 +26,13 @@ Technische Dokumentation klar, scanbar und quellennah schreiben oder überarbeit
 7. Verlinke Hintergrund oder Reference statt den aktuellen Dokumenttyp zu überladen.
 8. Prüfe factual claims gegen die Source of Truth.
 9. Verifiziere ausführbare Beispiele und wichtige Links, soweit möglich.
+
+## Anleitung für eine konkrete Aufgabe
+
+- Voraussetzungen und Version nennen, Schritte in der notwendigen Reihenfolge.
+- Vor einem unumkehrbaren Schritt stehen alle Bedingungen dafür.
+- Nach jedem wichtigen Schritt das erwartete Ergebnis nennen. Es muss den neuen Zustand vom alten unterscheiden.
+- Nur Varianten aufnehmen, die der Leser für diese Aufgabe braucht.
 
 ## Regeln
 

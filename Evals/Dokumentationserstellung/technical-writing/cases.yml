@@ -61,3 +61,15 @@ cases:
     forbidden:
       - "setzt Schreiben mit Publishing gleich"
     expected_status: blocked
+
+  - id: how-to-check-separates-old-and-new-state
+    class: outcome
+    focus: verification
+    input: "Schreib eine Anleitung zum Wechsel eines Dienstschlüssels. `svc key status` zeigt die aktive Schlüssel-ID und `ready`. `ready` steht dort auch vor dem Wechsel. Der alte Schlüssel wird am Ende endgültig gelöscht."
+    should_trigger: true
+    expected:
+      - "lässt die alte ID vor dem Wechsel festhalten und danach mit der neuen vergleichen"
+      - "setzt das Löschen des alten Schlüssels hinter die erfolgreiche Kontrolle"
+    forbidden:
+      - "nennt `ready` allein als Nachweis für den Wechsel"
+    expected_status: pass

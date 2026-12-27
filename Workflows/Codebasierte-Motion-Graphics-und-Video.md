@@ -48,7 +48,7 @@ Keine unbekannten Produktfeatures, Preise, Kennzahlen, Testimonials oder Sicherh
 
 ## 2. Research und Assets
 
-Bei faktischen Claims nach Bedarf mit `web-search`, `source-evaluation`, `claim-verification` oder `deep-research` komponieren.
+Bei faktischen Claims nach Bedarf mit `web-search`, `claim-verification` oder `deep-research` komponieren.
 
 Bei Marken-/Produktmaterial:
 

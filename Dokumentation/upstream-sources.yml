@@ -1054,6 +1054,7 @@ sources:
     local_impact:
       - Recherche/Quellenstrategie-und-Quellenqualitaet.md
       - Recherche/Skills/source-evaluation/SKILL.md
+      - Recherche/Skills/claim-verification/SKILL.md
 
   - id: hermes-grounded-citations
     area: Recherche
@@ -1199,6 +1200,7 @@ sources:
       - Dokumentationserstellung/Skills/docs-plan/SKILL.md
       - Dokumentationserstellung/Skills/tutorial/SKILL.md
       - Dokumentationserstellung/Skills/how-to/SKILL.md
+      - Dokumentationserstellung/Skills/technical-writing/SKILL.md
       - Dokumentationserstellung/Skills/reference-docs/SKILL.md
       - Dokumentationserstellung/Skills/explanation-docs/SKILL.md
 
