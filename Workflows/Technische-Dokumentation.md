@@ -18,11 +18,12 @@ Dokumenttyp-Skills beispielsweise:
 
 - `readme`;
 - `tutorial`;
-- `how-to`;
 - `reference-docs`;
 - `explanation-docs`;
 - `adr`;
 - `runbook`.
+
+Für Anleitungen zu einer konkreten Aufgabe (How-to) entfällt dieser Schritt; `technical-writing` deckt sie ab.
 
 ## Phasen
 

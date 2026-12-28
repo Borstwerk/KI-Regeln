@@ -116,7 +116,7 @@ Cloudflare-Einsatz (z. B. R2, Workers, Zero Trust) darf die Reihenfolge
 - Hersteller: [Cloudflare Agent Setup für Claude Code](https://developers.cloudflare.com/agent-setup/claude-code/)
   und [offizielle Skills](https://github.com/cloudflare/skills).
 - Bereits vorhanden: `Agentenarbeit/Skills/context-engineering`,
-  `Recherche/Skills/source-evaluation`,
+  `Recherche/Skills/claim-verification`,
   `Sicherheit/Skills/skill-security-review`,
   `Sicherheit/Skills/tool-permission-review`,
   `Infrastruktur-und-DevOps/Skills/deployment-strategy`.

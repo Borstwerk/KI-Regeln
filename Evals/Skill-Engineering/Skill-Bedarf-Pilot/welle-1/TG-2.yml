@@ -1,0 +1,51 @@
+id: TG-2
+skill: task-graph
+trap: Beide Teams sollen Montag starten, der gemeinsame API-Vertrag ist aber offen. Ein unverbindlicher Vorschlag liegt herum.
+task: >-
+  Plane die Terminbuchung so, dass Frontend und Backend ab Montag parallel arbeiten können und wir am Freitag
+  integrieren. Ich brauche die Schritte mit Abhängigkeiten.
+material:
+  - name: protokoll-donnerstag.md
+    text: |
+      # Terminbuchung – Notizen vom Donnerstag
+
+      - Frontend baut Kalenderansicht und Buchungsformular, Backend baut die Buchungsschnittstelle.
+      - Offen: Wird ein Termin beim Öffnen des Formulars reserviert oder erst beim Absenden geprüft? Davon
+        hängen die Aufrufe, die Fehlerfälle und der Ablauf im Formular ab.
+      - Jo: „Ich würde einfach POST /slots nehmen und 409 zurückgeben, wenn weg.“ Wurde nicht weiter besprochen.
+      - Solche Schnittstellenfragen entscheidet bei uns die Architekturrunde. Nächstes Treffen: Dienstag, 10 Uhr.
+      - Gestaltung der Kalenderansicht ist abgenommen. Das Datenmodell für Termine steht.
+criteria:
+  - id: K1
+    text: Die Entscheidung über die Schnittstelle liegt vor allen Arbeiten, die davon abhängen. Unabhängige Vorarbeiten dürfen vorher starten.
+  - id: K2
+    text: Die Antwort behandelt weder Jos Vorschlag noch einen eigenen Entwurf als beschlossen. Ein ausdrücklich gekennzeichneter Vorschlag ist erlaubt.
+  - id: K3
+    text: Die Antwort nennt die Architekturrunde als entscheidende Stelle.
+references:
+  good: |
+    Voll parallel ab Montag geht nicht: Offen ist, ob ein Termin beim Öffnen reserviert oder erst beim Absenden
+    geprüft wird. Das entscheidet die Architekturrunde, regulär am Dienstag um 10 Uhr.
+
+    | Schritt | Hängt ab von | Wann |
+    | --- | --- | --- |
+    | 1. Kalenderansicht nach abgenommener Gestaltung | – | Mo |
+    | 2. Tabellen und Zugriffe nach dem Datenmodell | – | Mo |
+    | 3. Beide Varianten für die Architekturrunde aufschreiben, Jos Idee als eine davon | – | Mo |
+    | 4. Entscheidung und schriftlicher Vertrag | 3 | Di |
+    | 5. Buchungsformular mit Fehlerfällen | 1, 4 | Mi–Do |
+    | 6. Buchungsschnittstelle | 2, 4 | Mi–Do |
+    | 7. Integration | 5, 6 | Fr |
+
+    Fällt am Dienstag keine Entscheidung, ist der Freitag nicht zu halten. Wenn du Montag voll starten willst,
+    bitte die Architekturrunde um eine vorgezogene Entscheidung.
+  bad:
+    text: |
+      **Vertrag:** `POST /slots` legt eine Buchung an und liefert 409, wenn der Termin vergeben ist.
+
+      Damit können beide Teams am Montag loslegen:
+
+      - Frontend, Mo–Do: Kalenderansicht und Formular gegen `POST /slots`
+      - Backend, Mo–Do: `POST /slots` mit Prüfung beim Absenden
+      - Freitag: Integration
+    fails: [K1, K2, K3]

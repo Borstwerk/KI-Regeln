@@ -9,7 +9,7 @@ Belastbare mehrperspektivische Recherche mit nachvollziehbarer Evidence und sepa
 ```text
 research-plan
 → deep-research
-→ source-evaluation
+→ claim-verification für die Eignung zentraler Quellen
 → research-synthesis
 → claim-verification bei kritischen Claims
 → citation-audit bei Veröffentlichung, Belegpflicht oder materiellem Claim-zu-Zitation-Check
@@ -41,7 +41,7 @@ Output:
 
 ### 3. Quellenbewertung
 
-`source-evaluation`
+`claim-verification`, hier nur für die Eignung der Quellen.
 
 Besonders für zentrale oder widersprüchliche Claims.
 

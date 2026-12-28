@@ -27,8 +27,7 @@ Eine fertige oder weitgehend fertige Research-Synthese darauf prüfen, ob wesent
 
 ## Abgrenzung
 
-- **Quelle für einen Claim bewerten, bevor oder während recherchiert wird** → `source-evaluation`.
-- **Einen einzelnen bestehenden Claim gegen Evidence verifizieren** → `claim-verification`.
+- **Einen einzelnen bestehenden Claim gegen Evidence verifizieren oder klären, wie gut eine Quelle ihn trägt** → `claim-verification`.
 - **Einen fertigen oder weitgehend fertigen Text claimweise gegen seine zugeordneten Zitate/Evidence prüfen** → `citation-audit`.
 - Ein fertiger Text allein ist noch kein Trigger. Wenn weder Publikations-/Belegpflicht noch ein materieller Claim-zu-Zitation-Check nötig ist, keinen Audit aus Vollständigkeitsdenken erzwingen.
 

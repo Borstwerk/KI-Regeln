@@ -171,7 +171,7 @@ Typische Skills:
 - bei noch zu klärendem Bedarf `requirements-elicitation` beziehungsweise bei Formulierung `requirements-specification`;
 - `Agentenarbeit/Skills/context-engineering/SKILL.md`;
 - bei langen oder kontextintensiven Läufen zusätzlich `context-audit`, `context-compaction` und `session-handoff`;
-- `Agentenarbeit/Skills/task-graph/SKILL.md` bei komplexeren Features;
+- `Agentenarbeit/Task-Graph-und-Loops.md` bei komplexeren Features;
 - `Agentenarbeit/Skills/delegation-contract/SKILL.md` bei Delegation;
 - `Programmieren/Skills/domain-modeling/SKILL.md` bei unklarer Domäne;
 - `Programmieren/Skills/tdd/SKILL.md`;
@@ -306,7 +306,7 @@ Kern:
 ```text
 research-plan
 → deep-research
-→ source-evaluation
+→ claim-verification für die Eignung zentraler Quellen
 → research-synthesis
 → claim-verification bei kritischen Claims
 → citation-audit
@@ -344,7 +344,7 @@ Wenn das Wissen erst extern erarbeitet werden muss:
 
 ```text
 research-plan / deep-research
-→ source-evaluation
+→ claim-verification für die Eignung zentraler Quellen
 → research-synthesis
 → knowledge-ingest
 → knowledge-distill

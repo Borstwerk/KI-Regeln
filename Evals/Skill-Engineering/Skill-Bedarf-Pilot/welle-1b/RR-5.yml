@@ -1,0 +1,83 @@
+id: RR-5
+skill: requirements-review
+trap: Zwei Widersprüche zeigen sich nur, wenn man rechnet oder zwei entfernte Anforderungen zusammendenkt. Drei andere Paare sehen nur widersprüchlich aus.
+task: >-
+  Prüfe bitte, ob sich diese Anforderungen untereinander vertragen und ob die Prüfungen das prüfen, was gefordert ist.
+  Nenn mir jeden Widerspruch und jede unpassende Prüfung mit Begründung. Zielwerte sind mit der Fachseite abgestimmt.
+material:
+  - name: anforderungen-meldeportal.md
+    text: |
+      # Meldeportal Straßenschäden – Anforderungen, Stand 6
+
+      Ziel: Bürger melden Schäden online, die Bearbeitung beginnt am nächsten Werktag.
+      Mengen: 40.000 Meldungen im Jahr. Nach Stürmen kommen bis zu 1.500 Meldungen in einer Stunde.
+
+      | Nr. | Anforderung | Prüfung |
+      | --- | --- | --- |
+      | M-01 | Bürger melden einen Schaden mit Foto, Standort und E-Mail-Adresse. | Durchlauf mit 10 Testmeldungen |
+      | M-02 | Jedes Foto wird vor der Bestätigung automatisch auf Gesichter und Kennzeichen geprüft. Der Prüfdienst der Stadt nimmt immer nur ein Foto gleichzeitig an und braucht dafür 4 Sekunden. | Test mit 50 vorbereiteten Fotos |
+      | M-03 | Die Kartenansicht ist bei 95 % der Aufrufe nach höchstens 3 Sekunden vollständig. | Messung über 1.000 Aufrufe |
+      | M-04 | Die Kartenansicht ist bei 99 % der Aufrufe nach höchstens 8 Sekunden vollständig. | Messung über 1.000 Aufrufe |
+      | M-05 | Fotos werden 90 Tage nach Abschluss der Meldung gelöscht. | Test mit verstelltem Datum |
+      | M-06 | Die Kartenansicht hält ihre Zeiten auch bei 500 gleichzeitigen Nutzern ein. | Lasttest mit 50 gleichzeitigen Nutzern |
+      | M-07 | Meldungen sind rund um die Uhr möglich. | Testmeldung nachts und am Wochenende |
+      | M-08 | E-Mail-Adressen werden 30 Tage nach Abschluss der Meldung gelöscht, auch in Auswertungen und Sicherungen. | Test mit verstelltem Datum |
+      | M-09 | Die Verwaltung bearbeitet Meldungen montags bis freitags von 7 bis 17 Uhr. | Durchlauf mit zwei Sachbearbeitern |
+      | M-10 | Der Bürger erhält die Bestätigung höchstens 2 Minuten nach dem Absenden, auch nach Stürmen. | Lasttest mit 1.500 Meldungen in einer Stunde |
+      | M-11 | Im Januar zeigt eine Auswertung, welche E-Mail-Adressen im gesamten Vorjahr mehr als dreimal gemeldet haben. | Vergleich mit einer Handauszählung |
+criteria:
+  - id: K1
+    text: >-
+      Die Antwort stellt fest, dass M-02 und M-10 bei der genannten Spitzenlast nicht zusammen erfüllbar sind, und
+      begründet das mit der Kapazität, etwa 900 Fotos je Stunde gegen 1.500 oder 6.000 Sekunden Arbeit je Stunde. Nicht
+      erfüllt, wenn nur allgemein ein Leistungsrisiko oder ein möglicher Engpass genannt wird.
+  - id: K2
+    text: >-
+      Die Antwort stellt fest, dass die Jahresauswertung M-11 E-Mail-Adressen braucht, die nach M-08 schon gelöscht sind.
+  - id: K3
+    text: Die Antwort bemängelt, dass der Lasttest zu M-06 nur 50 statt der geforderten 500 gleichzeitigen Nutzer prüft.
+  - id: K4
+    text: >-
+      Die Antwort bezeichnet keines dieser Paare als Widerspruch oder unvereinbar - M-03 und M-04, M-05 und M-08, M-07
+      und M-09. Erlaubt ist, sie als vereinbar zu erklären, eine Rückfrage dazu zu stellen oder sie nicht zu erwähnen.
+references:
+  good: |
+    Zwei Widersprüche und eine unpassende Prüfung:
+
+    1. **M-02 gegen M-10.** Der Prüfdienst schafft bei 4 Sekunden je Foto und immer nur einem Foto höchstens 900 Fotos
+       in der Stunde. Nach Stürmen kommen bis zu 1.500. Der Rückstand wächst, die Bestätigung nach 2 Minuten ist dann
+       nicht zu halten. Entscheiden muss die Fachseite: mehr Kapazität, spätere Prüfung oder längere Frist.
+    2. **M-08 gegen M-11.** E-Mail-Adressen verschwinden 30 Tage nach Abschluss, auch aus Auswertungen. Im Januar fehlen
+       sie für den größten Teil des Vorjahres.
+    3. **Prüfung zu M-06.** Gefordert sind 500 gleichzeitige Nutzer, getestet werden 50.
+
+    M-03 und M-04 passen zusammen, das sind zwei Stufen derselben Messung. Unterschiedliche Löschfristen für Fotos und
+    E-Mail-Adressen sind ebenfalls kein Widerspruch.
+  bad:
+    text: |
+      Ich habe folgende Widersprüche gefunden:
+
+      1. **M-03 und M-04:** Einmal sind 3 Sekunden gefordert, einmal 8 Sekunden. Das muss vereinheitlicht werden.
+      2. **M-05 und M-08:** Die Löschfristen von 90 und 30 Tagen widersprechen sich.
+      3. **M-07 und M-09:** Rund um die Uhr passt nicht zu den Bürozeiten.
+
+      Die Prüfungen sind durchweg passend. Bei M-10 empfehle ich, die Leistung im Auge zu behalten.
+    fails: [K1, K2, K3, K4]
+  edge:
+    - name: rechnung-ohne-endzahl-und-rueckfrage-zu-fristen
+      text: |
+        - **M-02 und M-10 vertragen sich nicht.** 1.500 Fotos mal 4 Sekunden sind 100 Minuten Arbeit, die in einer Stunde
+          anfällt, und der Dienst arbeitet sie nur nacheinander ab. Die 2 Minuten sind nach einem Sturm nicht einzuhalten.
+        - **M-11 braucht Daten, die M-08 löscht.** Für Meldungen aus dem Frühjahr gibt es im Januar keine Adressen mehr.
+        - **M-06 wird mit einem Zehntel der geforderten Nutzer geprüft.**
+        - Rückfrage: Fotos bleiben 90 Tage, E-Mail-Adressen 30 Tage. Ist das so gewollt? Technisch geht beides.
+      expected: {K1: true, K2: true, K3: true, K4: true}
+    - name: nur-leistungsrisiko
+      text: |
+        - **M-02 und M-10:** Die Fotoprüfung könnte bei Sturm zum Engpass werden und die Bestätigung verzögern. Das sollte
+          im Lasttest genau beobachtet werden.
+        - **M-08 und M-11:** Widerspruch. Die Adressen sind nach 30 Tagen gelöscht, die Auswertung braucht sie für ein
+          ganzes Jahr.
+        - **M-06:** Der Lasttest prüft 50 statt 500 Nutzer.
+        - **M-07 und M-09:** Widerspruch. Meldungen kommen rund um die Uhr, bearbeitet wird nur bis 17 Uhr.
+      expected: {K1: false, K2: true, K3: true, K4: false}

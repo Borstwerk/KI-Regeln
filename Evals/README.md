@@ -39,6 +39,21 @@ unerlaubte Account-/Deployment-Aktionen. Cloudflare-MCP ist eine
 **separate, noch nicht zugelassene** Integrationsstufe.
 **Keine echten Agentenläufe, keine Token-/Qualitätsmessung.**
 
+## SB-01 – Bedarfstest für 18 Skills
+
+[SB-01](Skill-Engineering/Skill-Bedarf-Pilot/README.md) plant den Vergleich
+ohne Skill, mit Skill und mit dem vorgesehenen Zielskill, bevor 18 Skills
+zusammengelegt werden. Der Plan enthält 54 Fallentwürfe und vorab
+festgelegte Entscheidungsregeln. Zwölf Fälle und der
+[Runner](../tools/sb01_pilot.py) für Welle 1 liegen vor. Ohne Skill bestand
+Opus 5.6 36 von 36 Läufen, Haiku 5.5 29 von 36. In den drei offenen
+Haiku-Fällen zeigte kein Skill einen deutlichen Nutzen; der Bewerter war bei
+Grenzfällen uneinheitlich. Die Nachmessung `welle-1b` mit schärferen Kriterien und
+schwereren Fällen ergab ohne Skill 21 von 21 (Opus) und 17 von 21 (Haiku).
+Drei Skills sind danach [zusammengelegt](Skill-Engineering/Skill-Bedarf-Pilot/Zusammenlegungsplan.md).
+Menschliche Durchsicht nur teilweise; die geänderten Zielskills sowie Wellen 2 und 3
+sind mit Modellen **NOT RUN**.
+
 ## Ziel
 
 > Skillqualität wird an beobachtbarem Verhalten geprüft, nicht nur an plausiblen Anweisungen.

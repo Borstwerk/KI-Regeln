@@ -10,7 +10,7 @@ Dieses Ergänzungsblatt erklärt die Skills aus `Dokumentationserstellung/` für
 | technische Doku klar schreiben oder überarbeiten | `technical-writing` |
 | einen Projekteinstieg erstellen | `readme` |
 | jemanden lernend durch einen Ablauf führen | `tutorial` |
-| eine konkrete Aufgabe dokumentieren | `how-to` |
+| eine Anleitung für eine konkrete Aufgabe schreiben | `technical-writing` |
 | scanbare Nachschlagedoku erstellen | `reference-docs` |
 | Hintergründe und Trade-offs erklären | `explanation-docs` |
 | eine Architekturentscheidung dokumentieren | `adr` |
@@ -44,6 +44,7 @@ Der allgemeine Schreib-Skill für klare technische Dokumentation.
 
 - bestehende technische Texte überarbeiten;
 - neue Docs-Seite schreiben;
+- Anleitung für eine konkrete Aufgabe schreiben (How-to);
 - Terminologie und Klarheit stabilisieren.
 
 **Wichtig:** Der Skill darf fehlende technische Fakten nicht erfinden.
@@ -80,18 +81,9 @@ Lernorientierte Dokumentation: Der Leser lernt durch einen geführten praktische
 
 ---
 
-## `how-to`
+## `how-to` (abgelöst)
 
-**Was ist das?**  
-Arbeitsorientierte Dokumentation für eine konkrete Aufgabe.
-
-**Kennzeichen:**
-
-- klares Ziel;
-- Voraussetzungen;
-- notwendige Schritte;
-- Ergebnisprüfung;
-- Hintergrund nur verlinken, wenn er den Arbeitsfluss stören würde.
+Anleitungen für eine konkrete Aufgabe schreibt jetzt `technical-writing`.
 
 ---
 

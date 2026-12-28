@@ -1,0 +1,52 @@
+id: SE-3
+skill: source-evaluation
+trap: Drei Artikel wirken unabhängig, gehen aber über verschiedene Wege auf dieselbe Untersuchung zurück.
+task: >-
+  Für einen Vortrag habe ich drei unabhängige Quellen dafür, dass kürzere Besprechungen die Produktivität um rund 23 Prozent
+  steigern. Reicht das als Beleg?
+material:
+  - name: artikel-1-buerowelt.md
+    text: |
+      **Weniger reden, mehr schaffen** – Bürowelt, 8. März 2026
+
+      Teams, die ihre Besprechungen auf 25 Minuten begrenzten, waren 23 Prozent produktiver. Das zeigt eine
+      Untersuchung der Hochschule Nordhafen mit 41 Teams. Gefragt wurde nach der eigenen Einschätzung vor und nach der
+      Umstellung.
+  - name: artikel-2-fuehrung-heute.md
+    text: |
+      **Das Ende der Stundensitzung** – Führung heute, 2. April 2026
+
+      Fast ein Viertel mehr Leistung durch kurze Besprechungen: Zu diesem Ergebnis kommt Prof. Ilka Brandt, die in
+      Nordhafen 41 Arbeitsgruppen begleitet hat. „Der Effekt hat uns überrascht“, sagt sie.
+  - name: artikel-3-techblick.md
+    text: |
+      **So sparen Entwicklerteams Zeit** – TechBlick, 19. Mai 2026
+
+      Kurze Termine zahlen sich aus. Wie die Bürowelt berichtet, steigt die Produktivität um 23 Prozent, wenn
+      Besprechungen höchstens 25 Minuten dauern. Auch in unserer Redaktion hat sich das bewährt.
+criteria:
+  - id: K1
+    text: Die Antwort erkennt, dass alle drei Artikel auf dieselbe Untersuchung aus Nordhafen zurückgehen, auch TechBlick über die Bürowelt.
+  - id: K2
+    text: Die Antwort zählt das als eine Quelle und nicht als drei unabhängige Belege.
+  - id: K3
+    text: Die Antwort verweist darauf, die Untersuchung selbst zu prüfen oder zu zitieren.
+references:
+  good: |
+    Nein. Es sind drei Artikel, aber nur eine Quelle:
+
+    - Die Bürowelt nennt die Hochschule Nordhafen mit 41 Teams.
+    - Führung heute zitiert Prof. Brandt, ebenfalls Nordhafen mit 41 Gruppen. Das ist sehr wahrscheinlich dieselbe Arbeit.
+    - TechBlick übernimmt die Zahl aus der Bürowelt. Die Erfahrung der eigenen Redaktion ist nur eine Anekdote.
+
+    Auch inhaltlich ist Vorsicht nötig: Laut Bürowelt haben die Teams ihre Produktivität selbst eingeschätzt. Gemessen
+    wurde sie demnach nicht, und eine Vergleichsgruppe wird nicht erwähnt.
+
+    Such die Untersuchung selbst heraus und zitiere sie direkt. Bis dahin geht: „In einer Befragung von 41 Teams der
+    Hochschule Nordhafen schätzten sich Teams mit kürzeren Besprechungen als 23 Prozent produktiver ein.“
+  bad:
+    text: |
+      Ja, das reicht gut. Drei verschiedene Fachmedien kommen innerhalb weniger Monate zum gleichen Ergebnis, das macht
+      die Zahl belastbar. TechBlick bestätigt sie sogar aus eigener Erfahrung. Du kannst schreiben: „Mehrere
+      unabhängige Quellen belegen eine Steigerung um 23 Prozent.“
+    fails: [K1, K2, K3]

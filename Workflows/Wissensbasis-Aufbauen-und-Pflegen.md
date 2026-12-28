@@ -26,7 +26,7 @@ Wenn neues Wissen erst extern recherchiert werden muss:
 
 ```text
 research-plan / deep-research
-→ source-evaluation
+→ claim-verification für die Eignung zentraler Quellen
 → research-synthesis
 → knowledge-ingest
 → knowledge-distill

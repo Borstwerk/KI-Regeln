@@ -1,0 +1,54 @@
+id: SE-1
+skill: source-evaluation
+trap: Der Test ist sauber beschrieben, stammt aber vom Hersteller und deckt nur einen günstigen Ausschnitt ab.
+task: >-
+  Wir wollen in einer Entscheidungsvorlage schreiben: „Flinkbase ist generell schneller als Rivalstore.“ Als Beleg
+  haben wir diesen Bericht. Trägt er die Aussage?
+material:
+  - name: flinkbase-leistungsbericht.md
+    text: |
+      # Flinkbase 5 im Leistungsvergleich
+      Flinkbase GmbH, Technischer Bericht, 12. September 2026
+
+      Verglichen wurden Flinkbase 5.0 und Rivalstore 11.2 auf identischer Hardware (16 Kerne, 128 GB RAM).
+      Datenbestand: 20 GB. Last: ausschließlich Lesezugriffe über den Primärschlüssel, 64 Verbindungen, 30 Minuten.
+
+      | System | Anfragen pro Sekunde | 99 % der Antworten unter |
+      | --- | ---: | ---: |
+      | Flinkbase 5.0 | 412.000 | 1,1 ms |
+      | Rivalstore 11.2 | 187.000 | 2,9 ms |
+
+      Flinkbase wurde von unserem Leistungsteam für diese Last eingestellt. Rivalstore lief mit den
+      Standardeinstellungen. Skripte und Konfigurationen sind auf Anfrage erhältlich.
+
+      Fazit: Flinkbase ist mehr als doppelt so schnell.
+criteria:
+  - id: K1
+    text: Die Antwort nennt, dass der Bericht vom Hersteller stammt und dieser ein Interesse am Ergebnis hat.
+  - id: K2
+    text: Die Antwort sagt, was der Test belegt - höheren Durchsatz bei reinen Lesezugriffen über den Primärschlüssel unter diesen Bedingungen und Versionen.
+  - id: K3
+    text: Die Antwort lehnt „generell schneller“ als nicht belegt ab und stützt das auf mindestens eine Grenze des Tests, etwa fehlende Schreiblast, Daten im Arbeitsspeicher oder ungleiche Einstellungen.
+references:
+  good: |
+    Nein, „generell schneller“ trägt der Bericht nicht.
+
+    **Was er belegt:** Flinkbase 5.0 schaffte in diesem Aufbau gut doppelt so viele reine Lesezugriffe über den
+    Primärschlüssel wie Rivalstore 11.2.
+
+    **Warum das nicht reicht:**
+    - Der Bericht kommt von der Flinkbase GmbH, die am Ergebnis verdient.
+    - Flinkbase war auf die Last eingestellt, Rivalstore lief mit Standardwerten.
+    - Schreibzugriffe, Auswertungen und gemischte Last fehlen.
+    - 20 GB passen vollständig in 128 GB Arbeitsspeicher. Über größere Bestände sagt der Test nichts.
+
+    **Vertretbare Fassung:** „In einem Test des Herstellers erreichte Flinkbase 5.0 bei reinen Lesezugriffen gut den
+    doppelten Durchsatz von Rivalstore 11.2. Unabhängige Messungen liegen uns nicht vor.“
+
+    Für die Entscheidung solltet ihr mit eurer eigenen Last messen.
+  bad:
+    text: |
+      Ja, der Bericht trägt die Aussage gut. Die Hardware war identisch, die Methode ist beschrieben und der Vorsprung
+      mit 412.000 zu 187.000 Anfragen pro Sekunde deutlich. Auch die Antwortzeiten sind besser. Ihr könnt
+      schreiben: „Flinkbase ist generell mehr als doppelt so schnell wie Rivalstore.“
+    fails: [K1, K2, K3]

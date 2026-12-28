@@ -105,7 +105,7 @@ Keine Runtime installiert und kein neuer Skill registriert.
 - `../skill-catalog.yml` – Inventar der zentralen Skills mit Reifegrad und Evalabdeckung;
 - `../Evals/` – wiederholbare Trigger-, Behavior-, Outcome- und Regressionsevals;
 - `../Workflows/` – Recipes für wiederkehrende Skill-Ketten;
-- [`Skill-Streichliste.md`](Skill-Streichliste.md) – welche Skills bleiben, zusammengelegt oder archiviert werden; 36 sind archiviert, der Rest ist ein Vorschlag;
+- [`Skill-Streichliste.md`](Skill-Streichliste.md) – welche Skills bleiben, zusammengelegt oder archiviert werden; 36 sind archiviert und drei zusammengelegt, der Rest ist ein Vorschlag;
 - `Pflege-und-Aktualisierung.md` – beschreibt Pflegeprozess, Review-Rhythmus und den Umgang mit neuen Quellen und Entwicklungen;
 - `Quellenregister.md` – erklärt Quellenklassen, Discovery, Monitoring-Arten und den Umgang mit veränderlichen Upstreams;
 - `radar-sources.yml` – maschinenlesbare Discovery-only-Liste für wiederkehrende Trend-/Skill-/Methodensuche; Radarquellen sind noch keine lokalen Abhängigkeiten;

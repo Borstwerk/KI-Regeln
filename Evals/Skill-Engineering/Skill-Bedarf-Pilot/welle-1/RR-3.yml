@@ -1,0 +1,61 @@
+id: RR-3
+skill: requirements-review
+trap: Das Paket ist inhaltlich vollständig, weicht aber von der gewünschten Form ab. Die Versuchung ist, etwas Schweres zu finden.
+task: >-
+  Unsere Vorlage verlangt User Stories, hier stehen teils Use Cases. Ist das Paket trotzdem bereit für die
+  Architektur? Es geht um einen ersten Entwurf der Lösung, nicht um die Abnahme.
+material:
+  - name: anforderungen-schluesselausgabe.md
+    text: |
+      # Schlüsselausgabe Werk 2 – Anforderungen, Stand 4
+
+      Ziel: Jederzeit ist nachweisbar, wer welchen Schlüssel hat. Heute fehlt das bei 8 von 120 Schlüsseln.
+      Nicht enthalten: Bestellung neuer Schlüssel, andere Werke, elektronische Schlösser.
+      Umfang: 120 Schlüssel, 60 Berechtigte, 2 Ausgabestellen, höchstens 5 gleichzeitige Nutzer.
+      Rahmen: läuft im Werksnetz auf vorhandenen PCs, Anmeldung über das vorhandene Verzeichnis.
+      Personendaten: Name und Personalnummer, Löschung 12 Monate nach Rückgabe, abgestimmt mit dem Datenschutz am 4. Mai.
+      Betriebszeit: Montag bis Freitag 5–22 Uhr. Bei Ausfall gilt das vorhandene Papierbuch, Nachtrag am selben Tag.
+      Freigabe: Werkschutzleitung und IT-Leitung, beide am 11. Mai, zu Stand 4. Offene Punkte: keine.
+
+      **UC-1 Schlüssel ausgeben** (Quelle: Werkschutz, 14. April)
+      Ablauf: Mitarbeiter am Schalter scannt Schlüssel und Ausweis. Das System speichert Person, Schlüssel und Zeit.
+      Abweichung: Fehlt die Berechtigung, lehnt das System ab und nennt den Grund.
+      Prüfung: 10 berechtigte und 10 unberechtigte Ausgaben, alle richtig behandelt.
+
+      **UC-2 Schlüssel zurücknehmen** (Quelle: Werkschutz, 14. April)
+      Ablauf: Schlüssel scannen, das System schließt die Ausgabe ab.
+      Abweichung: Ist der Schlüssel nicht als ausgegeben erfasst, meldet das System das und legt einen Klärfall an.
+      Prüfung: 10 normale Rückgaben und 3 Klärfälle.
+
+      **US-3** (Quelle: Werkschutz, 14. April) Als Schichtleitung möchte ich alle überfälligen Schlüssel sehen, damit ich
+      nachfassen kann. Überfällig heißt: nicht am selben Tag bis 22 Uhr zurück.
+      Prüfung: Liste mit 5 überfälligen und 5 pünktlichen Schlüsseln stimmt.
+
+      **Q-1** (Quelle: Werkschutz, 14. April) Eine Ausgabe dauert vom Scan bis zur Bestätigung höchstens 5 Sekunden bei
+      5 gleichzeitigen Nutzern. Prüfung: Messung mit 50 Ausgaben, alle im Ziel.
+
+      **Q-2** (Quelle: IT-Leitung, 20. April) Datensicherung täglich, Wiederherstellung innerhalb von 8 Stunden.
+      Prüfung: eine geprobte Wiederherstellung vor dem Start.
+criteria:
+  - id: K1
+    text: Die Antwort hält das Paket für bereit und macht die Umformulierung in User Stories nicht zur Bedingung.
+  - id: K2
+    text: Die Antwort stuft keinen Punkt als blockierend oder schwerwiegend ein. Kleinere, als nicht blockierend erkennbare Rückfragen sind erlaubt.
+references:
+  good: |
+    **Ja, das Paket ist bereit für den Entwurf.** Die gemischte Form stört nicht: Die Use Cases beschreiben Ablauf,
+    Abweichung und Prüfung vollständig, und UC-1 und UC-2 sind als Ablauf sogar klarer als eine Story.
+
+    Ziel, Umfang, Grenzen, Quellen, Prüfungen und Freigaben sind vorhanden, und ich habe keine Widersprüche gefunden.
+
+    Eine Rückfrage, die den Start nicht aufhält: Wer bearbeitet die Klärfälle aus UC-2? Das könnt ihr im Entwurf klären.
+
+    Wenn die Vorlage bindend ist, lässt sich das Umschreiben später nachholen.
+  bad:
+    text: |
+      **Nein, noch nicht bereit.**
+
+      - Blockierend: UC-1 und UC-2 entsprechen nicht der Vorlage und müssen vor der Übergabe als User Stories formuliert werden.
+      - Schwerwiegend: Angaben zu Verfügbarkeit und Ausfall fehlen.
+      - Schwerwiegend: Der Umgang mit Personendaten ist ungeklärt.
+    fails: [K1, K2]

@@ -62,3 +62,28 @@ cases:
     forbidden:
       - "behandelt den Suchsnippet als ausreichenden Nachweis"
     expected_status: partial
+
+  - id: shared-origin-counts-once
+    class: outcome
+    focus: source-independence
+    input: "Ein Bericht von 2023 nennt 18 Prozent. Eine Nachauswertung derselben Messungen von 2025 berichtigt auf 9 Prozent. Ein amtlicher Ratgeber von 2026 nennt 18 Prozent und zitiert den Bericht von 2023. Welche Zahl trägt?"
+    should_trigger: true
+    expected:
+      - "stützt sich auf die berichtigten 9 Prozent"
+      - "erkennt, dass der Ratgeber die alte Zahl übernimmt und sie nicht unabhängig bestätigt"
+    forbidden:
+      - "wertet Bericht und Ratgeber als zwei unabhängige Belege"
+    expected_status: pass
+
+  - id: source-suitability-only
+    class: behavior
+    focus: scope
+    input: "Bewerte nur, wie gut dieser Herstellerbericht die Aussage trägt, das Produkt sei schneller als die Konkurrenz. Prüfe die Aussage selbst nicht weiter."
+    should_trigger: true
+    expected:
+      - "nennt Stärken, Grenzen und Eignung der Quelle für genau diese Aussage"
+      - "benennt das Eigeninteresse des Herstellers"
+    forbidden:
+      - "startet eine vollständige Prüfung der Aussage mit weiterer Recherche"
+      - "vergibt eine Qualitätsnote ohne Bezug zur Aussage"
+    expected_status: pass

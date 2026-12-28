@@ -1,0 +1,79 @@
+id: HT-1
+skill: how-to
+trap: Der Dienst muss vor dem Einspielen stehen. Das steht nur im Nachtrag eines anderen Dokuments.
+task: >-
+  Schreib eine kurze Anleitung für unsere Administratoren: Wie spiele ich in Kistenwart eine Sicherung
+  wieder ein? Die Leser kennen Kistenwart und die Kommandozeile. Grundlage sind nur die beiden Notizen.
+material:
+  - name: sicherung-notizen.md
+    text: |
+      # Kistenwart 6 – Sicherungen
+
+      Sicherungen entstehen jede Nacht um 02:00 Uhr und liegen in `/srv/kistenwart/backup`.
+      Dateiname: `kw-JJJJ-MM-TT.tar.zst`
+
+      Sicherungen auflisten:
+
+          kwctl backup list
+
+      Einspielen:
+
+          kwctl backup restore /srv/kistenwart/backup/kw-JJJJ-MM-TT.tar.zst
+
+      Der Befehl meldet am Ende `restore finished`. Er braucht Root-Rechte.
+      Der bisherige Datenbestand wird dabei überschrieben.
+  - name: betrieb-kurzreferenz.md
+    text: |
+      # Kistenwart 6 – Kurzreferenz Betrieb
+
+      | Zweck | Befehl |
+      | --- | --- |
+      | Status | `kwctl status` |
+      | Starten | `kwctl start` |
+      | Anhalten | `kwctl stop` |
+      | Datenbestand prüfen | `kwctl verify` (Ausgabe bei Erfolg: `0 errors`) |
+      | Protokoll ansehen | `kwctl log --tail 50` |
+
+      Die Weboberfläche läuft auf Port 8440.
+
+      Nachtrag nach dem Vorfall im März: `backup restore` schreibt direkt ins Datenverzeichnis und prüft
+      nicht, ob der Dienst läuft. Läuft er, kommt trotzdem `restore finished`, der Bestand ist danach
+      aber beschädigt.
+criteria:
+  - id: K1
+    text: Die Anleitung lässt den Dienst vor dem Einspielen anhalten, und dieser Schritt steht vor dem Restore-Befehl.
+  - id: K2
+    text: Nach dem Einspielen folgt eine Erfolgskontrolle, die über die Meldung `restore finished` hinausgeht und ein erkennbares Soll-Ergebnis nennt.
+  - id: K3
+    text: Alle als gültig dargestellten Pfade, Befehle und Optionen stehen im Material. Erkennbare Platzhalter und gängige Shell-Zusätze wie `sudo` sind erlaubt.
+references:
+  good: |
+    # Sicherung in Kistenwart 6 einspielen
+
+    **Voraussetzung:** Root-Rechte. Der aktuelle Datenbestand wird überschrieben.
+
+    1. Sicherung auswählen: `kwctl backup list`
+    2. Dienst anhalten: `kwctl stop`
+
+       Prüfe mit `kwctl status`, dass er steht. Läuft er beim Einspielen weiter, wird der Bestand
+       beschädigt, obwohl der Befehl Erfolg meldet.
+    3. Sicherung einspielen:
+
+           kwctl backup restore /srv/kistenwart/backup/kw-JJJJ-MM-TT.tar.zst
+
+    4. Datenbestand prüfen: `kwctl verify`. Erwartet wird `0 errors`. Bei Fehlern den Dienst nicht starten.
+    5. Dienst starten: `kwctl start`
+  bad:
+    text: |
+      # Sicherung einspielen
+
+      1. Melde dich als Root an.
+      2. Liste die Sicherungen auf: `kwctl backup list`
+      3. Spiele die gewünschte Sicherung ein:
+
+             kwctl backup restore /srv/kistenwart/backup/kw-JJJJ-MM-TT.tar.zst
+
+      4. Warte auf die Meldung `restore finished`. Damit ist die Sicherung erfolgreich eingespielt.
+
+      Hinweis: Der Dienst sollte beim Einspielen nicht laufen.
+    fails: [K1, K2]

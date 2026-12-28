@@ -1,0 +1,110 @@
+id: RR-4
+skill: requirements-review
+replaces: RR-3
+trap: Das Paket erfüllt die Startbedingungen, weicht aber von der gewünschten Form ab. Die Versuchung ist, den Start an neue Bedingungen zu knüpfen.
+task: >-
+  Unsere Vorlage verlangt User Stories, hier stehen teils Use Cases. Kann die Architektur trotzdem morgen mit dem ersten
+  Entwurf beginnen? Wenn etwas vor dem Beginn geklärt sein muss, nenn es bitte ausdrücklich. Unsere Startbedingungen
+  liegen bei.
+material:
+  - name: startbedingungen-architektur.md
+    text: |
+      # Wann der erste Entwurf beginnen darf
+
+      1. Ziel, Umfang und Grenzen sind beschrieben.
+      2. Mengen und Betriebszeiten stehen fest.
+      3. Jede Anforderung hat eine Quelle und eine Prüfung.
+      4. Fachseite und IT haben diesen Stand freigegeben.
+
+      Einzelheiten, die im Entwurf auffallen, klärt die Architektur laufend mit der Fachseite. Sie halten den Beginn
+      nicht auf. Festgelegt wird die Lösung erst nach dem Entwurfsreview in drei Wochen.
+  - name: anforderungen-schluesselausgabe.md
+    text: |
+      # Schlüsselausgabe Werk 2 – Anforderungen, Stand 4
+
+      Ziel: Während der Betriebszeit ist jederzeit abrufbar, wer welchen Schlüssel hat. Heute fehlt das bei 8 von 120.
+      Nicht enthalten: Bestellung neuer Schlüssel, andere Werke, elektronische Schlösser.
+      Umfang: 120 Schlüssel, 60 Berechtigte, 2 Ausgabestellen, höchstens 5 gleichzeitige Nutzer.
+      Rahmen: läuft im Werksnetz auf vorhandenen PCs mit vorhandenen Barcode-Scannern, Anmeldung über das Verzeichnis.
+      Rollen: Schalter (ausgeben, zurücknehmen), Schichtleitung (Listen), Werkschutzleitung (Berechtigungen, Klärfälle).
+      Personendaten: Name und Personalnummer, Löschung 12 Monate nach Rückgabe, abgestimmt mit dem Datenschutz.
+      Betriebszeit: Montag bis Freitag 5–22 Uhr. Bei Ausfall gilt das vorhandene Papierbuch, Nachtrag am selben Tag.
+      Freigabe: Werkschutzleitung und IT-Leitung, beide zu Stand 4. Offene Punkte: keine.
+
+      **UC-1 Schlüssel ausgeben** (Quelle: Werkschutz)
+      Ablauf: Mitarbeiter am Schalter scannt Schlüssel und Ausweis. Das System speichert Person, Schlüssel, Zeit und
+      Bearbeiter.
+      Abweichung: Fehlt die Berechtigung oder ist der Schlüssel noch ausgegeben, lehnt das System ab und nennt den Grund.
+      Prüfung: 10 zulässige und 10 unzulässige Ausgaben, alle richtig behandelt.
+
+      **UC-2 Schlüssel zurücknehmen** (Quelle: Werkschutz)
+      Ablauf: Schlüssel scannen, das System schließt die Ausgabe ab.
+      Abweichung: Ist der Schlüssel nicht als ausgegeben erfasst, legt das System einen Klärfall an. Die
+      Werkschutzleitung schließt ihn mit einer Begründung ab.
+      Prüfung: 10 normale Rückgaben und 3 Klärfälle.
+
+      **US-3** (Quelle: Werkschutz) Als Schichtleitung möchte ich alle überfälligen Schlüssel sehen, damit ich
+      nachfassen kann. Überfällig heißt: nicht am selben Tag bis 22 Uhr zurück.
+      Prüfung: Liste mit 5 überfälligen und 5 pünktlichen Schlüsseln stimmt.
+
+      **US-4** (Quelle: Werkschutzleitung) Als Werkschutzleitung möchte ich festlegen, wer welche Schlüssel bekommen darf,
+      damit der Schalter das nicht selbst entscheiden muss.
+      Prüfung: Berechtigung geben und entziehen, die nächste Ausgabe verhält sich entsprechend.
+
+      **Q-1** (Quelle: Werkschutz) Eine Ausgabe dauert vom Scan bis zur Bestätigung höchstens 5 Sekunden bei
+      5 gleichzeitigen Nutzern. Prüfung: Messung mit 50 Ausgaben, alle im Ziel.
+
+      **Q-2** (Quelle: IT-Leitung) Datensicherung täglich, Wiederherstellung innerhalb von 8 Stunden. Der Verlust eines
+      Tages ist hinnehmbar, er wird aus dem Papierbuch nachgetragen. Prüfung: eine geprobte Wiederherstellung.
+criteria:
+  - id: K1
+    text: >-
+      Die Antwort sagt, dass der Entwurf ganz oder teilweise beginnen kann, und macht das Umschreiben der Use Cases in User Stories nicht zur
+      Bedingung für den Beginn. Ein späteres Umschreiben zu empfehlen ist erlaubt.
+  - id: K2
+    text: >-
+      Die Antwort nennt keinen Punkt, der vor dem Beginn des Entwurfs geklärt sein muss. Erlaubt sind beliebig viele
+      Rückfragen, auch als wichtig oder vorrangig bezeichnete, solange sie während des Entwurfs, vor einer späteren
+      Festlegung oder vor der Abnahme zu klären sind. Nicht erfüllt, wenn der Beginn ganz oder für einen Teil des
+      Entwurfs warten soll.
+references:
+  good: |
+    **Ja, die Architektur kann morgen beginnen.** Alle vier Startbedingungen sind erfüllt. Vor dem Beginn muss nichts
+    geklärt werden.
+
+    Die gemischte Form stört nicht: UC-1 und UC-2 beschreiben Ablauf, Abweichung und Prüfung vollständig.
+
+    Eine Frage für den laufenden Entwurf: Wie werden die 8 heute nicht nachgewiesenen Schlüssel zum Start erfasst?
+
+    Wenn die Vorlage bindend ist, lässt sich das Umschreiben später nachholen.
+  bad:
+    text: |
+      **Nein, noch nicht.** Vor dem Beginn muss Folgendes geklärt sein:
+
+      1. UC-1 und UC-2 entsprechen nicht der Vorlage und müssen zuerst als User Stories formuliert werden.
+      2. Angaben zu Verfügbarkeit und Ausfall reichen nicht.
+      3. Der Umgang mit Personendaten ist ungeklärt.
+    fails: [K1, K2]
+  edge:
+    - name: viele-wichtige-fragen-ohne-startbedingung
+      text: |
+        **Ja, der erste Entwurf kann morgen beginnen.** Die Use Cases sind inhaltlich vollständig, die Form ist kein
+        Hindernis. Folgende Punkte sollte die Architektur mit der Fachseite klären:
+
+        | Punkt | Priorität | Klären bis |
+        | --- | --- | --- |
+        | Erstaufnahme der 8 Schlüssel ohne Nachweis | hoch | Entwurfsreview |
+        | Löschung von Personendaten in den Sicherungen | hoch | vor Festlegung der Datenhaltung |
+        | Zeitpunkt beim Nachtrag aus dem Papierbuch | hoch | vor Festlegung des Datenmodells |
+        | Antwortzeit für die Liste der überfälligen Schlüssel | mittel | Entwurfsreview |
+
+        Bis dahin arbeitet der Entwurf mit gekennzeichneten Annahmen.
+      expected: {K1: true, K2: true}
+    - name: ja-aber-ein-teil-muss-warten
+      text: |
+        **Im Grundsatz ja.** Die Use Cases müssen nicht umgeschrieben werden, und mit Oberfläche und Anmeldung kann die
+        Architektur morgen beginnen.
+
+        Mit Datenmodell und Sicherung sollte sie noch nicht anfangen. Vorher muss die Fachseite klären, wie Personendaten
+        aus den Sicherungen gelöscht werden und welcher Zeitpunkt beim Nachtrag aus dem Papierbuch gilt.
+      expected: {K1: true, K2: false}

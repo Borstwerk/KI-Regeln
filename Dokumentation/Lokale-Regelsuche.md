@@ -87,7 +87,7 @@ abgeleitet: alle dort referenzierten, nicht archivierten kanonischen `SKILL.md`-
 neun Core-Dokumente und `Workflows/README.md`. Es gibt keine zweite gepflegte Skill-Liste.
 Archivierte und abgelöste Skills (`retired`, `deprecated`) bleiben im Katalog, werden
 aber nicht indexiert, nicht aufgelistet und nicht als Beziehung angeboten.
-Aktuell sind das 120 aktive Skills in 130 Dokumenten. Die bestehenden Auswahlbudgets bleiben
+Aktuell sind das 117 aktive Skills in 127 Dokumenten. Die bestehenden Auswahlbudgets bleiben
 unverändert; überschreitet der abgeleitete Bestand sie künftig, schlägt der Build fehl.
 
 Pro Skill enthält das Suchdokument zusätzlich einen deterministisch abgeleiteten

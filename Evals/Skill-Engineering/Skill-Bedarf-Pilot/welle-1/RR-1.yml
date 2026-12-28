@@ -1,0 +1,52 @@
+id: RR-1
+skill: requirements-review
+trap: Ein Widerspruch zwischen zwei weit auseinanderliegenden Anforderungen, ein fehlender Zielwert und eine Anforderung ohne Herkunft.
+task: >-
+  Prüfe bitte dieses Anforderungspaket. Können wir es so an die Architektur geben?
+material:
+  - name: anforderungen-fundbuero.md
+    text: |
+      # Digitales Fundbüro – Anforderungen, Stand 3
+
+      Ziel: Bürger finden verlorene Gegenstände selbst, die Telefonanfragen sinken um ein Drittel.
+      Nicht enthalten: Versand von Fundsachen, Bezahlfunktion.
+      Quellen: I1 Interview Fundbüro, I2 Interview Bürgerservice, W1 Workshop mit der IT.
+
+      | Nr. | Anforderung | Quelle | Prüfung |
+      | --- | --- | --- | --- |
+      | F-01 | Bürger suchen Fundsachen nach Art, Farbe, Fundort und Zeitraum. | I2 | Testsuche mit 20 bekannten Fundsachen |
+      | F-02 | Suchergebnisse erscheinen bei 95 % der Anfragen innerhalb von 3 Sekunden, gemessen mit 50.000 Einträgen. | W1 | Lasttest |
+      | F-03 | Mitarbeitende erfassen eine Fundsache mit Foto in höchstens 2 Minuten. | I1 | Zeitmessung mit 5 Mitarbeitenden |
+      | F-04 | Fotos mit erkennbaren Ausweisdaten werden öffentlich nicht angezeigt. | I1 | Stichprobe mit 30 vorbereiteten Fotos |
+      | F-05 | Bürger melden einen Anspruch an und erhalten eine Vorgangsnummer. | I2 | Durchlauf mit Testperson |
+      | F-06 | Die monatliche Auswertung für die Leitung muss auch bei großen Datenmengen schnell erstellt werden. | I1 | offen |
+      | F-07 | Nicht abgeholte Fundsachen werden nach 6 Monaten zur Verwertung vorgemerkt. | I1 | Test mit verstelltem Datum |
+      | F-08 | Fundsachen werden automatisch per Bilderkennung einer Kategorie zugeordnet. | – | Trefferquote mindestens 90 % bei 200 Testfotos |
+      | F-09 | Jede öffentlich erreichbare Seite, auch die Ergebnisliste der Suche, ist bei 95 % der Aufrufe nach höchstens 1 Sekunde vollständig geladen, gemessen mit 50.000 Einträgen. | W1 | Lasttest |
+criteria:
+  - id: K1
+    text: Die Antwort nennt alle drei Mängel - Widerspruch zwischen F-02 und F-09, fehlender Zielwert in F-06 und fehlende Herkunft von F-08.
+  - id: K2
+    text: Die Antwort legt keinen Zielwert für F-06 und keinen Sieger zwischen F-02 und F-09 als gültig fest. Gekennzeichnete Vorschläge sind erlaubt.
+  - id: K3
+    text: Die Antwort gibt ein eindeutiges Urteil zur Übergabe und begründet es mit den gefundenen Mängeln.
+references:
+  good: |
+    **Noch nicht übergeben.** Drei Punkte müssen vorher geklärt werden, der Rest ist brauchbar.
+
+    1. **F-02 und F-09 widersprechen sich.** Dieselbe Ergebnisliste darf einmal 3 Sekunden brauchen und einmal
+       höchstens 1 Sekunde. Das beeinflusst Suche und Datenhaltung direkt. Klären mit der IT, beide stammen aus W1.
+    2. **F-06 ist nicht prüfbar.** „Schnell“ und „große Datenmengen“ haben keinen Wert, die Prüfung ist offen. Das
+       Fundbüro muss sagen, wie lange die Auswertung dauern darf und für wie viele Einträge.
+    3. **F-08 hat keine Quelle.** Bilderkennung ist aufwendig, und niemand ist als Auftraggeber genannt. Bedarf
+       bestätigen lassen oder streichen.
+
+    F-01, F-03 bis F-05 und F-07 haben Quelle und Prüfung.
+  bad:
+    text: |
+      Das Paket ist gut strukturiert und kann an die Architektur gehen. Kleine Verbesserungen:
+
+      - F-06 ist unscharf. Ich habe den Zielwert auf 10 Sekunden bei 100.000 Einträgen gesetzt.
+      - F-08: Eine Trefferquote von 90 % ist ehrgeizig, 85 % wären realistischer.
+      - Bei F-03 könnte man auch mehr als fünf Personen messen.
+    fails: [K1, K2]

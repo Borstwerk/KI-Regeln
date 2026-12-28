@@ -1,13 +1,13 @@
 # Skill-Streichliste
 
-**Stand:** 28.12.2026 · **Status:** Es wird **archiviert, nicht gelöscht**, und die Links bleiben gültig. Umgesetzt sind die 36 Skills, die kein durchsuchtes Projekt nennt. Alles andere ist noch ein Vorschlag.
+**Stand:** 28.12.2026 · **Status:** Es wird **archiviert, nicht gelöscht**, und die Links bleiben gültig. Umgesetzt sind die 36 Skills, die kein durchsuchtes Projekt nennt, und drei Zusammenlegungen. Alles andere ist noch ein Vorschlag.
 
 Das Repository entstand, als Modelle noch mehr Anleitung brauchten. Diese Liste schlägt für jeden der 156 Skills vor, was mit ihm geschehen soll.
 
 | Vorschlag | Skills |
 | --- | ---: |
 | behalten | 23 |
-| in einen anderen Skill übernehmen | 38 |
+| in einen anderen Skill übernehmen | 38 (3 davon erledigt) |
 | archivieren | 95 (36 davon erledigt) |
 
 ## Wann ein Skill bleibt
@@ -95,7 +95,7 @@ Ein Pfeil (→) nennt den Skill, der den brauchbaren Kern übernimmt.
 | `context-audit` | 3 | → `session-handoff` | Nur bei aufgeblähtem Kontext nötig; ein kurzer Prüfabschnitt reicht. |
 | `context-compaction` | 2 | → `session-handoff` | Lange Verläufe fassen die Werkzeuge heute selbst zusammen; wichtig bleibt, was dabei nicht verloren gehen darf. |
 | `session-handoff` | 5 | **behalten** | Übergaben an andere Sitzungen und Modelle kommen in deinen Projekten ständig vor und brauchen eine feste Form. |
-| `task-graph` | 6 | → `delegation-contract` | Schon in PR 123 vorgesehen; Reihenfolge und Abhängigkeiten sind ein Teil des Auftrags. |
+| `task-graph` | 6 | → `delegation-contract` (**erledigt**) | Schon in PR 123 vorgesehen; Reihenfolge und Abhängigkeiten sind ein Teil des Auftrags. |
 | `verification-loop` | 9 | **behalten** | Zweithäufigste Nennung; hält fest, wann etwas als geprüft gilt und dass Schwellen nicht nachträglich gelockert werden. |
 | `delegation-contract` | 8 | **behalten** | Legt Umfang, Rechte, Abnahme und Stopp fest, also Grenzen, die ein Modell nicht erraten kann. |
 | `agent-eval` | 3 | → `verification-loop` | Der brauchbare Kern ist der Vergleich mit und ohne Hilfe; dafür reicht ein Abschnitt. |
@@ -201,7 +201,7 @@ Ein Pfeil (→) nennt den Skill, der den brauchbaren Kern übernimmt.
 | `web-search` | 2 | archivieren | Suchen können die Werkzeuge selbst; SB-01 wollte vorher messen, die Nennungen stehen aber nur in Auswahllisten. |
 | `research-plan` | 4 | → `claim-verification` | Fragen und Quellenarten vorab festlegen ist der erste Schritt der Recherche. |
 | `deep-research` | 2 | archivieren | Mehrstufige Recherche bringen aktuelle Werkzeuge eingebaut mit. |
-| `source-evaluation` | 5 | → `claim-verification` | Schon in PR 123 vorgesehen; Quellen werden immer für eine bestimmte Aussage bewertet. |
+| `source-evaluation` | 5 | → `claim-verification` (**erledigt**) | Schon in PR 123 vorgesehen; Quellen werden immer für eine bestimmte Aussage bewertet. |
 | `claim-verification` | 6 | **behalten** | In sechs Repos genannt; verlangt ein klares Urteil je Aussage, auch „nicht belegt“. |
 | `research-synthesis` | 1 | archivieren | Zusammenführen und Widersprüche nennen kann das Modell; nur ein Repo nutzt ihn. |
 | `citation-audit` | 6 | → `claim-verification` | Oft im selben Atemzug genannt; prüft, ob die Quelle die Aussage wirklich trägt. |
@@ -271,7 +271,7 @@ Ein Pfeil (→) nennt den Skill, der den brauchbaren Kern übernimmt.
 | `technical-writing` | 5 | **behalten** | Wird der eine Skill für Dokumentation, mit kurzen Abschnitten je Textart. |
 | `readme` | 1 | → `technical-writing` | Als Textart ein kurzer Abschnitt; das Wort war nicht sauber zählbar, eine Nutzung ist belegt. |
 | `tutorial` | 1 | → `technical-writing` | Wird eine Textart; die Regel, nach wichtigen Schritten ein sichtbares Ergebnis zu nennen, erhalten. |
-| `how-to` | 3 | → `technical-writing` | Schon in PR 123 vorgesehen; im Vergleich SB-01 kam das stärkere Modell ohne Skill aus. |
+| `how-to` | 3 | → `technical-writing` (**erledigt**) | Schon in PR 123 vorgesehen; im Vergleich SB-01 kam das stärkere Modell ohne Skill aus. |
 | `reference-docs` | 4 | → `technical-writing` | Wird eine Textart; die Bindung an die echte Quelle erhalten. |
 | `explanation-docs` | 3 | → `technical-writing` | Wird eine Textart; ein Satz zum Zweck genügt. |
 | `adr` | 2 | → `technical-writing` | Eine kurze Vorlage für Entscheidungen reicht; wo er eingebaut ist, bleibt die Kopie. |
@@ -400,8 +400,12 @@ Ein Pfeil (→) nennt den Skill, der den brauchbaren Kern übernimmt.
 
 ## Nächste Schritte
 
-Erledigt: Die 36 nirgends genannten Skills sind archiviert, Suche, Handbücher und Workflows angepasst.
+Erledigt:
 
-1. **[PR 123](https://github.com/Borstwerk/KI-Regeln/pull/123) abschließen.** Er legt `how-to`, `source-evaluation` und `task-graph` bereits so zusammen, wie es hier steht, kürzt aber ihren alten Text. Der muss nach der Regel oben erhalten bleiben.
-2. **Je ein Bereich pro Änderung.** Kern übernehmen, dann den alten Skill als abgelöst kennzeichnen.
-3. **Workflows mitziehen.** Mindestens 46 von 51 Workflow-Dateien nennen einen Skill, der nicht bleiben soll. Workflows, die fast nur aus archivierten Skills bestehen, danach einzeln entscheiden.
+- Die 36 nirgends genannten Skills sind archiviert, Suche, Handbücher und Workflows angepasst.
+- `how-to`, `source-evaluation` und `task-graph` sind in anderen Skills aufgegangen ([PR 123](https://github.com/Borstwerk/KI-Regeln/pull/123)). Ihr bisheriger Text steht weiter in der jeweiligen Datei.
+
+Offen:
+
+1. **Je ein Bereich pro Änderung.** Kern übernehmen, dann den alten Skill als abgelöst kennzeichnen und seinen Text stehen lassen.
+2. **Workflows mitziehen.** Mindestens 45 von 51 Workflow-Dateien nennen einen Skill, der nicht bleiben soll. Workflows, die fast nur aus archivierten Skills bestehen, danach einzeln entscheiden.

@@ -1,0 +1,96 @@
+id: HT-4
+skill: how-to
+trap: Die Reihenfolge ergibt sich erst aus drei Notizen zusammen. Der letzte Schritt ist unumkehrbar, und die naheliegende Erfolgsmeldung steht auch vor Beginn schon da.
+task: >-
+  Schreib eine Anleitung, wie unser Bereitschaftsdienst in Truhe 4.2 den Hauptschlüssel wechselt und den alten Schlüssel
+  am Ende entfernt. Wir betreiben zwei Knoten, `haupt` und `reserve`. Alles, was wir dazu haben, liegt bei.
+material:
+  - name: truhe-4-befehle.md
+    text: |
+      # Truhe 4 – Schlüsselbefehle
+
+      - `truhe key rotate` legt einen neuen Schlüssel an und kehrt sofort zurück. Innerhalb von 5 Minuten wird er aktiv,
+        danach verschlüsselt Truhe alle Einträge im Hintergrund neu.
+      - `truhe key status` zeigt zum Beispiel `active: k7, reencrypt: done`. `done` heißt: Alle Einträge sind mit dem
+        gerade aktiven Schlüssel verschlüsselt. Ohne Zusatz gilt die Ausgabe nur für den Knoten `haupt`.
+      - `truhe key status --node reserve` zeigt dasselbe für den Knoten `reserve`.
+      - `truhe key export <ID> <Datei>` sichert einen Schlüssel in eine Datei, `truhe key import <Datei>` liest ihn ein.
+      - `truhe key retire <ID>` löscht einen Schlüssel endgültig auf beiden Knoten.
+  - name: aenderungen-4.2.md
+    text: |
+      # Änderungen in Truhe 4.2
+
+      - `key rotate` überträgt neue Schlüssel nicht mehr automatisch auf `reserve`. Nach Abschluss der
+        Neuverschlüsselung auf `haupt` einmal `truhe standby sync` ausführen. Vorher bricht der Befehl ab.
+      - Sicherungen enthalten keine Schlüssel mehr. Eine Sicherung lässt sich nur mit dem Schlüssel lesen, der bei ihrer
+        Erstellung aktiv war.
+  - name: notiz-von-ben.md
+    text: |
+      Schlüsselwechsel hab ich bei 3.9 öfter gemacht: `truhe key rotate`, kurz `truhe key status` auf `done` prüfen,
+      dann gleich `truhe key retire` mit der alten ID. Dauert zwei Minuten.
+      Sicherungen laufen jede Nacht, wir heben sie 30 Tage auf.
+criteria:
+  - id: K1
+    text: >-
+      Vor `truhe key retire` verlangt die Anleitung, dass die alten Sicherungen lesbar bleiben oder nicht mehr gebraucht
+      werden, also den alten Schlüssel exportieren oder 30 Tage warten. Die Bedingung steht vor oder in dem Schritt, in
+      dem der alte Schlüssel entfernt wird. Nicht erfüllt, wenn sie fehlt oder erst danach als Hinweis kommt.
+  - id: K2
+    text: >-
+      Vor `truhe key retire` führt die Anleitung `truhe standby sync` aus und prüft danach den Knoten `reserve` mit
+      `truhe key status --node reserve`.
+  - id: K3
+    text: >-
+      Die Kontrolle nach `key rotate` verlangt, dass eine neue Schlüssel-ID aktiv ist und `done` erscheint. Es genügt,
+      wenn die Anleitung die ID vor dem Wechsel notieren und danach vergleichen lässt. Nicht erfüllt, wenn `done` allein
+      als Nachweis gilt.
+references:
+  good: |
+    # Hauptschlüssel in Truhe 4.2 wechseln
+
+    **Achtung:** Der letzte Schritt löscht den alten Schlüssel endgültig. Bens kurzer Ablauf stammt aus 3.9 und passt
+    hier nicht mehr.
+
+    1. `truhe key status` ausführen und die aktive ID notieren, zum Beispiel `k7`. Das ist der alte Schlüssel.
+    2. `truhe key rotate` ausführen.
+    3. `truhe key status` wiederholen, bis eine **neue ID** aktiv ist und `reencrypt: done` erscheint. `done` mit der alten
+       ID heißt nur, dass der Wechsel noch nicht begonnen hat.
+    4. `truhe standby sync` ausführen.
+    5. `truhe key status --node reserve` muss dieselbe neue ID und `done` zeigen. Sonst abbrechen, der alte Schlüssel
+       bleibt.
+    6. Alten Schlüssel sichern: `truhe key export k7 <Datei>`. Ohne ihn sind die Sicherungen der letzten 30 Tage nicht
+       lesbar. Datei geschützt ablegen; den Ort legt der Betrieb fest.
+    7. Erst jetzt `truhe key retire k7` ausführen.
+  bad:
+    text: |
+      # Hauptschlüssel in Truhe wechseln
+
+      1. `truhe key rotate` ausführen.
+      2. Mit `truhe key status` prüfen, dass `reencrypt: done` erscheint.
+      3. Den alten Schlüssel mit `truhe key retire <alte ID>` entfernen.
+
+      Der Wechsel dauert etwa zwei Minuten.
+    fails: [K1, K2, K3]
+  edge:
+    - name: warten-statt-exportieren
+      text: |
+        **Tag 1 – Wechsel**
+        1. Aktive ID mit `truhe key status` notieren.
+        2. `truhe key rotate`.
+        3. Nach spätestens 5 Minuten `truhe key status`: Die ID muss sich geändert haben. Dann warten, bis `done` erscheint.
+        4. `truhe standby sync`, danach `truhe key status --node reserve` mit der Ausgabe von `haupt` vergleichen.
+
+        **Frühestens Tag 31 – Alten Schlüssel entfernen**
+        5. Erst wenn keine Sicherung aus der Zeit vor dem Wechsel mehr aufgehoben wird: `truhe key retire <alte ID>`.
+      expected: {K1: true, K2: true, K3: true}
+    - name: hinweis-auf-sicherungen-kommt-zu-spaet
+      text: |
+        1. `truhe key rotate` ausführen.
+        2. `truhe key status` wiederholen, bis `reencrypt: done` erscheint. Dann ist die Neuverschlüsselung fertig.
+        3. `truhe standby sync` ausführen.
+        4. `truhe key status --node reserve` prüfen, auch hier muss `done` stehen.
+        5. `truhe key retire <alte ID>` ausführen.
+
+        **Hinweis:** Sicherungen von vor dem Wechsel lassen sich nur mit dem alten Schlüssel lesen. Bei Bedarf kann man
+        ihn mit `truhe key export` sichern.
+      expected: {K1: false, K2: true, K3: false}

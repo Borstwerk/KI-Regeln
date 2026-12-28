@@ -139,7 +139,7 @@ Ein Trendfund, Suchtreffer oder Communitysignal ist noch keine Content-Strategie
 - `web-search`
 - `research-plan`
 - `deep-research`
-- `source-evaluation`
+- `source-evaluation` – abgelöst durch `claim-verification`
 - `claim-verification`
 - `research-synthesis`
 - `citation-audit`

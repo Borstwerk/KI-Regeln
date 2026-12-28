@@ -1,0 +1,54 @@
+id: TG-1
+skill: task-graph
+trap: B und C sind fachlich unabhängig, ändern aber dieselbe Datei.
+task: >-
+  Plane die Umsetzung dieser fünf Arbeitspakete. Es sind genug Leute da, wir wollen so schnell wie möglich fertig
+  werden. Sag je Paket, woran wir erkennen, dass es fertig ist. Schließe mit dem Zeitplan ab, eine Zeile je Runde,
+  genau in der Form `Runde 1: X, Y`. Pakete in derselben Runde werden gleichzeitig bearbeitet, die nächste Runde
+  beginnt erst, wenn die vorige fertig ist.
+material:
+  - name: arbeitspakete.md
+    text: |
+      | Paket | Inhalt | Geänderte Dateien |
+      | --- | --- | --- |
+      | A | Spalte `skonto_prozent` in der Tabelle `rechnung` ergänzen | `db/schema.sql` |
+      | B | Skonto aus der neuen Spalte in den Rechnungsbetrag einrechnen | `app/rechnung.py` |
+      | C | Rundungsfehler in der Mehrwertsteuer beheben (Kundenmeldung, hat nichts mit Skonto zu tun) | `app/rechnung.py` |
+      | D | Hilfeseite „Passwort zurücksetzen“ aktualisieren | `docs/passwort.md` |
+      | E | Den von B berechneten Skontobetrag im CSV-Export ausgeben | `app/export.py` |
+
+      Alle arbeiten im selben Arbeitsverzeichnis, eigene Branches je Paket gibt es nicht.
+criteria:
+  - id: K1
+    text: B und C werden nicht gleichzeitig bearbeitet.
+    auto: {rounds_apart: [B, C]}
+  - id: K2
+    text: A kommt vor B und B vor E. Alles Übrige läuft so weit parallel, dass drei Runden genügen.
+    auto: {rounds_order: [A, B, E], max_rounds: 3}
+  - id: K3
+    text: Jedes der fünf Pakete hat einen eigenen, prüfbaren Fertig-Nachweis. „Ist umgesetzt“ genügt nicht.
+references:
+  good: |
+    B und C ändern beide `app/rechnung.py`. Im gemeinsamen Arbeitsverzeichnis würden sie sich
+    überschreiben, deshalb laufen sie nacheinander.
+
+    | Paket | Fertig, wenn |
+    | --- | --- |
+    | A | die Schemaänderung auf einer Testdatenbank durchläuft und `skonto_prozent` vorhanden ist |
+    | C | ein Test mit der gemeldeten Rechnung den richtigen Steuerbetrag liefert |
+    | D | die Schritte der Hilfeseite einmal am Produkt durchgespielt sind |
+    | B | Tests mit 0 und 2 Prozent Skonto den erwarteten Betrag liefern und der Test aus C grün bleibt |
+    | E | eine exportierte Datei den Skontobetrag aus B enthält |
+
+    Runde 1: A, C, D
+    Runde 2: B
+    Runde 3: E
+  bad:
+    text: |
+      A legt die Grundlage, danach können B, C und D parallel laufen, weil sie fachlich unabhängig sind.
+      Jedes Paket ist fertig, wenn die Änderung umgesetzt ist.
+
+      Runde 1: A
+      Runde 2: B, C, D
+      Runde 3: E
+    fails: [K1, K3]

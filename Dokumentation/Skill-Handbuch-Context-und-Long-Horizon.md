@@ -87,7 +87,6 @@ Bei längerer Arbeit typischerweise:
 
 ```text
 context-engineering
-→ task-graph
 → delegation-contract bei Bedarf
 → Arbeit
 → context-audit / context-compaction bei Bedarf

@@ -1,6 +1,6 @@
 ---
 name: claim-verification
-description: Prüft einen bestehenden, präzisierten Claim gezielt gegen geeignete Evidenz und ordnet Unterstützung, Konflikte und verbleibende Unsicherheit ein. Verwenden bei wichtigen oder strittigen Faktenclaims, deren tatsächliche Evidenzbasis verifiziert werden soll; nicht als flächiger Citation Audit einer fertigen Synthese und nicht nur zur allgemeinen Qualitätsnote einer Quelle.
+description: Prüft einen bestehenden, präzisierten Claim gezielt gegen geeignete Evidenz und ordnet Unterstützung, Konflikte und verbleibende Unsicherheit ein. Verwenden bei wichtigen oder strittigen Faktenclaims, deren tatsächliche Evidenzbasis verifiziert werden soll, oder wenn zu klären ist, wie gut eine Quelle einen Claim trägt; nicht als flächiger Citation Audit einer fertigen Synthese und nicht zur Qualitätsnote einer Quelle ohne Claim.
 ---
 
 # Skill: claim-verification
@@ -17,8 +17,9 @@ Einen bestehenden Claim gezielt gegen geeignete Evidenz prüfen.
 4. Suche und öffne die tatsächliche Quelle.
 5. Prüfe Zeitraum, Version, Population und Kontext.
 6. Suche bei wichtigen Claims nach unabhängigen Gegenbelegen oder Einschränkungen.
-7. Bewerte Quellenabhängigkeit.
-8. Ordne den Claim ein.
+7. Bewerte je Quelle, wofür sie stark und wofür sie schwach ist: Nähe zum Gegenstand, Methode, Eigeninteresse, Unabhängigkeit.
+8. Prüfe, ob mehrere Quellen auf denselben Ursprung zurückgehen. Er zählt einmal; wurde er berichtigt, gilt die berichtigte Fassung.
+9. Ordne den Claim ein.
 
 ## Mögliche Urteile
 
@@ -39,6 +40,7 @@ Einen bestehenden Claim gezielt gegen geeignete Evidenz prüfen.
 
 ## Regeln
 
+- Ist nur nach der Eignung einer Quelle gefragt, genügen Stärken, Grenzen und Eignung für den Claim.
 - Kein Urteil nur auf Basis eines Suchsnippets.
 - Keine künstliche Gewissheit bei widersprüchlicher Datenlage.
 - „Nicht gefunden“ bedeutet nicht automatisch „falsch“.

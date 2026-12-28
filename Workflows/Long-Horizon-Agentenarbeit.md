@@ -8,7 +8,7 @@ Größere Agentenaufgaben über viele Toolaufrufe, Context-Compactions, Sessions
 
 ```text
 context-engineering
-→ task-graph / delegation-contract bei Bedarf
+→ delegation-contract bei Bedarf
 → Arbeit
 → context-audit bei Context-/Effizienzproblemen
 → context-compaction bei gewachsenem aktiven Verlauf
@@ -34,8 +34,8 @@ Mit `context-engineering`:
 
 Bei komplexer Arbeit optional:
 
-- `task-graph` für Abhängigkeiten;
-- `delegation-contract` für Subagenten;
+- [Task Graph und Loops](../Agentenarbeit/Task-Graph-und-Loops.md) für Abhängigkeiten;
+- `delegation-contract` für Subagenten, auch bei parallelen Teilaufträgen;
 - persistente taskbezogene Notizen oder Artefakte als Working State.
 
 Working State ersetzt keine kanonische Projektdokumentation.

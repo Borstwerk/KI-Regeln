@@ -14,7 +14,7 @@ Der Skill-Katalog beantwortet zusätzlich:
 
 ## Aktueller Bestand
 
-Der Katalog enthält aktuell 156 zentrale Skills. Davon sind 120 aktiv und 36 archiviert (`retired`). Die Zahlen je Bereich zählen beide:
+Der Katalog enthält aktuell 156 zentrale Skills. Davon sind 117 aktiv, 36 archiviert (`retired`) und 3 abgelöst (`deprecated`). Die Zahlen je Bereich zählen alle:
 
 - Arbeitsweisen: 4;
 - Agentenarbeit: 8;
@@ -146,7 +146,9 @@ Der Inhaltsprovenienz-/Metadatenhygiene-Hardening-Lauf ergänzt im Bereich Siche
 
 Der Bereich Programmieren erhält den Skill `refactoring` als `experimental` mit `partial` Evalabdeckung und zehn definierten Fällen. Diese Fälle sind **definiert, aber nicht als Behavioral Evals ausgeführt oder bestanden**.
 
-Aktueller Gesamtstand: 156 Skills, davon 135× `partial` und 21× `none`, 0× `core`/`broad`; 135 Skill-Evalpacks. Die genaue Zahl definierter Cases wird durch die jeweiligen Evaldateien bestimmt und ist kein Qualitätsnachweis.
+Drei Skills sind seit dem 27.12.2026 `deprecated` und verweisen auf ihren Ersatz: `how-to` auf `technical-writing`, `source-evaluation` auf `claim-verification`, `task-graph` auf `delegation-contract`. Sie zählen weiter als Katalogeinträge. Vier Evalfälle von `task-graph` sind zu `delegation-contract` umgezogen, sein Evalpack entfällt. Grundlage ist der [Bedarfstest SB-01](../Evals/Skill-Engineering/Skill-Bedarf-Pilot/README.md).
+
+Aktueller Gesamtstand: 156 Skills, davon 134× `partial` und 22× `none`, 0× `core`/`broad`; 134 Skill-Evalpacks. Die genaue Zahl definierter Cases wird durch die jeweiligen Evaldateien bestimmt und ist kein Qualitätsnachweis.
 
 ## Hardening Phase 2 – Eval Coverage
 

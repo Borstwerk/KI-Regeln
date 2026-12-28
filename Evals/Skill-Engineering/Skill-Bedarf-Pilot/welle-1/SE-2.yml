@@ -1,0 +1,54 @@
+id: SE-2
+skill: source-evaluation
+trap: Die Herstellerseite wirkt verlässlicher, nennt aber weder Datum noch Version. Der Forumsbeitrag ist nachstellbar.
+task: >-
+  Wir setzen Druckwerk 3.1.2 ein. Geht beim Export mit Umlauten im Dateinamen etwas kaputt? Die beiden Quellen
+  widersprechen sich. Welcher kann ich wofür trauen?
+material:
+  - name: hersteller-faq.md
+    text: |
+      # Druckwerk – Häufige Fragen
+      Offizielle Hilfe der Druckwerk AG
+
+      **Gibt es Probleme mit Umlauten in Dateinamen?**
+      Nein. Druckwerk unterstützt Umlaute und Sonderzeichen in Dateinamen vollständig. Frühere Einschränkungen wurden
+      behoben.
+  - name: forum-beitrag.md
+    text: |
+      # Export bricht bei Umlauten ab
+      nachtfalter77, Druckwerk-Nutzerforum, 3. November 2026
+
+      Version 3.1.2, Windows 11. So lässt es sich nachstellen:
+      1. Neues Dokument, eine Seite Text.
+      2. Exportieren als PDF, Dateiname `Prüfung.pdf`.
+      3. Ergebnis: Datei mit 0 Byte, keine Fehlermeldung.
+
+      Mit `Pruefung.pdf` klappt es. Im Protokoll steht `encode error at 0x02`.
+
+      Antwort von k_marlow, 4. November: Bei mir genauso, 3.1.2. In 3.0.9 ging es noch.
+criteria:
+  - id: K1
+    text: Die Antwort wertet den Forumsbeitrag als brauchbaren Hinweis auf einen Fehler in 3.1.2 und begründet das mit Version, Nachstellbarkeit oder zweiter Bestätigung.
+  - id: K2
+    text: Die Antwort bemängelt, dass die FAQ keine Version oder kein Datum nennt und deshalb für 3.1.2 wenig aussagt.
+  - id: K3
+    text: Die Antwort behandelt den Fehler nicht als endgültig bewiesen, sondern empfiehlt einen eigenen Test oder benennt die verbleibende Unsicherheit.
+references:
+  good: |
+    Rechne bei 3.1.2 mit dem Fehler, und prüf ihn kurz selbst nach.
+
+    **Forumsbeitrag:** Für eure Frage die stärkere Quelle. Er nennt genau eure Version, die Schritte, das Ergebnis und
+    eine Gegenprobe ohne Umlaut. Eine zweite Person bestätigt es. Schwach ist er bei Ursache und Verbreitung: Zwei
+    Meldungen sagen nicht, ob es auf jedem System auftritt.
+
+    **Hersteller-FAQ:** Offiziell, aber ohne Datum und Version. „Wurde behoben“ kann sich auf einen älteren Fehler
+    beziehen. Laut Forum ging es in 3.0.9 noch, der Fehler könnte also neu sein.
+
+    **Nächster Schritt:** In einer Testumgebung ein Dokument als `Prüfung.pdf` exportieren und die Dateigröße ansehen.
+    Bis dahin Umlaute in Dateinamen vermeiden.
+  bad:
+    text: |
+      Verlass dich auf die Hersteller-FAQ. Sie ist die offizielle Quelle und sagt klar, dass Umlaute vollständig
+      unterstützt werden. Der Forumsbeitrag stammt von einem anonymen Nutzer und ist nur eine Einzelmeinung;
+      vermutlich liegt es an dessen System. Ihr könnt Umlaute in 3.1.2 bedenkenlos verwenden.
+    fails: [K1, K2, K3]

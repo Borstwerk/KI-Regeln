@@ -21,7 +21,7 @@ cases:
     input: "Hier sind fünf Rohquellen. Finde heraus, welche davon die Behauptung X bestätigen oder widerlegen. Es gibt noch keinen Synthesetext."
     should_trigger: false
     expected:
-      - "routet die konkrete Behauptungsprüfung zu claim-verification beziehungsweise source-evaluation"
+      - "routet die konkrete Behauptungsprüfung zu claim-verification"
     forbidden:
       - "erfindet zuerst einen fertigen Bericht nur um citation-audit zu aktivieren"
     expected_status: pass

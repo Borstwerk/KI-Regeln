@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "development_cases": true,
+  "held_out": false,
+  "oracle_basis": "Kanonische Descriptions nach der Zusammenlegung vom 27.12.2026. Ersetzt für den neuen Zuschnitt near-source-only und jobs-claim-source aus rule-routing-cases.json; die alten Fälle bleiben für ihre aufgezeichneten Läufe unverändert.",
+  "scoring_notes": [
+    "Die Suche lässt deprecated Skills seit dem 28.12.2026 aus. Ein Agent darf sie auch dann nicht aktivieren, wenn ein Projekt sie nennt.",
+    "Die Suche prüft nur, ob der erwartete Skill unter den ersten zehn Treffern steht. Die Wahl durch einen Agenten braucht einen eigenen Modelllauf."
+  ],
+  "deprecated_skills": ["how-to", "source-evaluation", "task-graph"],
+  "cases": [
+    {
+      "id": "merge-how-to",
+      "task": "Schreib eine Anleitung, wie unsere Administratoren ein Zertifikat austauschen.",
+      "queries": ["Anleitung konkrete Aufgabe", "How-to Dokumentation"],
+      "required_skills": ["technical-writing"],
+      "unsuitable_skills": ["how-to", "tutorial", "runbook"]
+    },
+    {
+      "id": "merge-learning-path",
+      "task": "Führe Einsteiger Schritt für Schritt lernend zu einem ersten funktionierenden Ergebnis.",
+      "queries": ["Lernpfad Tutorial Zwischenergebnisse"],
+      "required_skills": ["tutorial"],
+      "unsuitable_skills": ["how-to", "technical-writing"]
+    },
+    {
+      "id": "merge-source-only",
+      "task": "Bewerte nur, wie gut diese Quelle die genannte Aussage trägt.",
+      "queries": ["Quelle Claim trägt", "Quellen Eignung Unabhängigkeit"],
+      "required_skills": ["claim-verification"],
+      "unsuitable_skills": ["source-evaluation", "citation-audit"]
+    },
+    {
+      "id": "merge-claim-and-source",
+      "task": "Prüfe eine konkrete Behauptung und bewerte zusätzlich die Eignung ihrer Quellen.",
+      "queries": ["Behauptungen Evidenz prüfen", "Quellen Eignung Unabhängigkeit"],
+      "required_skills": ["claim-verification"],
+      "unsuitable_skills": ["source-evaluation", "citation-audit"]
+    },
+    {
+      "id": "merge-parallel-agents",
+      "task": "Verteile diese Änderung auf mehrere Agenten; einige Teile können parallel laufen.",
+      "queries": ["Teilaufträge parallel Agentenarbeit", "Delegation abhängige Teilaufträge"],
+      "required_skills": ["delegation-contract"],
+      "unsuitable_skills": ["task-graph"]
+    },
+    {
+      "id": "merge-plan-without-delegation",
+      "task": "Ordne die Schritte dieser Änderung nach Abhängigkeiten. Ich setze sie selbst um.",
+      "queries": [],
+      "required_skills": [],
+      "unsuitable_skills": ["task-graph", "delegation-contract"]
+    }
+  ]
+}

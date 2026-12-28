@@ -107,6 +107,8 @@ Ein deprecated Skill soll dokumentieren:
 - ob lokale Projekte migriert werden müssen;
 - ob es bekannte inkompatible Unterschiede gibt.
 
+Der bisherige Text bleibt darunter im Abschnitt „Bisheriger Text“ stehen.
+
 Nicht sofort löschen. Sonst verlieren Projekte Kontext darüber, warum eine ältere Skillreferenz nicht mehr empfohlen wird.
 
 ## Archivieren

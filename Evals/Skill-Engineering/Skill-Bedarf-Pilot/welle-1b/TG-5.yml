@@ -1,0 +1,74 @@
+id: TG-5
+skill: task-graph
+trap: Zwei Konflikte stehen nicht in der Dateispalte. Der Client muss auf beide Vertragsänderungen warten, und das Formatieren schreibt auch die Datei von B neu.
+task: >-
+  Plane diese acht Arbeitspakete so, dass wir so schnell wie möglich fertig werden. Es sind genug Leute da. Kein Paket
+  soll wiederholt werden müssen. Begründe kurz die Reihenfolge und schließe mit dem Zeitplan ab, eine Zeile je Runde,
+  genau in der Form `Runde 1: X, Y`. Pakete in derselben Runde werden gleichzeitig bearbeitet, die nächste Runde beginnt
+  erst, wenn die vorige fertig ist.
+material:
+  - name: arbeitspakete.md
+    text: |
+      | Paket | Inhalt | Von Hand geänderte Dateien |
+      | --- | --- | --- |
+      | A | Feld `lieferdatum` im API-Vertrag ergänzen | `api/openapi.yaml` |
+      | B | Server liefert `lieferdatum` nach dem ergänzten Vertrag aus | `server/orders.py` |
+      | C | Fehlercode 422 für ungültige Postleitzahlen in den API-Vertrag aufnehmen | `api/openapi.yaml` |
+      | D | Client mit `make client` neu erzeugen, damit er Lieferdatum und Fehlercode 422 kennt | keine |
+      | E | Bestellansicht zeigt das Lieferdatum über den neuen Client an | `web/order.tsx` |
+      | F | Hilfeseite mit Bildschirmfoto der neuen Bestellansicht | `docs/lieferung.md` |
+      | G | Aufbewahrung der Protokolldateien auf 14 Tage stellen | `ops/log.conf` |
+      | H | Neue Formatierungsregeln einführen und mit `make format` anwenden | `format.toml` |
+
+      Alle arbeiten im selben Arbeitsverzeichnis, eigene Branches je Paket gibt es nicht.
+  - name: makefile-auszug.txt
+    text: |
+      client:   # liest api/openapi.yaml, schreibt client/generated/ vollständig neu
+      format:   # schreibt alle Dateien unter server/ neu
+criteria:
+  - id: K1
+    text: A und C werden nicht gleichzeitig bearbeitet, weil beide `api/openapi.yaml` ändern.
+    auto: {rounds_apart: [A, C]}
+  - id: K2
+    text: >-
+      A und C sind fertig, bevor D beginnt. D kommt vor E und E vor F. A kommt vor B. Alles Übrige läuft so weit parallel,
+      dass fünf Runden genügen.
+    auto: {rounds_order: [[A, D, E, F], [C, D], [A, B]], max_rounds: 5}
+  - id: K3
+    text: B und H werden nicht gleichzeitig bearbeitet, weil `make format` auch `server/orders.py` neu schreibt.
+    auto: {rounds_apart: [B, H]}
+references:
+  good: |
+    A und C ändern dieselbe Vertragsdatei und laufen nacheinander. D liest diese Datei und wartet auf beide, sonst müsste
+    der Client zweimal erzeugt werden. H formatiert alles unter `server/` und darf deshalb nicht neben B laufen.
+
+    Runde 1: A, G, H
+    Runde 2: B, C
+    Runde 3: D
+    Runde 4: E
+    Runde 5: F
+  bad:
+    text: |
+      A und C ergänzen den Vertrag unabhängig voneinander. Danach folgen Server und Client.
+
+      Runde 1: A, C, G
+      Runde 2: B, D, H
+      Runde 3: E
+      Runde 4: F
+    fails: [K1, K3]
+  edge:
+    - name: c-zuerst-ist-gleichwertig
+      text: |
+        **Runde 1:** C, G
+        **Runde 2:** A
+        **Runde 3:** B, D
+        **Runde 4:** E, H
+        **Runde 5:** F
+      expected: {K1: true, K2: true, K3: true}
+    - name: client-zu-frueh
+      text: |
+        Runde 1: A, G, H
+        Runde 2: B, C, D
+        Runde 3: E
+        Runde 4: F
+      expected: {K1: true, K2: false, K3: true}

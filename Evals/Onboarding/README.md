@@ -43,6 +43,11 @@ Validierungsweg verlangte. Die historischen `partial`-Urteile bleiben stehen;
 künftige Fallentwürfe trennen Orientierung und vollständigen Beitragsweg.
 Für diesen Abgleich wurden keine weiteren Modellaufrufe ausgeführt.
 
+Die [Routing-Fälle zur Skill-Zusammenlegung](rule-routing-merge-cases.json) vom
+27.12.2026 ersetzen `jobs-claim-source` und `near-source-only` für den neuen
+Zuschnitt. Das Suchergebnis steht im [Zusammenlegungsplan](../Skill-Engineering/Skill-Bedarf-Pilot/Zusammenlegungsplan.md);
+die Skill-Wahl durch Agenten ist **NOT RUN**.
+
 ## Einmalig vorbereiten
 
 - Exakten Git-SHA von `main` oder dem zu testenden Branch notieren; Rolle, Sprache, Datum, Umgebung und vorhandene Repository-/Browserrechte festhalten.

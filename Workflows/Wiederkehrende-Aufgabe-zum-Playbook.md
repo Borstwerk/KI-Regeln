@@ -36,8 +36,8 @@ situativ passende Skills einsetzen:
 | --- | --- |
 | Reale Schritte, Entscheidungen und Ausnahmen erheben | `requirements-elicitation` |
 | Ziel, Quellen, Scope, Rechte, Gate und Evidence delegieren | `delegation-contract` |
-| Kleine, überprüfbare Teiljobs ordnen | `task-graph` (nur bei komplexen Prozessen) |
-| Dokumentation passend zum Dokumenttyp herstellen | `docs-plan`, `how-to` oder `runbook` nur falls wirklich passend |
+| Kleine, überprüfbare Teiljobs ordnen | kein Skill; bei komplexen Prozessen [Task Graph und Loops](../Agentenarbeit/Task-Graph-und-Loops.md) |
+| Dokumentation passend zum Dokumenttyp herstellen | `docs-plan`, `technical-writing` oder `runbook` nur falls wirklich passend |
 | Verwendete Quellen-/Artefaktmenge begrenzen | `context-engineering` bei entsprechendem Bedarf |
 | Arbeit gegen objektive Evidenz prüfen und innerhalb des Scopes korrigieren | `verification-loop` |
 | Playbook nach nachgewiesenen Wiederholungsfehlern verbessern | [Skill-Verbesserung aus Evals und Fehlern](Skill-Verbesserung-aus-Evals-und-Fehlern.md) **nur bei echtem Skillproblem**; sonst lokale Prozesspflege |
