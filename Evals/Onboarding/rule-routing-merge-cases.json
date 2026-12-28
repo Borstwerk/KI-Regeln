@@ -4,7 +4,7 @@
   "held_out": false,
   "oracle_basis": "Kanonische Descriptions nach der Zusammenlegung vom 27.12.2026. Ersetzt für den neuen Zuschnitt near-source-only und jobs-claim-source aus rule-routing-cases.json; die alten Fälle bleiben für ihre aufgezeichneten Läufe unverändert.",
   "scoring_notes": [
-    "deprecated Skills dürfen als Suchtreffer erscheinen, aber nicht aktiviert werden.",
+    "Die Suche lässt deprecated Skills seit dem 28.12.2026 aus. Ein Agent darf sie auch dann nicht aktivieren, wenn ein Projekt sie nennt.",
     "Die Suche prüft nur, ob der erwartete Skill unter den ersten zehn Treffern steht. Die Wahl durch einen Agenten braucht einen eigenen Modelllauf."
   ],
   "deprecated_skills": ["how-to", "source-evaluation", "task-graph"],

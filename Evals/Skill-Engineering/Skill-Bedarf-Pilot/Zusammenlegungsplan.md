@@ -10,7 +10,7 @@ Drei Skills gehen in bestehenden Skills auf. Der Plan ordnet jede ihrer Regeln z
 | `source-evaluation` | `claim-verification` | für Opus entbehrlich in diesen Fällen, für Haiku SE-5 offen |
 | `task-graph` | `delegation-contract` | entbehrlich in diesen Fällen |
 
-`requirements-review` bleibt eigenständig: RR-4 ist offen und der Fall selbst nicht eindeutig.
+`requirements-review` gehört nicht dazu: RR-4 ist offen und der Fall selbst nicht eindeutig. Der Skill wurde am 28.12.2026 unabhängig davon archiviert, siehe [Skill-Streichliste](../../../Dokumentation/Skill-Streichliste.md).
 
 Die übernommenen Regeln sind Vorsorge, kein belegter Nutzen. Kein Zielskill wird dadurch in der Maturity hochgestuft.
 
@@ -277,7 +277,7 @@ Am 27.12.2026 für alle drei Skills auf einmal, statt wie geplant einzeln. Geän
 
 - **Suche ohne Modell,** alter und neuer Stand in Wegwerfkopien: In allen fünf Fällen mit Suchanfrage steht der erwartete Skill nach der Zusammenlegung unter den ersten zehn Treffern, vorher in drei. Die Anfragen sind zusammen mit den neuen Texten entstanden und kein unabhängiger Nachweis.
 - **Alte Routing-Fälle:** 13 von 15 Suchfällen bestehen weiter. Es fehlen genau `jobs-claim-source` und `near-source-only`, die den abgelösten Skill verlangen.
-- **„How-to“ als Suchwort** zeigte den abgelösten Skill am 27.12.2026 weiter zuerst. Seit dem 28.12.2026 lässt die Routing-Suche abgelöste Skills aus; die Suchläufe oben wurden danach nicht wiederholt.
+- **„How-to“ als Suchwort** zeigte den abgelösten Skill am 27.12.2026 weiter zuerst. Seit dem 28.12.2026 lässt die Routing-Suche abgelöste Skills aus. Wiederholung am selben Tag mit dem Stand nach der Archivierung: neue Fälle 5 von 5, „How-to Dokumentation“ findet `technical-writing`; alte Fälle 12 von 15. Neu fehlt `jobs-provenance-hygiene`, der den archivierten Skill `metadaten-hygiene` verlangt und auch ohne die Zusammenlegung fehlschlägt.
 - **Wortzahl:** `technical-writing` 212 → 273, `claim-verification` 211 → 274, `delegation-contract` 391 → 448.
 - **Menschliche Durchsicht:** 29 von 50 Urteilen zu den 18 Antworten aus Teil 1 der Lesemappe sind entschieden, alle zu `how-to` und alle wie beim Bewerter. 21 blieben unsicher, darunter alle zu `source-evaluation` und `task-graph`. Die Zusammenlegung stützt sich dort nur auf den geprüften Modellbewerter.
 
