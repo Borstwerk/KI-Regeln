@@ -1,9 +1,11 @@
 ---
 name: content-performance-analysis
-description: Analysiert reale Social-/Content-Performance aus nativen Plattformdaten oder verifizierten Exports gegen lokale Ziele, Content-Gruppen und Messfenster und leitet begrenzte Lernhypothesen ab. Verwenden für Reporting, Muster und Optimierung. Nicht zum Erfinden von Metriken, Benchmark-Orakeln oder kausalen Behauptungen aus Einzelposts verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Analysiert reale Social-/Content-Performance aus nativen Plattformdaten oder verifizierten Exports gegen lokale Ziele, Content-Gruppen und Messfenster und leitet begrenzte Lernhypothesen ab. Verwenden für Reporting, Muster und Optimierung. Nicht zum Erfinden von Metriken, Benchmark-Orakeln oder kausalen Behauptungen aus Einzelposts verwenden.
 ---
 
 # Content Performance Analysis
+
+> **Archiviert am 28.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

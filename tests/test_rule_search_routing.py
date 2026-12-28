@@ -178,6 +178,22 @@ class RuleRoutingTests(unittest.TestCase):
         self.assertEqual(content, self.content_files)
         self.assertEqual((self.root / "mara-project.json").read_bytes(), self.manifest)
 
+    def test_inactive_skills_are_neither_indexed_nor_listed(self):
+        archived, active = "Quality/Skills/spec-cases/SKILL.md", "Analysis/Skills/scope-review/SKILL.md"
+        for maturity in ("retired", "deprecated"):
+            with self.subTest(maturity=maturity):
+                catalog = copy.deepcopy(self.catalog)
+                catalog["skills"][1]["maturity"] = maturity
+                self.write("skill-catalog.yml", self.yaml_bytes(catalog))
+                self.commit(maturity)
+                metadata, files = search_rules.read_snapshot(self.root, routing=True)
+                self.assertNotIn(archived, files)
+                self.assertEqual(set(metadata["skills"]), {active})
+                self.assertEqual(metadata["routing_coverage"], {"skills": 1, "indexed_skills": 1})
+                self.assertEqual([s["id"] for s in search_rules.list_skills(self.root)["skills"]], ["scope-review"])
+                with self.assertRaisesRegex(search_rules.SearchError, "inactive"):
+                    search_rules.list_relations(self.root, skill_id="spec-cases")
+
     def test_skill_hits_are_enriched_candidates_and_routing_limit_is_ten(self):
         self.build()
         paths = [*self.skills, *sorted(set(self.routing_files) - set(self.skills))]

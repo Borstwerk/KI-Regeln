@@ -14,7 +14,7 @@ rules:
 
 skills:
   # Arbeitsweisen
-  # - Arbeitsweisen/Skills/reflektierender-dialog
+  # - Arbeitsweisen/Skills/reflektierender-dialog  # archiviert
   # - Arbeitsweisen/Skills/entscheidungsunterstuetzung
   # - Arbeitsweisen/Skills/ziel-reflexions-loop
 
@@ -48,19 +48,19 @@ skills:
 
   # Schnittstellen und Verträge
   # - Schnittstellen-und-Vertraege/Skills/interface-design
-  # - Schnittstellen-und-Vertraege/Skills/http-api-design
-  # - Schnittstellen-und-Vertraege/Skills/event-contract-design
+  # - Schnittstellen-und-Vertraege/Skills/http-api-design  # archiviert
+  # - Schnittstellen-und-Vertraege/Skills/event-contract-design  # archiviert
   # - Schnittstellen-und-Vertraege/Skills/contract-change-review
-  # - Schnittstellen-und-Vertraege/Skills/interface-review
+  # - Schnittstellen-und-Vertraege/Skills/interface-review  # archiviert
 
   # Infrastruktur und DevOps
-  # - Infrastruktur-und-DevOps/Skills/infrastructure-as-code
-  # - Infrastruktur-und-DevOps/Skills/infrastructure-change-review
+  # - Infrastruktur-und-DevOps/Skills/infrastructure-as-code  # archiviert
+  # - Infrastruktur-und-DevOps/Skills/infrastructure-change-review  # archiviert
   # - Infrastruktur-und-DevOps/Skills/ci-pipeline-design
-  # - Infrastruktur-und-DevOps/Skills/container-build
+  # - Infrastruktur-und-DevOps/Skills/container-build  # archiviert
   # - Infrastruktur-und-DevOps/Skills/deployment-strategy
-  # - Infrastruktur-und-DevOps/Skills/gitops-design
-  # - Infrastruktur-und-DevOps/Skills/infrastructure-review
+  # - Infrastruktur-und-DevOps/Skills/gitops-design  # archiviert
+  # - Infrastruktur-und-DevOps/Skills/infrastructure-review  # archiviert
 
   # Reliability und System-Observability
   # - Reliability-und-System-Observability/Skills/slo-design
@@ -69,49 +69,49 @@ skills:
   # - Reliability-und-System-Observability/Skills/incident-response
   # - Reliability-und-System-Observability/Skills/incident-postmortem
   # - Reliability-und-System-Observability/Skills/capacity-planning
-  # - Reliability-und-System-Observability/Skills/resilience-experiment
+  # - Reliability-und-System-Observability/Skills/resilience-experiment  # archiviert
   # - Reliability-und-System-Observability/Skills/reliability-review
 
   # Data Engineering
-  # - Data-Engineering/Skills/data-pipeline-design
+  # - Data-Engineering/Skills/data-pipeline-design  # archiviert
   # - Data-Engineering/Skills/data-ingestion-design
-  # - Data-Engineering/Skills/data-transformation-design
-  # - Data-Engineering/Skills/analytical-data-modeling
+  # - Data-Engineering/Skills/data-transformation-design  # archiviert
+  # - Data-Engineering/Skills/analytical-data-modeling  # archiviert
   # - Data-Engineering/Skills/data-quality-design
   # - Data-Engineering/Skills/data-contract-design
   # - Data-Engineering/Skills/data-lineage-analysis
-  # - Data-Engineering/Skills/data-orchestration-design
+  # - Data-Engineering/Skills/data-orchestration-design  # archiviert
   # - Data-Engineering/Skills/data-engineering-review
 
   # Software Architecture und System Design
   # - Software-Architecture-und-System-Design/Skills/architecture-baseline
   # - Software-Architecture-und-System-Design/Skills/system-design
-  # - Software-Architecture-und-System-Design/Skills/architecture-decomposition
+  # - Software-Architecture-und-System-Design/Skills/architecture-decomposition  # archiviert
   # - Software-Architecture-und-System-Design/Skills/architecture-tradeoff-analysis
   # - Software-Architecture-und-System-Design/Skills/architecture-evolution
   # - Software-Architecture-und-System-Design/Skills/architecture-conformance-review
-  # - Software-Architecture-und-System-Design/Skills/architecture-review
+  # - Software-Architecture-und-System-Design/Skills/architecture-review  # archiviert
 
   # Requirements und Spezifikations-Engineering
-  # - Requirements-und-Spezifikations-Engineering/Skills/requirements-baseline
+  # - Requirements-und-Spezifikations-Engineering/Skills/requirements-baseline  # archiviert
   # - Requirements-und-Spezifikations-Engineering/Skills/requirements-elicitation
-  # - Requirements-und-Spezifikations-Engineering/Skills/requirements-specification
+  # - Requirements-und-Spezifikations-Engineering/Skills/requirements-specification  # archiviert
   # - Requirements-und-Spezifikations-Engineering/Skills/acceptance-criteria-design
-  # - Requirements-und-Spezifikations-Engineering/Skills/requirements-traceability
-  # - Requirements-und-Spezifikations-Engineering/Skills/requirements-change-analysis
-  # - Requirements-und-Spezifikations-Engineering/Skills/requirements-validation
-  # - Requirements-und-Spezifikations-Engineering/Skills/requirements-review
+  # - Requirements-und-Spezifikations-Engineering/Skills/requirements-traceability  # archiviert
+  # - Requirements-und-Spezifikations-Engineering/Skills/requirements-change-analysis  # archiviert
+  # - Requirements-und-Spezifikations-Engineering/Skills/requirements-validation  # archiviert
+  # - Requirements-und-Spezifikations-Engineering/Skills/requirements-review  # archiviert
 
   # Social Media und Content-Präsenz
-  # - Social-Media-und-Content-Praesenz/Skills/content-presence-baseline
-  # - Social-Media-und-Content-Praesenz/Skills/social-content-strategy
-  # - Social-Media-und-Content-Praesenz/Skills/editorial-planning
-  # - Social-Media-und-Content-Praesenz/Skills/social-content-design
-  # - Social-Media-und-Content-Praesenz/Skills/platform-content-adaptation
-  # - Social-Media-und-Content-Praesenz/Skills/content-repurposing
-  # - Social-Media-und-Content-Praesenz/Skills/community-engagement
-  # - Social-Media-und-Content-Praesenz/Skills/content-performance-analysis
-  # - Social-Media-und-Content-Praesenz/Skills/content-presence-review
+  # - Social-Media-und-Content-Praesenz/Skills/content-presence-baseline  # archiviert
+  # - Social-Media-und-Content-Praesenz/Skills/social-content-strategy  # archiviert
+  # - Social-Media-und-Content-Praesenz/Skills/editorial-planning  # archiviert
+  # - Social-Media-und-Content-Praesenz/Skills/social-content-design  # archiviert
+  # - Social-Media-und-Content-Praesenz/Skills/platform-content-adaptation  # archiviert
+  # - Social-Media-und-Content-Praesenz/Skills/content-repurposing  # archiviert
+  # - Social-Media-und-Content-Praesenz/Skills/community-engagement  # archiviert
+  # - Social-Media-und-Content-Praesenz/Skills/content-performance-analysis  # archiviert
+  # - Social-Media-und-Content-Praesenz/Skills/content-presence-review  # archiviert
 
   # Dokumentationserstellung
   # - Dokumentationserstellung/Skills/docs-plan
@@ -166,8 +166,8 @@ skills:
   # - Testing-und-QA/Skills/test-design
   # - Testing-und-QA/Skills/integration-testing
   # - Testing-und-QA/Skills/contract-testing
-  # - Testing-und-QA/Skills/e2e-testing
-  # - Testing-und-QA/Skills/flaky-test-diagnosis
+  # - Testing-und-QA/Skills/e2e-testing  # archiviert
+  # - Testing-und-QA/Skills/flaky-test-diagnosis  # archiviert
   # - Testing-und-QA/Skills/failure-testing
   # - Testing-und-QA/Skills/exploratory-testing
   # - Testing-und-QA/Skills/test-suite-review

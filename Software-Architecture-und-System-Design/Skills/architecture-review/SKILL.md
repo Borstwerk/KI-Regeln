@@ -1,9 +1,11 @@
 ---
 name: architecture-review
-description: Auditiert ein Softwaresystem oder Systemdesign unabhängig auf Drivers, Kontext, Grenzen, Ownership, Runtime-Flows, State, Quality-Trade-offs, Patterns, Technologie, Evolution, Evidence und Conformance. Verwenden für breite Architektur-, Systemdesign- oder Readiness-Reviews. Nicht als Implementierungs-, Code-Review- oder automatische Re-Architecture verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Auditiert ein Softwaresystem oder Systemdesign unabhängig auf Drivers, Kontext, Grenzen, Ownership, Runtime-Flows, State, Quality-Trade-offs, Patterns, Technologie, Evolution, Evidence und Conformance. Verwenden für breite Architektur-, Systemdesign- oder Readiness-Reviews. Nicht als Implementierungs-, Code-Review- oder automatische Re-Architecture verwenden.
 ---
 
 # Architecture Review
+
+> **Archiviert am 28.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

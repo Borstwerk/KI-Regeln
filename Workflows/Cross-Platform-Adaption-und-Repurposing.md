@@ -1,5 +1,7 @@
 # Workflow: Cross-Platform-Adaption und Repurposing
 
+> **Archiviert:** `content-repurposing`, `platform-content-adaptation`, `social-content-design`, `editorial-planning`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Ziel
 
 Eine belastbare Kernidee oder ein Source-Asset mehrfach nutzen, ohne Copy-Paste, Claim-Drift oder Low-Value-Reupload.

@@ -1,9 +1,11 @@
 ---
 name: community-engagement
-description: Entwirft Community-Dialog, Replies, Antwortprioritäten, Moderations- und Eskalationsvorschläge für Kommentare, Mentions oder Community-Beiträge. Verwenden für glaubwürdige Interaktion und Community-Pflege. Nicht als automatischer Reply-/DM-/Delete-/Block-Skill oder für Fake-Engagement verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Entwirft Community-Dialog, Replies, Antwortprioritäten, Moderations- und Eskalationsvorschläge für Kommentare, Mentions oder Community-Beiträge. Verwenden für glaubwürdige Interaktion und Community-Pflege. Nicht als automatischer Reply-/DM-/Delete-/Block-Skill oder für Fake-Engagement verwenden.
 ---
 
 # Community Engagement
+
+> **Archiviert am 28.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

@@ -1,5 +1,7 @@
 # Workflow – Inhaltsprovenienz und Metadatenhygiene
 
+> **Archiviert:** `metadaten-hygiene`. Nicht mehr wählen; wo der Text den Skill nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Ziel
 
 Vorhandene Dateien oder Inhalte zuerst auf belegbare Provenienz- und Metadatensignale prüfen und nur bei einem ausdrücklich autorisierten Hygiene-/Privacy-Ziel ein begrenztes, verifizierbares Change Set anwenden.

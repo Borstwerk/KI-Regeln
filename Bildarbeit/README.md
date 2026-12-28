@@ -1,5 +1,7 @@
 # Bildarbeit mit generativer KI
 
+> **Archiviert:** `logo-design`. Nicht mehr wählen; wo der Text den Skill nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 Dieser Bereich beschreibt allgemeine Regeln für die Planung, Erzeugung, Prüfung, Korrektur und Freigabe konsistenter Bildserien mit generativer KI.
 
 Ziel ist nicht, möglichst schnell möglichst viele schöne Einzelbilder zu erzeugen. Ziel ist eine **konsistente visuelle Produktion**, in der wiederkehrende Figuren, Objekte, Orte, Stil, Größenverhältnisse, Zustände und Szenenlogik zuverlässig zusammenpassen.

@@ -1,9 +1,11 @@
 ---
 name: requirements-baseline
-description: Erfasst bestehende Requirements, Stakeholder-/Quellenbezug, Scope, Status, Annahmen, Konflikte, Acceptance-/Traceability-Abdeckung und offene Lücken als belastbare Ausgangslage. Verwenden vor Änderungen an bestehenden Spezifikationen oder wenn unklar ist, welche Anforderungen aktuell tatsächlich gelten. Nicht als neue Elicitation, Re-Spezifikation oder Implementierungsskill verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Erfasst bestehende Requirements, Stakeholder-/Quellenbezug, Scope, Status, Annahmen, Konflikte, Acceptance-/Traceability-Abdeckung und offene Lücken als belastbare Ausgangslage. Verwenden vor Änderungen an bestehenden Spezifikationen oder wenn unklar ist, welche Anforderungen aktuell tatsächlich gelten. Nicht als neue Elicitation, Re-Spezifikation oder Implementierungsskill verwenden.
 ---
 
 # Requirements Baseline
+
+> **Archiviert am 28.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

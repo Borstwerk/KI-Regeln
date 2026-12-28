@@ -1,5 +1,7 @@
 # Workflow – Backfill und Reprocessing
 
+> **Archiviert:** `data-transformation-design`, `data-orchestration-design`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Ziel
 
 Historische Daten kontrolliert neu verarbeiten, ohne Duplikate, unbemerkte Semantikänderungen oder Downstreamkorruption zu erzeugen.

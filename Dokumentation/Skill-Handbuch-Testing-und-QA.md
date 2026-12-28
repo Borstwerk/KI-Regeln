@@ -1,5 +1,7 @@
 # Skill-Handbuch – Testing und QA
 
+> **Archiviert:** `e2e-testing`, `flaky-test-diagnosis`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 Dieser Zusatz erklärt die Skills aus `../Testing-und-QA/` in menschenlesbarer Form.
 
 ## Schnellauswahl

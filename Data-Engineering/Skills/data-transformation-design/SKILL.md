@@ -1,9 +1,11 @@
 ---
 name: data-transformation-design
-description: Entwirft oder prüft Transformationen mit Input-/Output-Grain, Joins, Filter, Aggregationen, Zeit-/Nullsemantik, inkrementeller Verarbeitung und Backfillfähigkeit. Verwenden bei ETL-/ELT-Logik und Materialisierungsfragen. Nicht als allgemeiner SQL-Optimierungs-, Analytics-Modellierungs- oder ungefragter Backfill-Ausführungsskill verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Entwirft oder prüft Transformationen mit Input-/Output-Grain, Joins, Filter, Aggregationen, Zeit-/Nullsemantik, inkrementeller Verarbeitung und Backfillfähigkeit. Verwenden bei ETL-/ELT-Logik und Materialisierungsfragen. Nicht als allgemeiner SQL-Optimierungs-, Analytics-Modellierungs- oder ungefragter Backfill-Ausführungsskill verwenden.
 ---
 
 # Data Transformation Design
+
+> **Archiviert am 28.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

@@ -1,9 +1,11 @@
 ---
 name: editorial-planning
-description: Übersetzt eine bestätigte Content-Strategie in realistische Backlogs, Serien, Formate, Kadenz, Produktionsstatus und Kalender-Slots. Verwenden für Content-Kalender und Produktionsplanung. Nicht als Scheduling-, Publishing- oder universelle Posting-Frequenz-Optimierung verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Übersetzt eine bestätigte Content-Strategie in realistische Backlogs, Serien, Formate, Kadenz, Produktionsstatus und Kalender-Slots. Verwenden für Content-Kalender und Produktionsplanung. Nicht als Scheduling-, Publishing- oder universelle Posting-Frequenz-Optimierung verwenden.
 ---
 
 # Editorial Planning
+
+> **Archiviert am 28.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

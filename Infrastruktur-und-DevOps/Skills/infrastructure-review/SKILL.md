@@ -1,9 +1,11 @@
 ---
 name: infrastructure-review
-description: Auditiert eine Infrastruktur-/DevOps-Lösung unabhängig auf Desired State, Ownership, Drift, State, Environments, CI, Build-Artefakte, Deployment, GitOps, Permissions, Policies, Recovery und Evidence. Verwenden für größere Brownfield- oder Release-Audits. Nicht als Pentest, SLO-Review oder tatsächliche Infrastrukturänderung verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Auditiert eine Infrastruktur-/DevOps-Lösung unabhängig auf Desired State, Ownership, Drift, State, Environments, CI, Build-Artefakte, Deployment, GitOps, Permissions, Policies, Recovery und Evidence. Verwenden für größere Brownfield- oder Release-Audits. Nicht als Pentest, SLO-Review oder tatsächliche Infrastrukturänderung verwenden.
 ---
 
 # Infrastructure Review
+
+> **Archiviert am 28.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

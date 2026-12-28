@@ -1,5 +1,7 @@
 # Workflow: Editorialplan und Content-Produktion
 
+> **Archiviert:** `social-content-strategy`, `editorial-planning`, `social-content-design`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Ziel
 
 Aus bestätigter Content-Strategie einen realistischen Produktionsfluss bis zum publish-bereiten Draft erzeugen.

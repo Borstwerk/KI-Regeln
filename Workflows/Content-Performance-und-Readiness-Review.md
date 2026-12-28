@@ -1,5 +1,7 @@
 # Workflow: Content Performance und Readiness Review
 
+> **Archiviert:** `content-performance-analysis`, `content-presence-baseline`, `content-presence-review`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Ziel
 
 Eine laufende Content-Präsenz mit realer Performance- und Community-Evidence prüfen und begrenzte nächste Entscheidungen ableiten.

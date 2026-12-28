@@ -1,5 +1,7 @@
 # Workflow – Produktionsincident
 
+> **Archiviert:** `infrastructure-change-review`. Nicht mehr wählen; wo der Text den Skill nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Ziel
 
 Einen aktiven Produktions- oder Betriebsincident von bestätigter Wirkung bis zu frisch verifizierter Recovery kontrolliert bearbeiten.

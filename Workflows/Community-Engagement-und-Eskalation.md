@@ -1,5 +1,7 @@
 # Workflow: Community Engagement und Eskalation
 
+> **Archiviert:** `community-engagement`. Nicht mehr wählen; wo der Text den Skill nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Ziel
 
 Kommentare, Mentions und Community-Interaktionen konsistent, menschlich und risikobewusst behandeln.

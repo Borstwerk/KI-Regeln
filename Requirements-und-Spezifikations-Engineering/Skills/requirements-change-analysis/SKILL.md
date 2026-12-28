@@ -1,9 +1,11 @@
 ---
 name: requirements-change-analysis
-description: Analysiert Änderungen an bestehenden oder baselinierten Requirements auf semantische Differenz, Stakeholder-/Zielwirkung, Traceability, Downstream-Impact, Migration und Supersession. Verwenden vor relevanten Requirement Changes. Nicht als automatischer Rewrite-, Implementierungs-, Contract- oder Deployment-Skill verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Analysiert Änderungen an bestehenden oder baselinierten Requirements auf semantische Differenz, Stakeholder-/Zielwirkung, Traceability, Downstream-Impact, Migration und Supersession. Verwenden vor relevanten Requirement Changes. Nicht als automatischer Rewrite-, Implementierungs-, Contract- oder Deployment-Skill verwenden.
 ---
 
 # Requirements Change Analysis
+
+> **Archiviert am 28.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

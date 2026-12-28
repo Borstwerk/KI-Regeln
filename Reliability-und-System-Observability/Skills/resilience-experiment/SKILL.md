@@ -1,9 +1,11 @@
 ---
 name: resilience-experiment
-description: Plant oder prüft kontrollierte systemische Resilience-Experimente mit Steady State, Hypothese, realistischer Störung, Environment, Blast Radius, Observation, Abort, Recovery, Gates und Evidence. Verwenden für Chaos Engineering und Game Days. Nicht als gewöhnlichen Failure-Test oder ungefragte produktive Fault Injection verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Plant oder prüft kontrollierte systemische Resilience-Experimente mit Steady State, Hypothese, realistischer Störung, Environment, Blast Radius, Observation, Abort, Recovery, Gates und Evidence. Verwenden für Chaos Engineering und Game Days. Nicht als gewöhnlichen Failure-Test oder ungefragte produktive Fault Injection verwenden.
 ---
 
 # Resilience Experiment
+
+> **Archiviert am 28.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

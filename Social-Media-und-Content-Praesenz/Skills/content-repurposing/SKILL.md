@@ -1,9 +1,11 @@
 ---
 name: content-repurposing
-description: Gewinnt aus einem vorhandenen Source-Asset mehrere eigenständige, belegte Content-Derivatives und ordnet sie passenden Formaten oder Plattformen zu. Verwenden für Blog-/Newsletter-/Podcast-/Video-/Post-Repurposing. Nicht für erfundene Erweiterungen, Low-Value-Reuploads oder reine Medienbearbeitung verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Gewinnt aus einem vorhandenen Source-Asset mehrere eigenständige, belegte Content-Derivatives und ordnet sie passenden Formaten oder Plattformen zu. Verwenden für Blog-/Newsletter-/Podcast-/Video-/Post-Repurposing. Nicht für erfundene Erweiterungen, Low-Value-Reuploads oder reine Medienbearbeitung verwenden.
 ---
 
 # Content Repurposing
+
+> **Archiviert am 28.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

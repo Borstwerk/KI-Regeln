@@ -1,5 +1,7 @@
 # Workflow: Acceptance, Traceability und Handoff
 
+> **Archiviert:** `requirements-traceability`, `requirements-validation`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Ziel
 
 Ein bestehendes Requirement-Set für Design, Testing oder andere Downstream-Disziplinen so vorbereiten, dass Erfüllungsabsicht, Herkunft und relevante Abhängigkeiten nachvollziehbar sind.

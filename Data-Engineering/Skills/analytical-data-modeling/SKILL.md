@@ -1,9 +1,11 @@
 ---
 name: analytical-data-modeling
-description: Entwirft oder prüft analytische Datasets aus Consumerfragen, Grain, Schlüsseln, Measures, Dimensionen, Zeitbezug und Historisierung. Verwenden bei Warehouse-/Mart-/Semantic-Model-Fragen. Nicht als operatives Datenbankdesign oder automatische Star-Schema-/Data-Vault-Vorgabe verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Entwirft oder prüft analytische Datasets aus Consumerfragen, Grain, Schlüsseln, Measures, Dimensionen, Zeitbezug und Historisierung. Verwenden bei Warehouse-/Mart-/Semantic-Model-Fragen. Nicht als operatives Datenbankdesign oder automatische Star-Schema-/Data-Vault-Vorgabe verwenden.
 ---
 
 # Analytical Data Modeling
+
+> **Archiviert am 28.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

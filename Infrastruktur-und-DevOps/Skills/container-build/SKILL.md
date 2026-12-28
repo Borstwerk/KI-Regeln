@@ -1,9 +1,11 @@
 ---
 name: container-build
-description: Entwirft oder prüft reproduzierbare Container-Builds und den Runtime-Vertrag eines Images einschließlich Build-/Runtime-Trennung, Base Image, Dependencies, Secrets, User, Signals, Health und Konfiguration. Verwenden bei Dockerfile, BuildKit, Podman, Buildah, Buildpacks oder OCI-Images. Nicht als vollständigen Container-Security-Review verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Entwirft oder prüft reproduzierbare Container-Builds und den Runtime-Vertrag eines Images einschließlich Build-/Runtime-Trennung, Base Image, Dependencies, Secrets, User, Signals, Health und Konfiguration. Verwenden bei Dockerfile, BuildKit, Podman, Buildah, Buildpacks oder OCI-Images. Nicht als vollständigen Container-Security-Review verwenden.
 ---
 
 # Container Build
+
+> **Archiviert am 28.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

@@ -92,17 +92,17 @@ Der optionale Index ersetzt keinen Router-Read und ist keine Voraussetzung für 
 | „Analysiere dieses Unternehmen fundamental oder ordne die neuesten Quartalszahlen ein.“ | Finanzen + Recherche für aktuelle Evidence |
 | „Bewerte dieses Unternehmen mit DCF oder vergleichbaren Unternehmen.“ | Finanzen + Recherche für aktuelle Evidence |
 | „Erstelle oder prüfe eine Bildserie.“ | Bildarbeit |
-| „Entwickle, kritisiere oder überarbeite ein Logo / Brand Mark.“ | Bildarbeit → `logo-design` |
+| „Entwickle, kritisiere oder überarbeite ein Logo / Brand Mark.“ | Bildarbeit; ohne eigenen Skill, `logo-design` ist archiviert |
 | „Baue oder prüfe diese Website.“ | Webentwicklung |
 | „Finde die Ursache dieses Fehlers.“ | Programmieren / Diagnose, je nach System weitere Fachdomänen |
 | „Räum diesen gewachsenen Code auf, er soll danach dasselbe tun.“ / „Wie steht es um unsere Codequalität?“ | Programmieren → `refactoring` |
-| „Was steckt in dieser kompilierten EXE/DLL ohne Quellcode?“ | Reverse Engineering und Binäranalyse → `binary-triage` für unbekannten Typ, `binary-analysis` für konkrete Verhaltensfragen |
+| „Was steckt in dieser kompilierten EXE/DLL ohne Quellcode?“ | Reverse Engineering und Binäranalyse → `binary-analysis`; `binary-triage` ist archiviert, einen unbekannten Typ zuerst ohne Skill einordnen |
 | „Dokumentiere diese Datenbanktabelle.“ | Dokumentationserstellung + Datenbanken |
 | „Mach diese komplexe Erklärung, Entscheidung oder Review auf einen Blick erfassbar.“ | Dokumentationserstellung → `visual-answer` |
 | „Kläre, was dieses Feature eigentlich können soll.“ | Requirements und Spezifikations-Engineering |
 | „Baue eine langfristig nutzbare Wissensbasis.“ | Wissensmanagement |
 | „Welche Provenienz-, Geräte- oder Bearbeitungshinweise stecken in dieser Datei?“ | Sicherheit → `inhaltsprovenienz-review` |
-| „Erstelle aus meiner Datei eine Sharing-Kopie ohne GPS- oder unnötige Autor-Metadaten.“ | Sicherheit → `metadaten-hygiene`, bei Bedarf vorher `inhaltsprovenienz-review` |
+| „Erstelle aus meiner Datei eine Sharing-Kopie ohne GPS- oder unnötige Autor-Metadaten.“ | Sicherheit; Bereinigung ohne eigenen Skill (`metadaten-hygiene` ist archiviert), bei Bedarf vorher `inhaltsprovenienz-review` |
 
 Die Tabelle ist keine vollständige Routingmatrix. Ein Auftrag kann mehrere Domänen berühren; trotzdem gilt: **so wenig Werkzeuge wie möglich, so viele wie nötig**.
 

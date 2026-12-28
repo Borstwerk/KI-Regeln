@@ -1,9 +1,11 @@
 ---
 name: gitops-design
-description: Entwirft oder prüft GitOps-Workflows mit versioniertem Desired State, Pull-/Controller-Reconciliation, Sync, Drift, Prune, Self-Heal, Repository-/Branch-Gates und Controller-Rechten. Verwenden bei Argo CD, Flux oder ähnlichen Continuous-Reconciliation-Systemen. Nicht für allgemeine Git-Nutzung oder einmalige IaC-Applies verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Entwirft oder prüft GitOps-Workflows mit versioniertem Desired State, Pull-/Controller-Reconciliation, Sync, Drift, Prune, Self-Heal, Repository-/Branch-Gates und Controller-Rechten. Verwenden bei Argo CD, Flux oder ähnlichen Continuous-Reconciliation-Systemen. Nicht für allgemeine Git-Nutzung oder einmalige IaC-Applies verwenden.
 ---
 
 # GitOps Design
+
+> **Archiviert am 28.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

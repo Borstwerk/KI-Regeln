@@ -14,7 +14,7 @@ Der Skill-Katalog beantwortet zusätzlich:
 
 ## Aktueller Bestand
 
-Der Katalog enthält aktuell 156 zentrale Skills:
+Der Katalog enthält aktuell 156 zentrale Skills. Davon sind 120 aktiv und 36 archiviert (`retired`). Die Zahlen je Bereich zählen beide:
 
 - Arbeitsweisen: 4;
 - Agentenarbeit: 8;
@@ -95,7 +95,7 @@ Für neue Nutzung nicht mehr empfohlen. Ersatz oder Migration ist dokumentiert.
 
 ### retired
 
-Nicht mehr aktiv angeboten. Historie bleibt nachvollziehbar.
+Archiviert: nicht mehr aktiv angeboten, Datei und Text bleiben am selben Ort. Siehe [Archivieren](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren).
 
 ## Eval Coverage
 

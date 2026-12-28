@@ -1,5 +1,7 @@
 # Sicherheit
 
+> **Archiviert:** `metadaten-hygiene`. Nicht mehr wählen; wo der Text den Skill nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 Dieser Bereich bündelt allgemeine Sicherheitsregeln für KI-Agenten, Skills, externe Inhalte, Tools, Dateien und agentische Workflows.
 
 ## Einstieg nach Arbeitsfrage
