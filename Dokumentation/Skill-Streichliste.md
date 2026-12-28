@@ -1,6 +1,6 @@
 # Skill-Streichliste – Vorschlag
 
-**Stand:** 28.12.2026 · **Status:** Vorschlag, noch nicht entschieden. Es wurde nichts gelöscht, verschoben oder zusammengelegt.
+**Stand:** 28.12.2026 · **Status:** Vorschlag, noch nicht umgesetzt. Entschieden ist nur: Es wird **archiviert, nicht gelöscht**, und die Links bleiben gültig.
 
 Das Repository entstand, als Modelle noch mehr Anleitung brauchten. Diese Liste schlägt für jeden der 156 Skills vor, was mit ihm geschehen soll.
 
@@ -48,6 +48,16 @@ Allgemeines Fachwissen allein reicht nicht, das bringt ein aktuelles Modell mit.
 | [`skill-security-review`](../Sicherheit/Skills/skill-security-review/SKILL.md) | `prompt-injection-review` |
 | [`tool-permission-review`](../Sicherheit/Skills/tool-permission-review/SKILL.md) | – |
 | [`test-design`](../Testing-und-QA/Skills/test-design/SKILL.md) | `test-strategy`, `failure-testing` |
+
+## Was Archivieren heißt
+
+- **Der Text bleibt vollständig erhalten**, am selben Ort. Links aus anderen Projekten und innerhalb des Repositories funktionieren weiter.
+- **Oben steht ein Hinweis:** archiviert, nicht für neue Aufgaben wählen, wenn vorhanden mit dem Skill, der übernimmt.
+- **Der Katalog führt den Skill als `retired`.** Handbuch, Suche und Workflows müssen dazu angepasst werden, damit sie ihn nicht mehr vorschlagen; die Suche wertet den Status bisher nicht aus.
+- **Zurückholen ist einfach:** Hinweis entfernen und den alten Stand im Katalog wiederherstellen.
+
+Dasselbe gilt für Skills, deren Kern ein anderer übernimmt; sie heißen im Katalog `deprecated`.
+
 
 ## Woher die Zahlen kommen
 
@@ -384,14 +394,13 @@ Ein Pfeil (→) nennt den Skill, der den brauchbaren Kern übernimmt.
 ## Unsichere Fälle
 
 - **`deployment-strategy`** kommt in drei Repos vor und soll trotzdem weg, weil kein passender Skill übrig bleibt.
-- **`knowledge-*` und `database-query-review`** werden vor allem in einem Projekt benutzt. Vor dem Archivieren mit den kurzen Fassungen dort abgleichen, damit nichts verloren geht.
+- **`knowledge-*` und `database-query-review`** werden vor allem in einem Projekt benutzt. Beim Archivieren mit den kurzen Fassungen dort abgleichen, damit nichts verloren geht.
 - **`metadaten-hygiene`** ist nirgends genannt, könnte vor Veröffentlichungen aber nützlich sein.
 - **Kleinere Modelle** profitieren stärker von Checklisten. Wer sie weiter einsetzt, verliert durch die Kürzung mehr.
 
 ## Vor dem ersten Schritt klären
 
 1. **[PR 123](https://github.com/Borstwerk/KI-Regeln/pull/123) abschließen.** Er legt `how-to`, `source-evaluation` und `task-graph` bereits so zusammen, wie es hier steht.
-2. **Alten Stand markieren.** Ein Git-Tag hält alle Skills auffindbar.
-3. **Verweise stehen lassen.** Andere Repos verlinken direkt auf einzelne `SKILL.md`. An den alten Pfaden muss ein kurzer Hinweis bleiben.
-4. **Workflows anpassen.** 38 von 51 Workflow-Dateien nennen mindestens einen Skill, der übernommen oder archiviert werden soll.
-5. **In kleinen Schritten vorgehen.** Zuerst die 36 nirgends genannten Skills, danach je ein Bereich pro Änderung.
+2. **Alten Stand markieren.** Ein Git-Tag hält zusätzlich den Gesamtstand vor dem Umbau fest.
+3. **Workflows anpassen.** 38 von 51 Workflow-Dateien nennen mindestens einen Skill, der übernommen oder archiviert werden soll.
+4. **In kleinen Schritten vorgehen.** Zuerst die 36 nirgends genannten Skills, danach je ein Bereich pro Änderung.
