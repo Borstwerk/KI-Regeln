@@ -22,7 +22,7 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from tools.check_public_entrypoints import PROJECT_CORE, MAX_PROJECT_BYTES, MAX_PROJECT_FILE_BYTES, validate_project_manifest
-from tools.rule_relations import derive_relations
+from tools.rule_relations import INACTIVE_MATURITY, derive_relations
 
 QMD_VERSION = '2.8.3'
 BRIDGE = Path(__file__).with_name('search_rules_qmd.mjs')
@@ -167,7 +167,8 @@ def read_snapshot(root, revision=None, routing=False):
                     raise SearchError('Invalid routing facet: area must be a nonempty string.')
                 if not isinstance(item.get('purpose'), str) or len(item['purpose'].strip()) < 20:
                     raise SearchError('Invalid routing facet: purpose must be a string of at least 20 characters.')
-                skill_entries[path] = item
+                if item.get('maturity') not in INACTIVE_MATURITY:
+                    skill_entries[path] = item
             if (not isinstance(workflows.get('workflows'), list)
                     or any(not isinstance(path, str) or not path.startswith('Workflows/') or not path.endswith('.md')
                            for path in workflows['workflows'])):
@@ -418,7 +419,7 @@ def relation_subset(metadata, skill_id=None, workflow=None, checkpoint=None):
     edges = metadata['routing_relations']
     if skill_id is not None:
         if skill_id not in {skill['id'] for skill in metadata['skills'].values()}:
-            raise SearchError('Unknown canonical skill ID: ' + skill_id)
+            raise SearchError('Unknown or inactive canonical skill ID: ' + skill_id)
         node = 'skill:' + skill_id
         return [edge for edge in edges if (edge['type'] == 'related' and edge['from'] == node)
                 or (edge['type'] == 'mentions' and edge['to'] == node)]
@@ -519,6 +520,8 @@ def list_skills(root, limit=None, cursor=None):
         descriptors = []
         for entry in catalog['skills']:
             path = entry['path']
+            if path not in metadata['skills']:  # archived or replaced
+                continue
             lists = {}
             for field in ('capabilities', 'related'):
                 values = entry.get(field, [])

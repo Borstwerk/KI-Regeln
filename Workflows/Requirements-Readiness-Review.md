@@ -1,5 +1,7 @@
 # Workflow: Requirements Readiness Review
 
+> **Archiviert:** `requirements-baseline`, `requirements-validation`, `requirements-traceability`, `requirements-review`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Ziel
 
 Ein Requirements-Paket vor einem lokalen Architecture-, Delivery- oder anderen Handoff-Gate unabhängig auf fachliche Tragfähigkeit, Evidence und offene Risiken prüfen.

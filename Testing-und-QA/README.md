@@ -1,5 +1,7 @@
 # Testing und QA
 
+> **Archiviert:** `e2e-testing`, `flaky-test-diagnosis`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 Dieser Bereich bündelt allgemeine, technologie- und frameworkneutrale Regeln für Softwaretesting und Qualitätsevidence.
 
 ## Einstieg nach Arbeitsfrage

@@ -132,7 +132,7 @@ Bei abhängigen oder parallelen Teilaufträgen `../../Task-Graph-und-Loops.md` n
 
 ## Was aus den alten Dateien wird
 
-Die drei `SKILL.md` bleiben am selben Pfad und werden zu kurzen Hinweisen. So laufen Verweise aus lokalen Projekten nicht ins Leere. Beispiel für `how-to`:
+Die drei `SKILL.md` bleiben am selben Pfad und beginnen mit einem kurzen Hinweis. So laufen Verweise aus lokalen Projekten nicht ins Leere. Der bisherige Text steht seit dem 28.12.2026 darunter im Abschnitt „Bisheriger Text“, nach der Regel [Archivieren](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren). Beispiel für den Hinweis bei `how-to`:
 
 ```markdown
 ---
@@ -277,7 +277,7 @@ Am 27.12.2026 für alle drei Skills auf einmal, statt wie geplant einzeln. Geän
 
 - **Suche ohne Modell,** alter und neuer Stand in Wegwerfkopien: In allen fünf Fällen mit Suchanfrage steht der erwartete Skill nach der Zusammenlegung unter den ersten zehn Treffern, vorher in drei. Die Anfragen sind zusammen mit den neuen Texten entstanden und kein unabhängiger Nachweis.
 - **Alte Routing-Fälle:** 13 von 15 Suchfällen bestehen weiter. Es fehlen genau `jobs-claim-source` und `near-source-only`, die den abgelösten Skill verlangen.
-- **„How-to“ als Suchwort** zeigt den abgelösten Skill weiter zuerst, mit Hinweis auf den Ersatz.
+- **„How-to“ als Suchwort** zeigte den abgelösten Skill am 27.12.2026 weiter zuerst. Seit dem 28.12.2026 lässt die Routing-Suche abgelöste Skills aus; die Suchläufe oben wurden danach nicht wiederholt.
 - **Wortzahl:** `technical-writing` 212 → 273, `claim-verification` 211 → 274, `delegation-contract` 391 → 448.
 - **Menschliche Durchsicht:** 29 von 50 Urteilen zu den 18 Antworten aus Teil 1 der Lesemappe sind entschieden, alle zu `how-to` und alle wie beim Bewerter. 21 blieben unsicher, darunter alle zu `source-evaluation` und `task-graph`. Die Zusammenlegung stützt sich dort nur auf den geprüften Modellbewerter.
 
@@ -288,7 +288,7 @@ Am 27.12.2026 für alle drei Skills auf einmal, statt wie geplant einzeln. Geän
 | Risiko | Umgang |
 | --- | --- |
 | Agenten finden den Ersatz bei „How-to“ oder „Quelle bewerten“ nicht | Auslöser steht in der Description; neue Routing-Fälle prüfen es |
-| Die Suche zeigt abgelöste Skills weiter als Treffer, sie filtert `deprecated` nicht | Description und `purpose` nennen sofort den Ersatz; Filter nur bei Bedarf als eigene Änderung |
+| Agenten wählen einen abgelösten Skill über einen alten Verweis | Description und `purpose` nennen sofort den Ersatz; die Routing-Suche filtert `deprecated` seit dem 28.12.2026 |
 | `claim-verification` prüft zu viel, wenn nur eine Quelle bewertet werden soll | neue erste Regel und eigener Evalfall |
 | Die Sperren von `welle-1` und `welle-1b` passen nicht mehr zu den Skilltexten | beide Wellen lassen sich weiter auswerten; neue Läufe brauchen eine neue Welle |
 | Frühere Ergebnisse zu den Zielskills gelten für den alten Text | alte Läufe nicht auf die neue Fassung übertragen |
@@ -300,4 +300,4 @@ Am 27.12.2026 für alle drei Skills auf einmal, statt wie geplant einzeln. Geän
 | Stufe 2 der `welle-1b` | entfällt; das Ergebnis bliebe wahrscheinlich „unklar“ und die Regeln sind übernommen |
 | Fehlende menschliche Bestätigung | kein Hindernis, vom Auftraggeber so entschieden am 27.12.2026 |
 | C′-Prüfung mit Modellen | offen, braucht eine eigene Freigabe |
-| Hinweisdateien ganz entfernen (`retired`) | frühestens, wenn bekannte lokale Projekte umgestellt sind |
+| Hinweisdateien ganz entfernen | nein, vom Auftraggeber am 28.12.2026 entschieden: archivieren statt löschen |

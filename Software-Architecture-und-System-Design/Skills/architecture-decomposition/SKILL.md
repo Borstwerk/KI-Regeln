@@ -1,9 +1,11 @@
 ---
 name: architecture-decomposition
-description: Entwirft oder prüft System-, Modul-, Service- und Dependency-Grenzen aus Verantwortung, Invarianten, Ownership, Change-/Failure-Isolation und realen Drivers. Verwenden bei Modulzuschnitt, Service-Splits, Monolith-vs.-Services-Fragen oder Boundary-Problemen. Nicht für Klassen-/Methodendesign oder pauschale DDD-/Microservice-Empfehlungen verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Entwirft oder prüft System-, Modul-, Service- und Dependency-Grenzen aus Verantwortung, Invarianten, Ownership, Change-/Failure-Isolation und realen Drivers. Verwenden bei Modulzuschnitt, Service-Splits, Monolith-vs.-Services-Fragen oder Boundary-Problemen. Nicht für Klassen-/Methodendesign oder pauschale DDD-/Microservice-Empfehlungen verwenden.
 ---
 
 # Architecture Decomposition
+
+> **Archiviert am 28.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

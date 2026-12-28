@@ -1,5 +1,7 @@
 # Workflow: Content-Präsenz Baseline und Strategie
 
+> **Archiviert:** `content-presence-baseline`, `social-content-strategy`, `content-presence-review`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Ziel
 
 Eine bestehende oder neue Social-/Content-Präsenz aus lokalen Zielen, Audience und Evidence belastbar ausrichten.

@@ -1,5 +1,7 @@
 # Workflow – Teststrategie und QA
 
+> **Archiviert:** `e2e-testing`, `flaky-test-diagnosis`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Zweck
 
 Dieser Workflow verbindet die Testing-Skills zu einem nachvollziehbaren Qualitätspfad für ein Feature, eine größere Änderung oder einen Release-Kandidaten.

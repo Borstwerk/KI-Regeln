@@ -1,5 +1,7 @@
 # Workflow: Architekturentscheidung und Trade-off
 
+> **Archiviert:** `architecture-review`. Nicht mehr wählen; wo der Text den Skill nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Ziel
 
 Eine schwer umkehrbare Architekturentscheidung mit mehreren ernsthaften Optionen nachvollziehbar vergleichen und dokumentieren.

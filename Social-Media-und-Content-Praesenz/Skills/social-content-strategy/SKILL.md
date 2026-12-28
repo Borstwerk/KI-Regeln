@@ -1,9 +1,11 @@
 ---
 name: social-content-strategy
-description: Entwirft eine ziel- und audiencebasierte Social-/Content-Strategie mit Positionierung, Themen, Content-Säulen, Plattformrollen, Formatmix, Erfolgssignalen und Ressourcenannahmen. Verwenden wenn geklärt werden soll, was und warum veröffentlicht wird. Nicht als Post-Writer, Ads- oder Publishing-Skill verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Entwirft eine ziel- und audiencebasierte Social-/Content-Strategie mit Positionierung, Themen, Content-Säulen, Plattformrollen, Formatmix, Erfolgssignalen und Ressourcenannahmen. Verwenden wenn geklärt werden soll, was und warum veröffentlicht wird. Nicht als Post-Writer, Ads- oder Publishing-Skill verwenden.
 ---
 
 # Social Content Strategy
+
+> **Archiviert am 28.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

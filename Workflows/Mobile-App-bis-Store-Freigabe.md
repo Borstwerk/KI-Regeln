@@ -1,5 +1,7 @@
 # Workflow – Mobile App von der Idee bis zur Store-Freigabe
 
+> **Archiviert:** `requirements-baseline`. Nicht mehr wählen; wo der Text den Skill nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Zweck und Abgrenzung
 
 Führt eine **mobile** App kontrolliert von Zieldefinition und MVP über Gerätetests bis zur vorbereiteten iOS-/Android-Store-Einreichung. Das ist eine **Zusammenstellung vorhandener KI-Regeln-Methoden** mit wenigen plattformspezifischen Gates, **kein neuer Skill** und keine automatische Veröffentlichungsfreigabe.

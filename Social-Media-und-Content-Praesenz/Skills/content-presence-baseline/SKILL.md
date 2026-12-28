@@ -1,9 +1,11 @@
 ---
 name: content-presence-baseline
-description: Erfasst eine bestehende Social-/Content-Präsenz read-only aus Profilen, Kanälen, Content-Historie, lokalen Zielen, Audience-/Brand-Kontext und verfügbarer Performance-Evidence. Verwenden vor neuer Strategie oder bei unklarem Iststand. Nicht als Content-Erstellung, Profiländerung oder Publishing-Skill verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Erfasst eine bestehende Social-/Content-Präsenz read-only aus Profilen, Kanälen, Content-Historie, lokalen Zielen, Audience-/Brand-Kontext und verfügbarer Performance-Evidence. Verwenden vor neuer Strategie oder bei unklarem Iststand. Nicht als Content-Erstellung, Profiländerung oder Publishing-Skill verwenden.
 ---
 
 # Content Presence Baseline
+
+> **Archiviert am 28.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

@@ -1,9 +1,11 @@
 ---
 name: flaky-test-diagnosis
-description: Diagnostiziert Tests, die bei unverändertem Code inkonsistent bestehen oder scheitern. Verwenden bei intermittierenden CI-Fehlern, Race Conditions, Reihenfolge-, Timing-, Parallelitäts- oder Umgebungsproblemen. Nicht einfach nur Retries erhöhen.
+description: Archiviert, nicht für neue Aufgaben wählen. Diagnostiziert Tests, die bei unverändertem Code inkonsistent bestehen oder scheitern. Verwenden bei intermittierenden CI-Fehlern, Race Conditions, Reihenfolge-, Timing-, Parallelitäts- oder Umgebungsproblemen. Nicht einfach nur Retries erhöhen.
 ---
 
 # Flaky Test Diagnosis
+
+> **Archiviert am 28.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

@@ -1,5 +1,7 @@
 # Workflow: Architektur-Baseline und Systemdesign
 
+> **Archiviert:** `architecture-review`. Nicht mehr wählen; wo der Text den Skill nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Ziel
 
 Ein bestehendes oder neues System aus belastbarer Evidence heraus entwerfen, ohne aktuelle Architektur, Requirements und Zielbild miteinander zu vermischen.

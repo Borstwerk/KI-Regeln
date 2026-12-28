@@ -1,5 +1,7 @@
 # Workflow – Datenqualitätsstörung und Reconciliation
 
+> **Archiviert:** `data-transformation-design`. Nicht mehr wählen; wo der Text den Skill nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Ziel
 
 Einen verdächtigen oder bestätigten falschen Datenzustand strukturiert eingrenzen, Consumerwirkung begrenzen und belastbare Korrektheits-Evidence herstellen.

@@ -1,5 +1,7 @@
 # Workflow: Evolutionäre Architekturänderung
 
+> **Archiviert:** `architecture-review`. Nicht mehr wählen; wo der Text den Skill nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Ziel
 
 Eine größere Architekturänderung über sichere, beobachtbare Zwischenzustände planen und an die zuständigen Umsetzungsprozesse übergeben.

@@ -1,9 +1,11 @@
 ---
 name: interface-review
-description: Auditiert einen bestehenden oder geplanten Schnittstellenvertrag unabhängig auf Consumer-Fit, Semantik, Fehler, Compatibility, Evolution, Auth-Grenzen, Idempotenz, Discoverability und Testbarkeit. Verwenden für Gesamtfreigaben oder Brownfield-Audits. Nicht als Implementierungs- oder Penetrationstest verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Auditiert einen bestehenden oder geplanten Schnittstellenvertrag unabhängig auf Consumer-Fit, Semantik, Fehler, Compatibility, Evolution, Auth-Grenzen, Idempotenz, Discoverability und Testbarkeit. Verwenden für Gesamtfreigaben oder Brownfield-Audits. Nicht als Implementierungs- oder Penetrationstest verwenden.
 ---
 
 # Interface Review
+
+> **Archiviert am 28.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

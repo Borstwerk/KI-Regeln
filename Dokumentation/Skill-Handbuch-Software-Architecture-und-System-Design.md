@@ -1,5 +1,7 @@
 # Skill-Handbuch – Software Architecture und System Design
 
+> **Archiviert:** `architecture-decomposition`, `architecture-review`, `event-contract-design`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 Dieses Handbuch hilft bei der Auswahl der sieben Skills aus `Software-Architecture-und-System-Design/`.
 
 ## Schnellauswahl

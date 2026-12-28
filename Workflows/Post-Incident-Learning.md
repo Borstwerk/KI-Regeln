@@ -1,5 +1,7 @@
 # Workflow – Post-Incident Learning
 
+> **Archiviert:** `resilience-experiment`. Nicht mehr wählen; wo der Text den Skill nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Ziel
 
 Nach einem stabilisierten Incident aus Evidence konkrete, fachlich richtig zugeordnete Verbesserungen ableiten und deren spätere Wirkung verifizierbar machen.

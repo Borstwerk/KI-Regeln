@@ -1,9 +1,11 @@
 ---
 name: infrastructure-change-review
-description: Prüft einen Infrastruktur-Plan, Diff, Change Set oder andere Preview gegen Desired State, Actual State, Blast Radius, Replacement/Destroy, Permissions, State und Recovery. Verwenden vor realen IaC-/Cluster-/Cloud-Änderungen. Nicht als Apply- oder Deploy-Autorisierung verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Prüft einen Infrastruktur-Plan, Diff, Change Set oder andere Preview gegen Desired State, Actual State, Blast Radius, Replacement/Destroy, Permissions, State und Recovery. Verwenden vor realen IaC-/Cluster-/Cloud-Änderungen. Nicht als Apply- oder Deploy-Autorisierung verwenden.
 ---
 
 # Infrastructure Change Review
+
+> **Archiviert am 28.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

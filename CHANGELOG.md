@@ -6,9 +6,17 @@ Die Versionierung ist datumsbasiert. Eine Version beschreibt einen bewusst nutzb
 
 ## Unreleased
 
+### 36 Skills archiviert (28.12.2026)
+
+- 36 Skills, die in keinem der durchsuchten Projekte vorkommen, stehen im Katalog auf `retired`. **Nichts wurde gelöscht oder verschoben**, alle Links bleiben gültig. Welche es sind und warum: [Skill-Streichliste](Dokumentation/Skill-Streichliste.md);
+- neue Regel [Archivieren](Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren): Hinweis im Skill, Eintrag im Katalog, Hinweis in Workflows und Handbüchern;
+- `AGENTS.md`: Skills mit `retired` oder `deprecated` werden nicht mehr gewählt, auch wenn ein Workflow sie nennt;
+- die Routing-Suche lässt `retired` und `deprecated` bei Treffern, Auflistung und Beziehungen aus;
+- vorhandene Evals bleiben unverändert. Die Golden Tasks GT-03, GT-05, GT-06 und GT-08 und ein Fall in `rule-routing-cases.json` erwarten noch archivierte Skills; vor einem neuen Lauf anpassen.
+
 ### Drei Skills zusammengelegt (27.12.2026)
 
-- `how-to` geht in `technical-writing` auf, `source-evaluation` in `claim-verification`, `task-graph` in `delegation-contract`. Die alten Skills sind `deprecated`, bleiben am selben Pfad und verweisen auf den Ersatz;
+- `how-to` geht in `technical-writing` auf, `source-evaluation` in `claim-verification`, `task-graph` in `delegation-contract`. Die alten Skills sind `deprecated`, bleiben mit ihrem bisherigen Text am selben Pfad und verweisen auf den Ersatz;
 - **Umstellung in lokalen Projekten:** Verweise auf die drei alten Skills durch den Ersatz austauschen. Das Ergebnisformat von `source-evaluation` mit stark, mittel und schwach entfällt. Für Planung ohne Delegation gibt es keinen Skill mehr, `Agentenarbeit/Task-Graph-und-Loops.md` bleibt;
 - Grundlage ist der [Bedarfstest SB-01](Evals/Skill-Engineering/Skill-Bedarf-Pilot/README.md): Kein deutlicher Nutzen der drei Skills in den geprüften Fällen. Die übernommenen Regeln sind Vorsorge;
 - vier Evalfälle von `task-graph` zu `delegation-contract` verschoben, drei neue Fälle für `technical-writing` und `claim-verification`, sechs neue Routing-Fälle. **Kein Modelllauf mit den geänderten Skills**; Maturity der Zielskills unverändert.

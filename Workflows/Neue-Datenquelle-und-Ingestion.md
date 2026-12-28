@@ -1,5 +1,7 @@
 # Workflow – Neue Datenquelle und Ingestion
 
+> **Archiviert:** `data-orchestration-design`, `data-pipeline-design`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Ziel
 
 Eine neue Quelle kontrolliert anbinden, ohne Source-Autorität, Änderungssemantik, Deletes, Replay und Consumerwirkung zu erraten.

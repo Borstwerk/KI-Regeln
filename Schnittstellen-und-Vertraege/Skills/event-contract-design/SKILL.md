@@ -1,9 +1,11 @@
 ---
 name: event-contract-design
-description: Entwirft oder prüft asynchrone Event- und Message-Verträge zwischen Producer und Consumern. Verwenden bei Topics/Channels, Event Envelope, Payload, Delivery, Ordering, Retry, Idempotenz, Replay, Dead Letter, Correlation und Schemaevolution. Nicht für Domain-Event-Discovery oder reine HTTP-Endpunkte verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Entwirft oder prüft asynchrone Event- und Message-Verträge zwischen Producer und Consumern. Verwenden bei Topics/Channels, Event Envelope, Payload, Delivery, Ordering, Retry, Idempotenz, Replay, Dead Letter, Correlation und Schemaevolution. Nicht für Domain-Event-Discovery oder reine HTTP-Endpunkte verwenden.
 ---
 
 # Event Contract Design
+
+> **Archiviert am 28.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

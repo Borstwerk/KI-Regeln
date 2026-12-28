@@ -1,9 +1,11 @@
 ---
 name: requirements-validation
-description: Validiert Requirements gegen Stakeholderbedarfe, Ziele, Scope, Quellen, Konsistenz, Verifizierbarkeit, Feasibility-Risiken und relevante Szenarien. Verwenden vor Architektur-/Implementierungshandoff oder nach wesentlichen Requirement Changes. Nicht mit Product Validation, Testausführung oder bloßem Formatlint verwechseln.
+description: Archiviert, nicht für neue Aufgaben wählen. Validiert Requirements gegen Stakeholderbedarfe, Ziele, Scope, Quellen, Konsistenz, Verifizierbarkeit, Feasibility-Risiken und relevante Szenarien. Verwenden vor Architektur-/Implementierungshandoff oder nach wesentlichen Requirement Changes. Nicht mit Product Validation, Testausführung oder bloßem Formatlint verwechseln.
 ---
 
 # Requirements Validation
+
+> **Archiviert am 28.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

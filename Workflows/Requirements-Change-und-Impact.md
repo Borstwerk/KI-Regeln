@@ -1,5 +1,7 @@
 # Workflow: Requirements Change und Impact
 
+> **Archiviert:** `requirements-baseline`, `requirements-change-analysis`, `requirements-traceability`, `requirements-validation`, `requirements-specification`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Ziel
 
 Eine relevante Änderung an bestehenden oder baselinierten Requirements kontrolliert analysieren, entscheiden und für Downstream-Änderungen vorbereiten.

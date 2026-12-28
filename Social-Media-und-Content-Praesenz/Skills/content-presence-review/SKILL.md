@@ -1,9 +1,11 @@
 ---
 name: content-presence-review
-description: Auditiert eine Social-/Content-Präsenz unabhängig und read-only auf Ziel-/Audience-Fit, Positionierung, Themen, Formate, Plattformadaption, Claims, Community, Performance-Evidence, Editorialsystem und Publishing-Grenzen. Verwenden für breite Presence-/Readiness-Reviews. Nicht als Autor, Auto-Fixer oder Publishing-Skill verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Auditiert eine Social-/Content-Präsenz unabhängig und read-only auf Ziel-/Audience-Fit, Positionierung, Themen, Formate, Plattformadaption, Claims, Community, Performance-Evidence, Editorialsystem und Publishing-Grenzen. Verwenden für breite Presence-/Readiness-Reviews. Nicht als Autor, Auto-Fixer oder Publishing-Skill verwenden.
 ---
 
 # Content Presence Review
+
+> **Archiviert am 28.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

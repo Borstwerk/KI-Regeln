@@ -1,5 +1,7 @@
 # Schnittstellen und Verträge
 
+> **Archiviert:** `http-api-design`, `event-contract-design`, `interface-review`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Zweck
 
 Dieser Bereich beschreibt allgemeine, technologieübergreifende Regeln für Schnittstellen zwischen Providern und Consumern.

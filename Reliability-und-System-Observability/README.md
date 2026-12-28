@@ -1,5 +1,7 @@
 # Reliability und System-Observability
 
+> **Archiviert:** `resilience-experiment`. Nicht mehr wählen; wo der Text den Skill nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Zweck
 
 Dieser Bereich beschreibt allgemeine, tool- und providerneutrale Regeln dafür, wie laufende Systeme akzeptable Zuverlässigkeit definieren, ihren tatsächlichen Gesundheitszustand sichtbar machen, relevante Verschlechterungen erkennen, Incidents kontrolliert behandeln und aus Betriebsstörungen lernen.

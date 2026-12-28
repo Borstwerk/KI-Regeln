@@ -1,5 +1,7 @@
 # Workflow: Architektur-Readiness-Review
 
+> **Archiviert:** `architecture-review`, `infrastructure-review`, `interface-review`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Ziel
 
 Ein Systemdesign oder eine größere Architekturänderung vor lokalem Umsetzungs-/Release-Gate unabhängig auf strukturelle Vollständigkeit, Risiken und Evidence prüfen.

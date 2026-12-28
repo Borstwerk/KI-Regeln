@@ -92,6 +92,20 @@ class RuleRelationsTests(unittest.TestCase):
             ('skill:alpha', 'skill:beta'), ('skill:beta', 'skill:gamma'), ('skill:gamma', 'skill:alpha')])
         self.assertEqual(len(related), 3)
 
+    def test_inactive_skills_stay_known_but_are_never_offered(self):
+        for maturity in ('retired', 'deprecated'):
+            with self.subTest(maturity=maturity):
+                catalog = copy.deepcopy(self.catalog)
+                catalog['skills'][0]['related'] = ['beta', 'gamma']
+                catalog['skills'][2].update(maturity=maturity, related=['alpha'])
+                edges = self.derive(catalog=catalog)
+                self.assertNotIn('skill:gamma', {edge[side] for edge in edges for side in ('from', 'to')})
+                self.assertIn(('skill:alpha', 'skill:beta'), {(edge['from'], edge['to']) for edge in edges})
+                catalog = copy.deepcopy(self.catalog)
+                catalog['skills'][1]['maturity'] = maturity
+                with self.assertRaisesRegex(ValueError, 'Inactive overlay target'):
+                    self.derive(catalog=catalog)
+
     def test_duplicate_or_invalid_catalog_identities_are_rejected(self):
         from tools.rule_relations import derive_relations
         catalogs = [None, [], {'skills': []}]

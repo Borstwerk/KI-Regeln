@@ -1,9 +1,11 @@
 ---
 name: binary-triage
-description: Verwenden, wenn ein kompiliertes Artefakt ohne gesicherten Quellcode zunächst read-only nach Datei-/Containerformat, Architektur, .NET vs. nativ vs. IL2CPP und passendem Toolpfad einzuordnen ist. Nicht für gewöhnliches Quellcode-Review oder reine Bugdiagnose.
+description: Archiviert, nicht für neue Aufgaben wählen. Verwenden, wenn ein kompiliertes Artefakt ohne gesicherten Quellcode zunächst read-only nach Datei-/Containerformat, Architektur, .NET vs. nativ vs. IL2CPP und passendem Toolpfad einzuordnen ist. Nicht für gewöhnliches Quellcode-Review oder reine Bugdiagnose.
 ---
 
 # Binary Triage
+
+> **Archiviert am 28.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 Ziel: Eine unbekannte Binärartefakt-Frage **vor** tiefer Funktionsanalyse in einen überprüfbaren Analysepfad übersetzen.
 

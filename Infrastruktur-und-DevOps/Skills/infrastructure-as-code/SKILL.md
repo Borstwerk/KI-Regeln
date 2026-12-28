@@ -1,9 +1,11 @@
 ---
 name: infrastructure-as-code
-description: Entwirft oder präzisiert toolneutrale Infrastructure-as-Code-Konfigurationen und Desired-State-Modelle einschließlich Ownership, Inputs, Dependencies, State, Environments und Drift. Verwenden bei Terraform, OpenTofu, Pulumi, CloudFormation, Ansible oder vergleichbaren IaC-Aufgaben. Nicht für tatsächliches Apply/Deploy ohne separates Gate verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Entwirft oder präzisiert toolneutrale Infrastructure-as-Code-Konfigurationen und Desired-State-Modelle einschließlich Ownership, Inputs, Dependencies, State, Environments und Drift. Verwenden bei Terraform, OpenTofu, Pulumi, CloudFormation, Ansible oder vergleichbaren IaC-Aufgaben. Nicht für tatsächliches Apply/Deploy ohne separates Gate verwenden.
 ---
 
 # Infrastructure as Code
+
+> **Archiviert am 28.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

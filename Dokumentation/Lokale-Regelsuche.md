@@ -83,9 +83,11 @@ Projektwahrheit bleiben verbindlich. Dies ist kein Ersatz für Pflicht-Discovery
 
 Die begrenzte Inhaltsauswahl reicht für allgemeines Skill-Routing nicht aus.
 Der getrennte Routing-Bestand wird deshalb unmittelbar aus `skill-catalog.yml`
-abgeleitet: alle dort referenzierten kanonischen `SKILL.md`-Dateien, die bestehenden
+abgeleitet: alle dort referenzierten, nicht archivierten kanonischen `SKILL.md`-Dateien, die bestehenden
 neun Core-Dokumente und `Workflows/README.md`. Es gibt keine zweite gepflegte Skill-Liste.
-Aktuell sind das 156 Skills in 166 Dokumenten. Die bestehenden Auswahlbudgets bleiben
+Archivierte und abgelöste Skills (`retired`, `deprecated`) bleiben im Katalog, werden
+aber nicht indexiert, nicht aufgelistet und nicht als Beziehung angeboten.
+Aktuell sind das 117 aktive Skills in 127 Dokumenten. Die bestehenden Auswahlbudgets bleiben
 unverändert; überschreitet der abgeleitete Bestand sie künftig, schlägt der Build fehl.
 
 Pro Skill enthält das Suchdokument zusätzlich einen deterministisch abgeleiteten

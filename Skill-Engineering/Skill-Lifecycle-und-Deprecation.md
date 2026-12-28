@@ -42,7 +42,7 @@ Soll nicht mehr für neue Nutzung gewählt werden. Ersatz oder Migrationsweg ist
 
 ### retired
 
-Nicht mehr aktiv angeboten. Historie bleibt nachvollziehbar.
+Archiviert: nicht mehr aktiv angeboten. Historie bleibt nachvollziehbar.
 
 ## Änderungen nach Risiko
 
@@ -107,7 +107,21 @@ Ein deprecated Skill soll dokumentieren:
 - ob lokale Projekte migriert werden müssen;
 - ob es bekannte inkompatible Unterschiede gibt.
 
+Der bisherige Text bleibt darunter im Abschnitt „Bisheriger Text“ stehen.
+
 Nicht sofort löschen. Sonst verlieren Projekte Kontext darüber, warum eine ältere Skillreferenz nicht mehr empfohlen wird.
+
+## Archivieren
+
+Skills werden archiviert, nicht gelöscht. Archiviert heißt `retired`:
+
+- **Datei und Text bleiben am selben Ort.** Links aus diesem Repository und aus anderen Projekten funktionieren weiter.
+- **Der Skill sagt es selbst.** Am Anfang der `description` und unter der Überschrift steht, dass er archiviert ist, dazu der bisherige Status.
+- **Der Katalog behält den Eintrag** mit `maturity: retired`. Die Routing-Suche lässt `retired` und `deprecated` aus.
+- **Verweise bleiben stehen.** Workflows, Handbücher und Bereichsseiten, die den Skill nennen, tragen oben einen Hinweis.
+- **Keine Pflicht zum Skill.** Nennt ein Workflow einen archivierten Skill als Schritt, bleibt der Schritt nötig; er wird ohne Skill bearbeitet.
+
+Zurückholen: Hinweise entfernen und im Katalog den bisherigen Status eintragen.
 
 ## Upstream ist nicht Lifecycle
 

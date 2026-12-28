@@ -1,9 +1,11 @@
 ---
 name: logo-design
-description: Entwickelt oder prüft Logos und Brand Marks vom kurzen Markenbrief über unterschiedliche Konzepte bis zum geprüften Konzept-Checkpoint und – nach Freigabe – zum Logo-Kit. Verwenden bei Logo, Wordmark, Monogramm, Brand Mark, App Icon/Favicon oder Logo-Refresh; nicht für allgemeine Illustrationen oder komplette Markenstrategie ohne konkreten Logoauftrag.
+description: Archiviert, nicht für neue Aufgaben wählen. Entwickelt oder prüft Logos und Brand Marks vom kurzen Markenbrief über unterschiedliche Konzepte bis zum geprüften Konzept-Checkpoint und – nach Freigabe – zum Logo-Kit. Verwenden bei Logo, Wordmark, Monogramm, Brand Mark, App Icon/Favicon oder Logo-Refresh; nicht für allgemeine Illustrationen oder komplette Markenstrategie ohne konkreten Logoauftrag.
 ---
 
 # Logo Design
+
+> **Archiviert am 28.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 Nutze `../../Logo-Design.md` sowie bei visueller Generierung die allgemeinen Bildarbeitsregeln.
 
