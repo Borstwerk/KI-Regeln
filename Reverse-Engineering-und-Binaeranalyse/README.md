@@ -1,5 +1,7 @@
 # Reverse Engineering und Binäranalyse
 
+> **Archiviert:** `binary-triage`. Nicht mehr wählen; wo der Text den Skill nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Auftrag und Grenzen
 
 Diesen Bereich verwenden, wenn das tatsächliche Programmverhalten, die Schnittstellen oder die Unterschiede von **kompilierten Artefakten ohne vertrauenswürdigen Quellcode** untersucht werden sollen. Typische Inputs: EXE/ELF/Mach-O, native DLL, .NET-Assembly, Firmware oder Unity-IL2CPP-Build.

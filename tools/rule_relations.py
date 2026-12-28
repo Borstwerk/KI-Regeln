@@ -4,6 +4,7 @@ import re
 
 PHASES = frozenset({'presentation', 'communication', 'assurance', 'security'})
 CHECKPOINTS = frozenset({'post-primary', 'pre-execution', 'pre-completion', 'pre-output'})
+INACTIVE_MATURITY = frozenset({'deprecated', 'retired'})
 
 
 def _strings(value, label, required=False):
@@ -59,12 +60,17 @@ def derive_relations(catalog, overlays, workflow_sources, source_hashes):
         skills[identifier] = path
         folded_paths.add(path.casefold())
 
+    # Inactive skills stay valid link targets, but are never offered as candidates.
+    active = {entry['id']: entry['path'] for entry in catalog['skills']
+              if entry.get('maturity') not in INACTIVE_MATURITY}
     edges = []
     catalog_source = source('skill-catalog.yml')
     for entry in catalog['skills']:
         for target in _strings(entry.get('related', []), 'related targets'):
             if target not in skills:
                 raise ValueError('Unknown related target: ' + target)
+            if entry['id'] not in active or target not in active:
+                continue
             edges.append({'type': 'related', 'from': 'skill:' + entry['id'], 'to': 'skill:' + target,
                           'target_path': skills[target],
                           'source': {**catalog_source, 'field': f"skills[{entry['id']}].related"}})
@@ -77,6 +83,8 @@ def derive_relations(catalog, overlays, workflow_sources, source_hashes):
         target = entry['skill']
         if not isinstance(target, str) or target not in skills:
             raise ValueError('Unknown overlay target: ' + str(target))
+        if target not in active:
+            raise ValueError('Inactive overlay target: ' + target)
         if target in seen_overlays:
             raise ValueError('Duplicate overlay target: ' + target)
         seen_overlays.add(target)
@@ -104,7 +112,7 @@ def derive_relations(catalog, overlays, workflow_sources, source_hashes):
             text = body.decode('utf-8')
         except UnicodeError as exc:
             raise ValueError('Workflow source is not UTF-8: ' + path) from exc
-        for target, lines in _mentions(text, skills).items():
+        for target, lines in _mentions(text, active).items():
             edges.append({'type': 'mentions', 'from': 'workflow:' + path, 'to': 'skill:' + target,
                           'target_path': skills[target], 'source': {**evidence, 'lines': sorted(lines)}})
     return sorted(edges, key=lambda edge: (edge['type'], edge['from'], edge['to']))

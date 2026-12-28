@@ -1,5 +1,7 @@
 # Workflow – Resilience Game Day
 
+> **Archiviert:** `resilience-experiment`. Nicht mehr wählen; wo der Text den Skill nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Ziel
 
 Eine systemische Failure-/Resilience-Hypothese kontrolliert planen, freigeben, gegebenenfalls ausführen und gegen Fresh Evidence bewerten.

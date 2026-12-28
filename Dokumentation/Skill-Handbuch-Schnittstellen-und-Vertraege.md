@@ -1,5 +1,7 @@
 # Skill-Handbuch – Schnittstellen und Verträge
 
+> **Archiviert:** `http-api-design`, `event-contract-design`, `interface-review`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Wann dieser Bereich hilft
 
 Wenn mehrere Komponenten, Dienste, Teams oder externe Consumer dieselbe Schnittstelle unterschiedlich interpretieren könnten.

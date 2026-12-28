@@ -1,5 +1,7 @@
 # Skill-Handbuch – Social Media und Content-Präsenz
 
+> **Archiviert:** `content-presence-baseline`, `social-content-strategy`, `editorial-planning`, `social-content-design`, `platform-content-adaptation`, `content-repurposing`, `community-engagement`, `content-performance-analysis`, `content-presence-review`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 Dieses Handbuch hilft bei der Auswahl der neun Skills aus `Social-Media-und-Content-Praesenz/`.
 
 ## Schnellauswahl

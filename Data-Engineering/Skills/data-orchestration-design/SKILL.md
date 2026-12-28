@@ -1,9 +1,11 @@
 ---
 name: data-orchestration-design
-description: Entwirft oder prüft Scheduling, Datenabhängigkeiten, Data Intervals, Retries, Catchup, Reprocessing und Backfill-Orchestrierung für Datenpipelines. Verwenden bei DAG-/Scheduler-/Abhängigkeitsfragen. Nicht als fachliche Transformationslogik, allgemeiner Infra-Scheduler-Skill oder ungefragter produktiver Reprocessing-Skill verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Entwirft oder prüft Scheduling, Datenabhängigkeiten, Data Intervals, Retries, Catchup, Reprocessing und Backfill-Orchestrierung für Datenpipelines. Verwenden bei DAG-/Scheduler-/Abhängigkeitsfragen. Nicht als fachliche Transformationslogik, allgemeiner Infra-Scheduler-Skill oder ungefragter produktiver Reprocessing-Skill verwenden.
 ---
 
 # Data Orchestration Design
+
+> **Archiviert am 28.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

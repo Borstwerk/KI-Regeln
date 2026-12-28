@@ -1,9 +1,11 @@
 ---
 name: e2e-testing
-description: Entwirft oder führt ausgewählte End-to-End-Tests für wichtige Nutzer- oder Geschäftsflows über mehrere Systemgrenzen aus. Verwenden, wenn kleinere Testebenen das relevante Gesamtrisiko nicht zuverlässig abdecken. Nicht für visuelle Detailprüfung oder jede einzelne Fachregel verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Entwirft oder führt ausgewählte End-to-End-Tests für wichtige Nutzer- oder Geschäftsflows über mehrere Systemgrenzen aus. Verwenden, wenn kleinere Testebenen das relevante Gesamtrisiko nicht zuverlässig abdecken. Nicht für visuelle Detailprüfung oder jede einzelne Fachregel verwenden.
 ---
 
 # End-to-End Testing
+
+> **Archiviert am 28.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

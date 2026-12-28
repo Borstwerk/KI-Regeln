@@ -1,5 +1,7 @@
 # Workflow – Build, Deploy und Promotion
 
+> **Archiviert:** `container-build`, `gitops-design`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Ziel
 
 Source kontrolliert in ein identifizierbares Artefakt überführen und dieses mit passender Evidence und Deploymentstrategie ausliefern.

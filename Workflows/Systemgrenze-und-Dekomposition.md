@@ -1,5 +1,7 @@
 # Workflow: Systemgrenze und Dekomposition
 
+> **Archiviert:** `architecture-decomposition`, `architecture-review`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Ziel
 
 Verantwortungs-, Modul- und gegebenenfalls Servicegrenzen aus echten fachlichen und technischen Drivers ableiten.

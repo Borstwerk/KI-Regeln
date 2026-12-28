@@ -1,9 +1,11 @@
 ---
 name: social-content-design
-description: Entwirft oder schreibt einen konkreten Social-Content-Draft aus bestätigter Aussage, Audience, Plattformrolle und Evidence mit passender Hook-, Struktur-, Format- und CTA-Entscheidung. Verwenden für Posts, Threads, Carouselskripte oder Community-Posts als Draft. Nicht als Faktenrecherche, Visualproduktion oder Publishing-Skill verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Entwirft oder schreibt einen konkreten Social-Content-Draft aus bestätigter Aussage, Audience, Plattformrolle und Evidence mit passender Hook-, Struktur-, Format- und CTA-Entscheidung. Verwenden für Posts, Threads, Carouselskripte oder Community-Posts als Draft. Nicht als Faktenrecherche, Visualproduktion oder Publishing-Skill verwenden.
 ---
 
 # Social Content Design
+
+> **Archiviert am 28.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

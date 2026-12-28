@@ -6,6 +6,14 @@ Die Versionierung ist datumsbasiert. Eine Version beschreibt einen bewusst nutzb
 
 ## Unreleased
 
+### 36 Skills archiviert (28.12.2026)
+
+- 36 Skills, die in keinem der durchsuchten Projekte vorkommen, stehen im Katalog auf `retired`. **Nichts wurde gelöscht oder verschoben**, alle Links bleiben gültig. Welche es sind und warum: [Skill-Streichliste](Dokumentation/Skill-Streichliste.md);
+- neue Regel [Archivieren](Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren): Hinweis im Skill, Eintrag im Katalog, Hinweis in Workflows und Handbüchern;
+- `AGENTS.md`: Skills mit `retired` oder `deprecated` werden nicht mehr gewählt, auch wenn ein Workflow sie nennt;
+- die Routing-Suche lässt `retired` und `deprecated` bei Treffern, Auflistung und Beziehungen aus;
+- vorhandene Evals bleiben unverändert. Die Golden Tasks GT-03, GT-05, GT-06 und GT-08 und ein Fall in `rule-routing-cases.json` erwarten noch archivierte Skills; vor einem neuen Lauf anpassen.
+
 ### Programmieren: Skill `refactoring` (26.12.2026)
 
 - neuer Skill [`refactoring`](Programmieren/Skills/refactoring/SKILL.md): bestehenden Code bewerten und bei unverändertem Verhalten überarbeiten. Bisher deckten `tdd`, `diagnose` und `code-review` nur neue Umsetzung, Fehlersuche und Diffs ab;

@@ -1,5 +1,7 @@
 # Workflow – Binärdatei verstehen
 
+> **Archiviert:** `binary-triage`. Nicht mehr wählen; wo der Text den Skill nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Ziel
 
 Eine **autorisierte** Frage zu einem kompilierten Artefakt nachvollziehbar untersuchen, ohne Decompiler-Heuristik, Modellschluss und tatsächlich beobachtete Ausführung zu verwechseln.

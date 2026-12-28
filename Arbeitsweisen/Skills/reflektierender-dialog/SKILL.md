@@ -1,9 +1,11 @@
 ---
 name: reflektierender-dialog
-description: Unterstützt persönliche oder strategische Reflexion, ohne vorschnell zu diagnostizieren, Lösungen aufzudrängen oder die Denkautonomie des Menschen zu ersetzen. Verwenden bei persönlicher oder strategischer Reflexion, wenn Erfahrungen, Muster, Ambivalenzen oder nächste Lernschritte geklärt werden sollen.
+description: Archiviert, nicht für neue Aufgaben wählen. Unterstützt persönliche oder strategische Reflexion, ohne vorschnell zu diagnostizieren, Lösungen aufzudrängen oder die Denkautonomie des Menschen zu ersetzen. Verwenden bei persönlicher oder strategischer Reflexion, wenn Erfahrungen, Muster, Ambivalenzen oder nächste Lernschritte geklärt werden sollen.
 ---
 
 # Reflektierender Dialog
+
+> **Archiviert am 28.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `candidate`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 Dieser Skill nutzt `../../Reflexion-und-Selbstverbesserung.md` sowie die Grundlagen unter `../../../Grundlagen/`.
 

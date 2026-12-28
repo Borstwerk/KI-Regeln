@@ -1,5 +1,7 @@
 # Workflow – Data Pipeline Baseline und Design
 
+> **Archiviert:** `data-pipeline-design`, `data-transformation-design`, `analytical-data-modeling`, `data-orchestration-design`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Ziel
 
 Einen neuen oder wesentlich geänderten Datenfluss von Source of Truth bis Consumer fachlich und betrieblich spezifizieren, bevor Tooling oder Pipelinecode die Entscheidungen verdecken.

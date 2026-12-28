@@ -1,9 +1,11 @@
 ---
 name: requirements-specification
-description: Formuliert bestätigte Bedarfe, Ziele und Constraints als klare funktionale, qualitative, operative oder transitionale Requirements mit sichtbaren Annahmen, Quellen und geeigneter Artefaktform. Verwenden zum Erstellen oder Überarbeiten einer Spezifikation. Nicht für Architekturdesign, Testfalldesign oder das Erfinden fehlender Zielwerte verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Formuliert bestätigte Bedarfe, Ziele und Constraints als klare funktionale, qualitative, operative oder transitionale Requirements mit sichtbaren Annahmen, Quellen und geeigneter Artefaktform. Verwenden zum Erstellen oder Überarbeiten einer Spezifikation. Nicht für Architekturdesign, Testfalldesign oder das Erfinden fehlender Zielwerte verwenden.
 ---
 
 # Requirements Specification
+
+> **Archiviert am 28.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

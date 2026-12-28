@@ -1,9 +1,11 @@
 ---
 name: http-api-design
-description: Entwirft oder präzisiert HTTP-basierte API-Verträge mit Methoden, Ressourcen/Aktionen, Request/Response, Status, Fehlern, Pagination, Idempotenz, Auth und Evolution. Verwenden für REST-artige oder JSON-over-HTTP-Schnittstellen. Nicht für reine Frameworkimplementierung oder Async-Event-Contracts verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Entwirft oder präzisiert HTTP-basierte API-Verträge mit Methoden, Ressourcen/Aktionen, Request/Response, Status, Fehlern, Pagination, Idempotenz, Auth und Evolution. Verwenden für REST-artige oder JSON-over-HTTP-Schnittstellen. Nicht für reine Frameworkimplementierung oder Async-Event-Contracts verwenden.
 ---
 
 # HTTP API Design
+
+> **Archiviert am 28.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

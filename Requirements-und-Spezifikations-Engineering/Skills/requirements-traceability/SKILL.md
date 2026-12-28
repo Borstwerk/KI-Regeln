@@ -1,9 +1,11 @@
 ---
 name: requirements-traceability
-description: Baut oder prüft nachvollziehbare Links von Stakeholdern, Quellen und Zielen über Requirements zu Acceptance Criteria, Architektur, Contracts, Tests und anderer relevanter Evidence. Verwenden für Traceability, Coverage, Orphans oder Impact-Vorbereitung. Nicht als Beweis für fachliche Korrektheit oder automatischer Change-Skill verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Baut oder prüft nachvollziehbare Links von Stakeholdern, Quellen und Zielen über Requirements zu Acceptance Criteria, Architektur, Contracts, Tests und anderer relevanter Evidence. Verwenden für Traceability, Coverage, Orphans oder Impact-Vorbereitung. Nicht als Beweis für fachliche Korrektheit oder automatischer Change-Skill verwenden.
 ---
 
 # Requirements Traceability
+
+> **Archiviert am 28.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

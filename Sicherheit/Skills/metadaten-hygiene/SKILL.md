@@ -1,9 +1,11 @@
 ---
 name: metadaten-hygiene
-description: Eigene oder ausdrücklich autorisiert bearbeitete Dateien kontrolliert auf unnötige, sensible oder unbeabsichtigte Metadaten bereinigen, ohne erforderliche Provenienz-, Disclosure-, Rechte- oder Fachinformationen blind zu entfernen. Verwenden bei Privacy- und Datei-Hygiene vor Weitergabe; nicht für Detector-Evasion, sichtbare Fremd-Watermarks oder die Verschleierung erforderlicher Herkunftsangaben.
+description: Archiviert, nicht für neue Aufgaben wählen. Eigene oder ausdrücklich autorisiert bearbeitete Dateien kontrolliert auf unnötige, sensible oder unbeabsichtigte Metadaten bereinigen, ohne erforderliche Provenienz-, Disclosure-, Rechte- oder Fachinformationen blind zu entfernen. Verwenden bei Privacy- und Datei-Hygiene vor Weitergabe; nicht für Detector-Evasion, sichtbare Fremd-Watermarks oder die Verschleierung erforderlicher Herkunftsangaben.
 ---
 
 # Metadaten-Hygiene
+
+> **Archiviert am 28.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 Nutze die Regeln aus `../../Inhaltsprovenienz-und-Metadatenhygiene.md`.
 

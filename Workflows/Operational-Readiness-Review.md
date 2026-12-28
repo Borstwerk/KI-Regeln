@@ -1,5 +1,7 @@
 # Workflow – Operational Readiness Review
 
+> **Archiviert:** `resilience-experiment`. Nicht mehr wählen; wo der Text den Skill nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Ziel
 
 Vor Launch, größerem Release oder Betriebsübergang zusammengesetzte Evidence prüfen, ohne Operational Readiness in einen Mega-Skill zu verwandeln.

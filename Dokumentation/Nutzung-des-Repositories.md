@@ -1,5 +1,7 @@
 # Nutzung des Repositories
 
+> **Hinweis:** Dieser Text nennt auch archivierte Skills (im [Katalog](../skill-catalog.yml) `retired`). Diese nicht mehr wählen und den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Zweck
 
 Dieses Dokument erklärt, wie `KI-Regeln` sinnvoll in echten Projekten eingesetzt wird.

@@ -1,9 +1,11 @@
 ---
 name: data-pipeline-design
-description: Entwirft oder prüft einen systemübergreifenden Datenfluss von autoritativer Quelle bis Consumer mit Grain, Capture, Transformation, Quality, Publish, Replay, Ownership und Evidence. Verwenden bei neuen ETL-/ELT-/Batch-/Streaming-Pipelines oder größeren Pipelineänderungen. Nicht als Toolauswahl-, DB-Schema- oder ungefragter Ausführungsskill verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Entwirft oder prüft einen systemübergreifenden Datenfluss von autoritativer Quelle bis Consumer mit Grain, Capture, Transformation, Quality, Publish, Replay, Ownership und Evidence. Verwenden bei neuen ETL-/ELT-/Batch-/Streaming-Pipelines oder größeren Pipelineänderungen. Nicht als Toolauswahl-, DB-Schema- oder ungefragter Ausführungsskill verwenden.
 ---
 
 # Data Pipeline Design
+
+> **Archiviert am 28.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

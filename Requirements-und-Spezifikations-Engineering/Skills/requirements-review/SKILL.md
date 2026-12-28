@@ -1,9 +1,11 @@
 ---
 name: requirements-review
-description: Auditiert ein Requirements-Paket unabhängig auf Sources, Stakeholder-/Goal-Fit, Scope, Requirement-Qualität, Acceptance, Traceability, Change-/Lifecycle-Status, Konflikte und Readiness. Verwenden für breite Requirements-/Specification- oder Handoff-Reviews. Nicht als Autor, Product-Approval, Architektur- oder Implementierungsskill verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Auditiert ein Requirements-Paket unabhängig auf Sources, Stakeholder-/Goal-Fit, Scope, Requirement-Qualität, Acceptance, Traceability, Change-/Lifecycle-Status, Konflikte und Readiness. Verwenden für breite Requirements-/Specification- oder Handoff-Reviews. Nicht als Autor, Product-Approval, Architektur- oder Implementierungsskill verwenden.
 ---
 
 # Requirements Review
+
+> **Archiviert am 28.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

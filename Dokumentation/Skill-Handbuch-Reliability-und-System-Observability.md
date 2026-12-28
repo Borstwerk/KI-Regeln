@@ -1,5 +1,7 @@
 # Skill-Handbuch – Reliability und System-Observability
 
+> **Archiviert:** `resilience-experiment`. Nicht mehr wählen; wo der Text den Skill nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Wann dieser Bereich hilft
 
 Bei SLI-/SLO-Fragen, System-Observability, Alerting, aktiven Incidents, Postmortems, Capacity Planning, Chaos/Game Days und größeren Reliability-/Operational-Readiness-Reviews.
