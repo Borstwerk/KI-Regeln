@@ -1,9 +1,11 @@
 ---
 name: incident-postmortem
-description: Erstellt oder prüft ein evidenzbasiertes Postmortem nach einem stabilisierten Incident mit Timeline, Impact, Detection, Response, Recovery, beitragenden Faktoren und verifizierbaren Follow-ups. Verwenden nach relevanten Betriebsstörungen. Nicht zur Führung eines noch aktiven Incidents oder zur erzwungenen Einzelursache verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Erstellt oder prüft ein evidenzbasiertes Postmortem nach einem stabilisierten Incident mit Timeline, Impact, Detection, Response, Recovery, beitragenden Faktoren und verifizierbaren Follow-ups. Verwenden nach relevanten Betriebsstörungen. Nicht zur Führung eines noch aktiven Incidents oder zur erzwungenen Einzelursache verwenden.
 ---
 
 # Incident Postmortem
+
+> **Archiviert am 29.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

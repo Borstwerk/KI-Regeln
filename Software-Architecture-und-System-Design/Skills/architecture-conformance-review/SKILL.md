@@ -1,9 +1,11 @@
 ---
 name: architecture-conformance-review
-description: Prüft read-only, ob die tatsächliche Systemstruktur mit gültigen Architekturentscheidungen, Modul-/Dependency-Regeln, Ownership und definierten Fitness Functions übereinstimmt. Verwenden bei Architekturdrift, Boundary-Verletzungen, ADR-Compliance oder strukturellen CI-/Lint-Regeln. Nicht als Code-Quality-Review oder automatischer Fixskill verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Prüft read-only, ob die tatsächliche Systemstruktur mit gültigen Architekturentscheidungen, Modul-/Dependency-Regeln, Ownership und definierten Fitness Functions übereinstimmt. Verwenden bei Architekturdrift, Boundary-Verletzungen, ADR-Compliance oder strukturellen CI-/Lint-Regeln. Nicht als Code-Quality-Review oder automatischer Fixskill verwenden.
 ---
 
 # Architecture Conformance Review
+
+> **Archiviert am 29.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

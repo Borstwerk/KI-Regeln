@@ -1,6 +1,6 @@
 # Workflow: Acceptance, Traceability und Handoff
 
-> **Archiviert:** `requirements-traceability`, `requirements-validation`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+> **Archiviert:** `requirements-traceability`, `requirements-validation`, `interface-design`, `slo-design`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

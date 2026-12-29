@@ -1,9 +1,11 @@
 ---
 name: capacity-planning
-description: Entwickelt oder prüft einen Capacity Plan aus realer Last, Peaks, gemessenen Grenzen, Saturation, Wachstum, Failure Domains, Scaling-/Provisioning-Lead-Time und Kosten-/Risikotrade-offs. Verwenden bei Headroom-, Peak-, Quota-, Skalierungs- oder Kapazitätsfragen. Nicht als Load-Test- oder tatsächlicher Scaling-/Provisioning-Skill verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Entwickelt oder prüft einen Capacity Plan aus realer Last, Peaks, gemessenen Grenzen, Saturation, Wachstum, Failure Domains, Scaling-/Provisioning-Lead-Time und Kosten-/Risikotrade-offs. Verwenden bei Headroom-, Peak-, Quota-, Skalierungs- oder Kapazitätsfragen. Nicht als Load-Test- oder tatsächlicher Scaling-/Provisioning-Skill verwenden.
 ---
 
 # Capacity Planning
+
+> **Archiviert am 29.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

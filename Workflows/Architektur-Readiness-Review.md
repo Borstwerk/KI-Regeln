@@ -1,6 +1,6 @@
 # Workflow: Architektur-Readiness-Review
 
-> **Archiviert:** `architecture-review`, `infrastructure-review`, `interface-review`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+> **Archiviert:** `architecture-conformance-review`, `architecture-review`, `reliability-review`, `infrastructure-review`, `interface-review`, `database-review`, `data-engineering-review`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

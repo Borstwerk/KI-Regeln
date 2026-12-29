@@ -1,6 +1,6 @@
 # Skill-Handbuch – Data Engineering
 
-> **Archiviert:** `data-pipeline-design`, `data-transformation-design`, `analytical-data-modeling`, `data-orchestration-design`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+> **Archiviert:** `data-pipeline-design`, `data-ingestion-design`, `data-transformation-design`, `analytical-data-modeling`, `data-quality-design`, `data-contract-design`, `data-lineage-analysis`, `data-orchestration-design`, `data-engineering-review`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 Dieses Handbuch hilft bei der Auswahl der neun Skills aus `Data-Engineering/`.
 

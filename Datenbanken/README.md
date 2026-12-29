@@ -1,5 +1,7 @@
 # Datenbanken
 
+> **Archiviert:** `database-design`, `query-performance`, `database-operations`, `database-review`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 Dieser Bereich beschreibt allgemeine, datenbankneutrale Arbeitsweisen für Entwurf, Änderung, Abfrage, Performance, Sicherheit und Betrieb von Datenbanken.
 
 Er ist **nicht** auf SQL, PostgreSQL, MongoDB, Redis, Prisma oder eine andere konkrete Engine festgelegt.

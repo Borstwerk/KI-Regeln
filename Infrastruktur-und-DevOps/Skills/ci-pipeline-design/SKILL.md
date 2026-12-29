@@ -1,9 +1,11 @@
 ---
 name: ci-pipeline-design
-description: Entwirft oder prüft CI/CD-Pipelines hinsichtlich Triggern, Jobs, Abhängigkeiten, Parallelität, Caching, Artefakten, Credentials, Environment-Grenzen und Gates. Verwenden bei GitHub Actions, GitLab CI, Azure DevOps, Jenkins oder ähnlichen Pipelines. Nicht zur Festlegung der eigentlichen Teststrategie verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Entwirft oder prüft CI/CD-Pipelines hinsichtlich Triggern, Jobs, Abhängigkeiten, Parallelität, Caching, Artefakten, Credentials, Environment-Grenzen und Gates. Verwenden bei GitHub Actions, GitLab CI, Azure DevOps, Jenkins oder ähnlichen Pipelines. Nicht zur Festlegung der eigentlichen Teststrategie verwenden.
 ---
 
 # CI Pipeline Design
+
+> **Archiviert am 29.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

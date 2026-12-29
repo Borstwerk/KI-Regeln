@@ -1,9 +1,11 @@
 ---
 name: vermoegensprojektion
-description: Modelliert mögliche Vermögensentwicklung über Zeit anhand expliziter Spar-/Entnahmeraten, Rendite-, Kosten- und Inflationsannahmen in mehreren Szenarien. Verwenden bei Fragen wie "Wie könnte sich mein Vermögen entwickeln?"; nicht als Renditeprognose, Garantie oder Ersatz aktueller Steuer-/Produktdaten.
+description: Archiviert, nicht für neue Aufgaben wählen. Modelliert mögliche Vermögensentwicklung über Zeit anhand expliziter Spar-/Entnahmeraten, Rendite-, Kosten- und Inflationsannahmen in mehreren Szenarien. Verwenden bei Fragen wie "Wie könnte sich mein Vermögen entwickeln?"; nicht als Renditeprognose, Garantie oder Ersatz aktueller Steuer-/Produktdaten.
 ---
 
 # Vermögensprojektion
+
+> **Archiviert am 29.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 Dieser Skill nutzt `../../Finanzplanung-Grundsaetze.md` und `../../Vermoegensprojektion-und-Szenarien.md`.
 

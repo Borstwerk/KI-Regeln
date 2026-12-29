@@ -1,6 +1,6 @@
 # Skill-Streichliste
 
-**Stand:** 28.12.2026 · **Status:** Es wird **archiviert, nicht gelöscht**, und die Links bleiben gültig. Umgesetzt sind die 36 Skills, die kein durchsuchtes Projekt nennt, und drei Zusammenlegungen. Alles andere ist noch ein Vorschlag.
+**Stand:** 28.12.2026 · **Status:** Es wird **archiviert, nicht gelöscht**, und die Links bleiben gültig. Umgesetzt sind 71 Archivierungen (36 Skills, die kein durchsuchtes Projekt nennt, und 35, die nur eines nennt) und drei Zusammenlegungen. Alles andere ist noch ein Vorschlag.
 
 Das Repository entstand, als Modelle noch mehr Anleitung brauchten. Diese Liste schlägt für jeden der 156 Skills vor, was mit ihm geschehen soll.
 
@@ -8,7 +8,7 @@ Das Repository entstand, als Modelle noch mehr Anleitung brauchten. Diese Liste 
 | --- | ---: |
 | behalten | 23 |
 | in einen anderen Skill übernehmen | 38 (3 davon erledigt) |
-| archivieren | 95 (36 davon erledigt) |
+| archivieren | 95 (71 davon erledigt) |
 
 ## Wann ein Skill bleibt
 
@@ -81,9 +81,9 @@ Ein Pfeil (→) nennt den Skill, der den brauchbaren Kern übernimmt.
 | Skill | Repos | Vorschlag | Warum |
 | --- | ---: | --- | --- |
 | `reflektierender-dialog` | 0 | **archiviert** | Nirgends genannt; ein Gespräch zum Ordnen von Gedanken führt ein aktuelles Modell auf Zuruf. |
-| `entscheidungsunterstuetzung` | 1 | archivieren | Optionen, Kriterien und Gegenargumente liefert ein Modell ohne Anleitung; was zählt, sind deine Kriterien. |
-| `ziel-reflexions-loop` | 1 | archivieren | Nur einmal als Orientierung verlinkt; der Ablauf gehört in das Projekt, das ihn nutzt. |
-| `prompt-engineering` | 1 | archivieren | Allgemeines Handwerk, das aktuelle Modelle beherrschen; das Wichtigste für Aufträge steht in `delegation-contract`. |
+| `entscheidungsunterstuetzung` | 1 | **archiviert** | Optionen, Kriterien und Gegenargumente liefert ein Modell ohne Anleitung; was zählt, sind deine Kriterien. |
+| `ziel-reflexions-loop` | 1 | **archiviert** | Nur einmal als Orientierung verlinkt; der Ablauf gehört in das Projekt, das ihn nutzt. |
+| `prompt-engineering` | 1 | **archiviert** | Allgemeines Handwerk, das aktuelle Modelle beherrschen; das Wichtigste für Aufträge steht in `delegation-contract`. |
 
 ### Agentenarbeit
 
@@ -131,15 +131,15 @@ Ein Pfeil (→) nennt den Skill, der den brauchbaren Kern übernimmt.
 
 | Skill | Repos | Vorschlag | Warum |
 | --- | ---: | --- | --- |
-| `finanzstatus-und-cashflow` | 1 | archivieren | Nur in einer Auswahlliste genannt; hier zählen deine Zahlen, nicht die Methode. |
-| `ruecklagenplanung` | 1 | archivieren | Nur in einer Auswahlliste genannt; allgemein bekannte Faustregeln. |
-| `schuldenstrategie` | 1 | archivieren | Nur in einer Auswahlliste genannt; der Vergleich von Zinsen und Laufzeiten braucht keinen Skill. |
-| `vermoegensprojektion` | 1 | archivieren | Eine Rechnung mit Annahmen, die ein Modell direkt ausführen kann. |
+| `finanzstatus-und-cashflow` | 1 | **archiviert** | Nur in einer Auswahlliste genannt; hier zählen deine Zahlen, nicht die Methode. |
+| `ruecklagenplanung` | 1 | **archiviert** | Nur in einer Auswahlliste genannt; allgemein bekannte Faustregeln. |
+| `schuldenstrategie` | 1 | **archiviert** | Nur in einer Auswahlliste genannt; der Vergleich von Zinsen und Laufzeiten braucht keinen Skill. |
+| `vermoegensprojektion` | 1 | **archiviert** | Eine Rechnung mit Annahmen, die ein Modell direkt ausführen kann. |
 | `portfolioanalyse` | 2 | archivieren | Bekannte Prüfpunkte; die Grenze „Analyse ist keine Handelsfreigabe“ gehört in die Projektregeln. |
 | `portfolio-rebalancing` | 2 | archivieren | Nur in Auswahllisten genannt; hängt ganz an deiner Zielaufteilung. |
 | `anlagevergleich` | 2 | archivieren | Standardkriterien; wo er eingebaut ist, bleibt die Kopie im Projekt nutzbar. |
-| `unternehmensanalyse` | 1 | archivieren | Nur in einer Auswahlliste genannt; allgemeines Fachwissen. |
-| `bewertungsanalyse` | 1 | archivieren | Nur in einer Auswahlliste genannt; Bewertungsverfahren kennt das Modell. |
+| `unternehmensanalyse` | 1 | **archiviert** | Nur in einer Auswahlliste genannt; allgemeines Fachwissen. |
+| `bewertungsanalyse` | 1 | **archiviert** | Nur in einer Auswahlliste genannt; Bewertungsverfahren kennt das Modell. |
 
 ### Bildarbeit
 
@@ -160,7 +160,7 @@ Ein Pfeil (→) nennt den Skill, der den brauchbaren Kern übernimmt.
 | Skill | Repos | Vorschlag | Warum |
 | --- | ---: | --- | --- |
 | `binary-triage` | 0 | **archiviert** | Nirgends genannt; Spezialgebiet ohne Projekt. |
-| `binary-analysis` | 1 | archivieren | Nur einmal genannt; bei Bedarf aus dem Archiv holen. |
+| `binary-analysis` | 1 | **archiviert** | Nur einmal genannt; bei Bedarf aus dem Archiv holen. |
 
 ### Programmieren
 
@@ -203,7 +203,7 @@ Ein Pfeil (→) nennt den Skill, der den brauchbaren Kern übernimmt.
 | `deep-research` | 2 | archivieren | Mehrstufige Recherche bringen aktuelle Werkzeuge eingebaut mit. |
 | `source-evaluation` | 5 | → `claim-verification` (**erledigt**) | Schon in PR 123 vorgesehen; Quellen werden immer für eine bestimmte Aussage bewertet. |
 | `claim-verification` | 6 | **behalten** | In sechs Repos genannt; verlangt ein klares Urteil je Aussage, auch „nicht belegt“. |
-| `research-synthesis` | 1 | archivieren | Zusammenführen und Widersprüche nennen kann das Modell; nur ein Repo nutzt ihn. |
+| `research-synthesis` | 1 | **archiviert** | Zusammenführen und Widersprüche nennen kann das Modell; nur ein Repo nutzt ihn. |
 | `citation-audit` | 6 | → `claim-verification` | Oft im selben Atemzug genannt; prüft, ob die Quelle die Aussage wirklich trägt. |
 
 ### Wissensmanagement
@@ -226,10 +226,10 @@ Ein Pfeil (→) nennt den Skill, der den brauchbaren Kern übernimmt.
 
 | Skill | Repos | Vorschlag | Warum |
 | --- | ---: | --- | --- |
-| `interface-design` | 1 | archivieren | Nur in einem Projekt genannt; allgemeines Fachwissen. |
+| `interface-design` | 1 | **archiviert** | Nur in einem Projekt genannt; allgemeines Fachwissen. |
 | `http-api-design` | 0 | **archiviert** | Nirgends genannt. |
 | `event-contract-design` | 0 | **archiviert** | Nirgends genannt. |
-| `contract-change-review` | 1 | archivieren | Nur einmal genannt; allgemeines Fachwissen. |
+| `contract-change-review` | 1 | **archiviert** | Nur einmal genannt; allgemeines Fachwissen. |
 | `interface-review` | 0 | **archiviert** | Nirgends genannt. |
 
 ### Infrastruktur und DevOps
@@ -240,7 +240,7 @@ Ein Pfeil (→) nennt den Skill, der den brauchbaren Kern übernimmt.
 | --- | ---: | --- | --- |
 | `infrastructure-as-code` | 0 | **archiviert** | Nirgends genannt. |
 | `infrastructure-change-review` | 0 | **archiviert** | Nirgends genannt. |
-| `ci-pipeline-design` | 1 | archivieren | Nur in einem Plan genannt. |
+| `ci-pipeline-design` | 1 | **archiviert** | Nur in einem Plan genannt. |
 | `container-build` | 0 | **archiviert** | Nirgends genannt. |
 | `deployment-strategy` | 3 | archivieren | Zweifelsfall: in drei Repos genannt, aber ohne passendes Ziel; Rückweg und Abbruch gehören in die Regeln dieser Projekte. |
 | `gitops-design` | 0 | **archiviert** | Nirgends genannt. |
@@ -252,14 +252,14 @@ Ein Pfeil (→) nennt den Skill, der den brauchbaren Kern übernimmt.
 
 | Skill | Repos | Vorschlag | Warum |
 | --- | ---: | --- | --- |
-| `slo-design` | 1 | archivieren | Nur in einer Auswahlliste; für große Dienste gedacht. |
-| `system-observability-design` | 1 | archivieren | Nur einmal genannt; allgemeines Fachwissen. |
-| `alert-design` | 1 | archivieren | Nur in einem Repo; allgemeines Betriebswissen. |
+| `slo-design` | 1 | **archiviert** | Nur in einer Auswahlliste; für große Dienste gedacht. |
+| `system-observability-design` | 1 | **archiviert** | Nur einmal genannt; allgemeines Fachwissen. |
+| `alert-design` | 1 | **archiviert** | Nur in einem Repo; allgemeines Betriebswissen. |
 | `incident-response` | 2 | archivieren | Bei einer echten Störung hilft die Anleitung des betroffenen Systems, nicht die allgemeine Methode. |
-| `incident-postmortem` | 1 | archivieren | Nur einmal genannt; bekannte Gliederung. |
-| `capacity-planning` | 1 | archivieren | Nur einmal genannt; allgemeines Fachwissen. |
+| `incident-postmortem` | 1 | **archiviert** | Nur einmal genannt; bekannte Gliederung. |
+| `capacity-planning` | 1 | **archiviert** | Nur einmal genannt; allgemeines Fachwissen. |
 | `resilience-experiment` | 0 | **archiviert** | Nirgends genannt. |
-| `reliability-review` | 1 | archivieren | Nur in einem Repo; eine lange allgemeine Checkliste. |
+| `reliability-review` | 1 | **archiviert** | Nur in einem Repo; eine lange allgemeine Checkliste. |
 
 ### Dokumentationserstellung
 
@@ -285,8 +285,8 @@ Ein Pfeil (→) nennt den Skill, der den brauchbaren Kern übernimmt.
 
 | Skill | Repos | Vorschlag | Warum |
 | --- | ---: | --- | --- |
-| `skill-authoring` | 1 | archivieren | Mit wenigen Skills überflüssig; Claude bringt ein eigenes Werkzeug zum Erstellen mit. |
-| `skill-review` | 1 | archivieren | Mit wenigen Skills reicht das Behaltekriterium oben in dieser Liste. |
+| `skill-authoring` | 1 | **archiviert** | Mit wenigen Skills überflüssig; Claude bringt ein eigenes Werkzeug zum Erstellen mit. |
+| `skill-review` | 1 | **archiviert** | Mit wenigen Skills reicht das Behaltekriterium oben in dieser Liste. |
 
 ### Sicherheit
 
@@ -297,7 +297,7 @@ Ein Pfeil (→) nennt den Skill, der den brauchbaren Kern übernimmt.
 | `skill-security-review` | 5 | **behalten** | Freigabegrenze für fremde Skills und Pakete; in fünf Repos genannt. |
 | `prompt-injection-review` | 3 | → `skill-security-review` | Fremde Inhalte und fremde Pakete werfen dieselbe Vertrauensfrage auf. |
 | `tool-permission-review` | 5 | **behalten** | Freigabegrenze für Rechte, etwa erst nur Lesen; in fünf Repos genannt. |
-| `inhaltsprovenienz-review` | 1 | archivieren | Nur einmal genannt; Spezialfall. |
+| `inhaltsprovenienz-review` | 1 | **archiviert** | Nur einmal genannt; Spezialfall. |
 | `metadaten-hygiene` | 0 | **archiviert** | Nirgends genannt; zurückholen, falls du ihn vor Veröffentlichungen brauchst. |
 
 ### Datenbanken
@@ -306,13 +306,13 @@ Ein Pfeil (→) nennt den Skill, der den brauchbaren Kern übernimmt.
 
 | Skill | Repos | Vorschlag | Warum |
 | --- | ---: | --- | --- |
-| `database-design` | 1 | archivieren | Nur in einer Auswahlliste; allgemeines Fachwissen. |
+| `database-design` | 1 | **archiviert** | Nur in einer Auswahlliste; allgemeines Fachwissen. |
 | `database-query-review` | 1 | archivieren | Nur in einem Repo, dort aber oft benutzt und bereits durch eine kurze eigene Fassung ergänzt. |
-| `query-performance` | 1 | archivieren | Nur in einer Auswahlliste; entscheidend sind echte Messwerte. |
+| `query-performance` | 1 | **archiviert** | Nur in einer Auswahlliste; entscheidend sind echte Messwerte. |
 | `schema-migration` | 2 | archivieren | In zwei Repos genannt; Rückweg und Sicherung gehören in deren Projektregeln. |
 | `transaction-review` | 2 | archivieren | In zwei Repos genannt; allgemeines Datenbankwissen. |
-| `database-operations` | 1 | archivieren | Nur einmal genannt; die Freigabegrenze vor Eingriffen gehört in die Projektregeln. |
-| `database-review` | 1 | archivieren | Nur in einer Auswahlliste; Sammelcheckliste. |
+| `database-operations` | 1 | **archiviert** | Nur einmal genannt; die Freigabegrenze vor Eingriffen gehört in die Projektregeln. |
+| `database-review` | 1 | **archiviert** | Nur in einer Auswahlliste; Sammelcheckliste. |
 
 ### Testing und QA
 
@@ -327,7 +327,7 @@ Ein Pfeil (→) nennt den Skill, der den brauchbaren Kern übernimmt.
 | `e2e-testing` | 0 | **archiviert** | Nirgends genannt. |
 | `flaky-test-diagnosis` | 0 | **archiviert** | Nirgends genannt; ein Fall für `diagnose`. |
 | `failure-testing` | 2 | → `test-design` | Zeitüberschreitung, Wiederholung und Wiederanlauf sind gute Testfälle, die leicht vergessen werden. |
-| `exploratory-testing` | 1 | archivieren | Nur einmal genannt. |
+| `exploratory-testing` | 1 | **archiviert** | Nur einmal genannt. |
 | `test-suite-review` | 2 | archivieren | In zwei Repos genannt; Tests „prüfen, nicht nur zählen“ verlangt schon `code-review`. |
 
 ### Data Engineering
@@ -337,14 +337,14 @@ Ein Pfeil (→) nennt den Skill, der den brauchbaren Kern übernimmt.
 | Skill | Repos | Vorschlag | Warum |
 | --- | ---: | --- | --- |
 | `data-pipeline-design` | 0 | **archiviert** | Nirgends genannt. |
-| `data-ingestion-design` | 1 | archivieren | Nur in einem Repo und nur in Plänen genannt. |
+| `data-ingestion-design` | 1 | **archiviert** | Nur in einem Repo und nur in Plänen genannt. |
 | `data-transformation-design` | 0 | **archiviert** | Nirgends genannt. |
 | `analytical-data-modeling` | 0 | **archiviert** | Nirgends genannt. |
-| `data-quality-design` | 1 | archivieren | Nur in einem Repo; die Kopie dort bleibt nutzbar. |
-| `data-contract-design` | 1 | archivieren | Nur in einem Repo genannt. |
-| `data-lineage-analysis` | 1 | archivieren | Nur in einem Repo und nur in Plänen genannt. |
+| `data-quality-design` | 1 | **archiviert** | Nur in einem Repo; die Kopie dort bleibt nutzbar. |
+| `data-contract-design` | 1 | **archiviert** | Nur in einem Repo genannt. |
+| `data-lineage-analysis` | 1 | **archiviert** | Nur in einem Repo und nur in Plänen genannt. |
 | `data-orchestration-design` | 0 | **archiviert** | Nirgends genannt. |
-| `data-engineering-review` | 1 | archivieren | Nur einmal genannt; lange Sammelcheckliste. |
+| `data-engineering-review` | 1 | **archiviert** | Nur einmal genannt; lange Sammelcheckliste. |
 
 ### Software Architecture und System Design
 
@@ -357,7 +357,7 @@ Ein Pfeil (→) nennt den Skill, der den brauchbaren Kern übernimmt.
 | `architecture-decomposition` | 0 | **archiviert** | Nirgends genannt. |
 | `architecture-tradeoff-analysis` | 2 | archivieren | In zwei Repos genannt; Varianten abwägen kann das Modell, die Gewichtung kommt von dir. |
 | `architecture-evolution` | 2 | archivieren | In zwei Repos genannt; Umbau in kleinen Schritten deckt für Code `refactoring` ab. |
-| `architecture-conformance-review` | 1 | archivieren | Nur in einem Repo; den Abgleich mit Entscheidungen übernimmt `code-review`. |
+| `architecture-conformance-review` | 1 | **archiviert** | Nur in einem Repo; den Abgleich mit Entscheidungen übernimmt `code-review`. |
 | `architecture-review` | 0 | **archiviert** | Nirgends genannt. |
 
 ### Requirements und Spezifikations Engineering
@@ -367,7 +367,7 @@ Ein Pfeil (→) nennt den Skill, der den brauchbaren Kern übernimmt.
 | Skill | Repos | Vorschlag | Warum |
 | --- | ---: | --- | --- |
 | `requirements-baseline` | 0 | **archiviert** | Nirgends genannt. |
-| `requirements-elicitation` | 1 | archivieren | Nur in einer Auswahlliste; Rückfragen stellt das Modell selbst. |
+| `requirements-elicitation` | 1 | **archiviert** | Nur in einer Auswahlliste; Rückfragen stellt das Modell selbst. |
 | `requirements-specification` | 0 | **archiviert** | Nirgends genannt. |
 | `acceptance-criteria-design` | 2 | → `delegation-contract` | Beobachtbare Abnahme ist bereits Teil jedes guten Auftrags. |
 | `requirements-traceability` | 0 | **archiviert** | Nirgends genannt. |
@@ -402,10 +402,10 @@ Ein Pfeil (→) nennt den Skill, der den brauchbaren Kern übernimmt.
 
 Erledigt:
 
-- Die 36 nirgends genannten Skills sind archiviert, Suche, Handbücher und Workflows angepasst.
+- Die 36 nirgends genannten und 35 nur in einem Projekt genannte Skills sind archiviert, Suche, Handbücher und Workflows angepasst.
 - `how-to`, `source-evaluation` und `task-graph` sind in anderen Skills aufgegangen ([PR 123](https://github.com/Borstwerk/KI-Regeln/pull/123)). Ihr bisheriger Text steht weiter in der jeweiligen Datei.
 
 Offen:
 
 1. **Je ein Bereich pro Änderung.** Kern übernehmen, dann den alten Skill als abgelöst kennzeichnen und seinen Text stehen lassen.
-2. **Workflows mitziehen.** Mindestens 45 von 51 Workflow-Dateien nennen einen Skill, der nicht bleiben soll. Workflows, die fast nur aus archivierten Skills bestehen, danach einzeln entscheiden.
+2. **Workflows mitziehen.** Mindestens 47 von 51 Workflow-Dateien nennen einen Skill, der nicht bleiben soll. Workflows, die fast nur aus archivierten Skills bestehen, danach einzeln entscheiden.

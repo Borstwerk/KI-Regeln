@@ -1,6 +1,6 @@
 # Workflow – Teststrategie und QA
 
-> **Archiviert:** `e2e-testing`, `flaky-test-diagnosis`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+> **Archiviert:** `e2e-testing`, `exploratory-testing`, `flaky-test-diagnosis`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Zweck
 

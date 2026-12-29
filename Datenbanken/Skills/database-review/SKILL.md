@@ -1,10 +1,12 @@
 ---
 name: database-review
-description: Führt einen unabhängigen Gesamtcheck eines Datenbankdesigns oder einer geplanten Änderung über Modell, Integrität, Queries, Performance, Concurrency, Migration, Security und Betrieb durch. Verwenden vor Freigabe größerer Datenbankänderungen oder für gezielte Audits. Nicht ungefragt als Redesign-Auftrag verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Führt einen unabhängigen Gesamtcheck eines Datenbankdesigns oder einer geplanten Änderung über Modell, Integrität, Queries, Performance, Concurrency, Migration, Security und Betrieb durch. Verwenden vor Freigabe größerer Datenbankänderungen oder für gezielte Audits. Nicht ungefragt als Redesign-Auftrag verwenden.
 compatibility: Für belastbare Freigabe möglichst reales Schema, Änderung/Diff, Engine-Version und relevante Betriebs-/Workload-Evidence bereitstellen.
 ---
 
 # Database Review
+
+> **Archiviert am 29.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

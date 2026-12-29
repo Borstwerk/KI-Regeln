@@ -1,6 +1,6 @@
 # Infrastruktur und DevOps
 
-> **Archiviert:** `infrastructure-as-code`, `infrastructure-change-review`, `container-build`, `gitops-design`, `infrastructure-review`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+> **Archiviert:** `infrastructure-as-code`, `infrastructure-change-review`, `ci-pipeline-design`, `container-build`, `gitops-design`, `infrastructure-review`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Zweck
 

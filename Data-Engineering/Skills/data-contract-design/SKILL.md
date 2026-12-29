@@ -1,9 +1,11 @@
 ---
 name: data-contract-design
-description: Entwirft oder prüft Verträge für veröffentlichte Datasets mit Grain, Schema, Semantik, Quality, Freshness/Serviceeigenschaften, Ownership und Evolution. Verwenden bei Tabellen-/View-/File-/Topic-Contracts für Datenprodukte. Nicht als API-/Event-Message-Contract-Skill oder zur Erzwingung eines bestimmten Contractformats verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Entwirft oder prüft Verträge für veröffentlichte Datasets mit Grain, Schema, Semantik, Quality, Freshness/Serviceeigenschaften, Ownership und Evolution. Verwenden bei Tabellen-/View-/File-/Topic-Contracts für Datenprodukte. Nicht als API-/Event-Message-Contract-Skill oder zur Erzwingung eines bestimmten Contractformats verwenden.
 ---
 
 # Data Contract Design
+
+> **Archiviert am 29.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

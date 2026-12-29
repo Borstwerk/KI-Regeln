@@ -1,9 +1,11 @@
 ---
 name: exploratory-testing
-description: Plant und dokumentiert fokussierte explorative Test-Sessions für neue, komplexe oder unzureichend spezifizierte Bereiche. Verwenden, wenn lernendes manuelles Testen zusätzliche Risiken und unbekannte Zustände untersuchen soll. Nicht als zufälliges Herumklicken verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Plant und dokumentiert fokussierte explorative Test-Sessions für neue, komplexe oder unzureichend spezifizierte Bereiche. Verwenden, wenn lernendes manuelles Testen zusätzliche Risiken und unbekannte Zustände untersuchen soll. Nicht als zufälliges Herumklicken verwenden.
 ---
 
 # Exploratory Testing
+
+> **Archiviert am 29.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

@@ -1,10 +1,12 @@
 ---
 name: query-performance
-description: Diagnostiziert langsame oder ressourcenintensive Datenbankabfragen anhand realer Messwerte, vorhandener Indizes und Execution-Plan-Evidence. Verwenden bei langsamen Queries, hohem Scan-/I/O-Aufwand, Indexfragen oder Performance-Regressionen. Nicht für reine Query-Erstellung ohne Performanceproblem verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Diagnostiziert langsame oder ressourcenintensive Datenbankabfragen anhand realer Messwerte, vorhandener Indizes und Execution-Plan-Evidence. Verwenden bei langsamen Queries, hohem Scan-/I/O-Aufwand, Indexfragen oder Performance-Regressionen. Nicht für reine Query-Erstellung ohne Performanceproblem verwenden.
 compatibility: Bevorzugt Zugriff auf reale Query, vorhandene Indizes, Execution Plan und Messwerte. Ohne diese nur Hypothesen und nächste Messschritte liefern.
 ---
 
 # Query Performance
+
+> **Archiviert am 29.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

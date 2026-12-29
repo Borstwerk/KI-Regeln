@@ -1,5 +1,7 @@
 # Workflow – Wissensbasis aufbauen und pflegen
 
+> **Archiviert:** `research-synthesis`. Nicht mehr wählen; wo der Text den Skill nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Ziel
 
 Eine persistente Wissensbasis so aufbauen und weiterentwickeln, dass neue Quellen vorhandenes Wissen verbessern statt nur Dateien anzuhäufen.

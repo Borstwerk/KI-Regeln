@@ -1,9 +1,11 @@
 ---
 name: bewertungsanalyse
-description: Bewertet Unternehmen oder Beteiligungen mit passenden Methoden wie DCF und Comparable Companies über explizite, belegte Inputs, Annahmen, Peer-Auswahl und Sensitivitäten. Verwenden bei Fair-Value-, DCF-, Multiple- oder Bewertungsfragen; nicht für reine Unternehmensqualität, automatische Investmentempfehlungen oder ungeprüfte aktuelle Marktwerte.
+description: Archiviert, nicht für neue Aufgaben wählen. Bewertet Unternehmen oder Beteiligungen mit passenden Methoden wie DCF und Comparable Companies über explizite, belegte Inputs, Annahmen, Peer-Auswahl und Sensitivitäten. Verwenden bei Fair-Value-, DCF-, Multiple- oder Bewertungsfragen; nicht für reine Unternehmensqualität, automatische Investmentempfehlungen oder ungeprüfte aktuelle Marktwerte.
 ---
 
 # Bewertungsanalyse
+
+> **Archiviert am 29.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 Dieser Skill nutzt `../../Finanzplanung-Grundsaetze.md` und `../../Bewertungsanalyse.md`.
 

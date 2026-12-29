@@ -1,9 +1,11 @@
 ---
 name: reliability-review
-description: Auditiert einen Service, ein Systemdesign oder einen Betriebsstand unabhängig auf Reliability Objectives, Observability, Alerting, Failure Domains, Dependencies, Capacity, Degradation, Recovery, Incident Readiness, Toil und Evidence. Verwenden für größere Reliability-/Operational-Readiness-Reviews. Nicht als Implementierungs-, Pentest- oder Produktionsaktionsskill verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Auditiert einen Service, ein Systemdesign oder einen Betriebsstand unabhängig auf Reliability Objectives, Observability, Alerting, Failure Domains, Dependencies, Capacity, Degradation, Recovery, Incident Readiness, Toil und Evidence. Verwenden für größere Reliability-/Operational-Readiness-Reviews. Nicht als Implementierungs-, Pentest- oder Produktionsaktionsskill verwenden.
 ---
 
 # Reliability Review
+
+> **Archiviert am 29.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

@@ -1,5 +1,7 @@
 # Workflow: Codebasierte Motion Graphics und Video
 
+> **Archiviert:** `inhaltsprovenienz-review`. Nicht mehr wählen; wo der Text den Skill nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Zweck
 
 Dieser Workflow führt von einem Video-/Motion-Brief zu einer überprüfbaren codebasierten Komposition und einem kontrollierten Render.

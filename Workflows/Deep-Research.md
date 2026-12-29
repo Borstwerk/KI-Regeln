@@ -1,5 +1,7 @@
 # Workflow – Deep Research
 
+> **Archiviert:** `research-synthesis`. Nicht mehr wählen; wo der Text den Skill nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Ziel
 
 Belastbare mehrperspektivische Recherche mit nachvollziehbarer Evidence und separater Verifikation.

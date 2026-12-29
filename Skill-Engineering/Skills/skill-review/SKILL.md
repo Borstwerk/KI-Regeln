@@ -1,9 +1,11 @@
 ---
 name: skill-review
-description: Prüft einen bestehenden Agent-Skill unabhängig auf Skill-Schnitt, Triggerqualität, Near-Misses, Input-/Outputvertrag, Capabilities, Fallbacks, Komposition, Sicherheit, Evalbarkeit und Lifecycle. Verwenden bei Review oder Freigabe einer SKILL.md; nicht als automatischer Rewrite des geprüften Skills.
+description: Archiviert, nicht für neue Aufgaben wählen. Prüft einen bestehenden Agent-Skill unabhängig auf Skill-Schnitt, Triggerqualität, Near-Misses, Input-/Outputvertrag, Capabilities, Fallbacks, Komposition, Sicherheit, Evalbarkeit und Lifecycle. Verwenden bei Review oder Freigabe einer SKILL.md; nicht als automatischer Rewrite des geprüften Skills.
 ---
 
 # Skill Review
+
+> **Archiviert am 29.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Rolle
 

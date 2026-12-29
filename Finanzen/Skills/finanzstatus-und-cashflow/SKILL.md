@@ -1,9 +1,11 @@
 ---
 name: finanzstatus-und-cashflow
-description: Erstellt oder prüft eine persönliche Finanzbaseline aus Vermögen, Verbindlichkeiten, Einnahmen, Ausgaben, Liquidität und Zahlungszeitpunkten. Verwenden bei Fragen wie "Wo stehe ich finanziell?", Budget-/Cashflow-Analyse oder als Ausgangspunkt für Finanzplanung; nicht für Renditeprojektionen oder Produktvergleich.
+description: Archiviert, nicht für neue Aufgaben wählen. Erstellt oder prüft eine persönliche Finanzbaseline aus Vermögen, Verbindlichkeiten, Einnahmen, Ausgaben, Liquidität und Zahlungszeitpunkten. Verwenden bei Fragen wie "Wo stehe ich finanziell?", Budget-/Cashflow-Analyse oder als Ausgangspunkt für Finanzplanung; nicht für Renditeprojektionen oder Produktvergleich.
 ---
 
 # Finanzstatus und Cashflow
+
+> **Archiviert am 29.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 Dieser Skill nutzt `../../Finanzplanung-Grundsaetze.md` und `../../Cashflow-und-Finanzstatus.md`.
 

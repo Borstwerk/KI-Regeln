@@ -1,10 +1,12 @@
 ---
 name: database-design
-description: Entwirft oder prüft ein Datenmodell anhand von Domäne, Integritätsanforderungen und realen Zugriffsmustern. Verwenden bei neuem Datenbankschema, Modellierungsentscheidungen, Schema-Reviews oder strukturellen Performanceproblemen. Nicht für eine einzelne Query-Optimierung verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Entwirft oder prüft ein Datenmodell anhand von Domäne, Integritätsanforderungen und realen Zugriffsmustern. Verwenden bei neuem Datenbankschema, Modellierungsentscheidungen, Schema-Reviews oder strukturellen Performanceproblemen. Nicht für eine einzelne Query-Optimierung verwenden.
 compatibility: Benötigt für bestehende Systeme möglichst Zugriff auf reales Schema, Migrationen, Modelle oder Introspection; engine-spezifische Entscheidungen müssen gegen lokale Dokumentation und Version geprüft werden.
 ---
 
 # Database Design
+
+> **Archiviert am 29.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

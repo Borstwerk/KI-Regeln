@@ -1,5 +1,7 @@
 # Workflow: Unternehmens- und Investmentanalyse
 
+> **Archiviert:** `unternehmensanalyse`, `bewertungsanalyse`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Zweck
 
 Ein wiederholbarer Ablauf, um ein Unternehmen zuerst wirtschaftlich zu verstehen, anschließend optional zu bewerten und die Ergebnisse erst danach in einen konkreten Anlage- oder Portfolio-Kontext einzuordnen.

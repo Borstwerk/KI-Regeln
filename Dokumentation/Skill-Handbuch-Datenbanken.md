@@ -1,5 +1,7 @@
 # Skill-Handbuch – Datenbanken
 
+> **Archiviert:** `database-design`, `query-performance`, `database-operations`, `database-review`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Zweck
 
 Dieses Dokument erklärt die sieben Skills aus `Datenbanken/` in menschlich lesbarer Form.

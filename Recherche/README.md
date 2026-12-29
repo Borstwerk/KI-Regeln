@@ -1,5 +1,7 @@
 # Recherche mit KI
 
+> **Archiviert:** `research-synthesis`. Nicht mehr wählen; wo der Text den Skill nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Zweck
 
 Dieser Bereich beschreibt allgemeine Regeln für Websuche, Quellenarbeit und Deep Research mit generativer KI.

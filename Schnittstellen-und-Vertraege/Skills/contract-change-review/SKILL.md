@@ -1,9 +1,11 @@
 ---
 name: contract-change-review
-description: Prüft eine geplante oder tatsächliche Schnittstellenänderung gegen Baseline, Consumer und Source-, Wire- sowie semantische Kompatibilität. Verwenden bei Schema-, API-, Event-, GraphQL-, Protobuf-, Default-, Pagination-, Error- oder Deprecation-Änderungen. Nicht als Contract-Testausführung verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Prüft eine geplante oder tatsächliche Schnittstellenänderung gegen Baseline, Consumer und Source-, Wire- sowie semantische Kompatibilität. Verwenden bei Schema-, API-, Event-, GraphQL-, Protobuf-, Default-, Pagination-, Error- oder Deprecation-Änderungen. Nicht als Contract-Testausführung verwenden.
 ---
 
 # Contract Change Review
+
+> **Archiviert am 29.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

@@ -1,9 +1,11 @@
 ---
 name: data-lineage-analysis
-description: Analysiert oder prüft Herkunft und Abhängigkeiten von Datasets über Sources, Jobs, Runs, Outputs und Consumer hinweg und nutzt Lineage für Impact Analysis. Verwenden bei Provenance-, Downstream-/Upstream- und Change-Impact-Fragen. Nicht als Diagramm-Selbstzweck oder zur Behauptung vollständiger Runtime-Lineage aus statischem Code verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Analysiert oder prüft Herkunft und Abhängigkeiten von Datasets über Sources, Jobs, Runs, Outputs und Consumer hinweg und nutzt Lineage für Impact Analysis. Verwenden bei Provenance-, Downstream-/Upstream- und Change-Impact-Fragen. Nicht als Diagramm-Selbstzweck oder zur Behauptung vollständiger Runtime-Lineage aus statischem Code verwenden.
 ---
 
 # Data Lineage Analysis
+
+> **Archiviert am 29.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

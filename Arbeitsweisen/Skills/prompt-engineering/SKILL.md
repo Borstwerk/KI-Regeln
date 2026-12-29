@@ -1,9 +1,11 @@
 ---
 name: prompt-engineering
-description: Erstellt, prüft, verbessert, zerlegt oder adaptiert einen Prompt als eigenständiges Endartefakt für ein KI-Werkzeug. Verwenden, wenn der Nutzer ausdrücklich einen Prompt oder Agentenauftrag zum Kopieren, Analysieren oder Übersetzen möchte; nicht bei der unmittelbaren Ausführung der beschriebenen Aufgabe, beim normalen Schreiben von Texten, beim Erstellen eines Skills oder automatisch für jede KI-Nutzung.
+description: Archiviert, nicht für neue Aufgaben wählen. Erstellt, prüft, verbessert, zerlegt oder adaptiert einen Prompt als eigenständiges Endartefakt für ein KI-Werkzeug. Verwenden, wenn der Nutzer ausdrücklich einen Prompt oder Agentenauftrag zum Kopieren, Analysieren oder Übersetzen möchte; nicht bei der unmittelbaren Ausführung der beschriebenen Aufgabe, beim normalen Schreiben von Texten, beim Erstellen eines Skills oder automatisch für jede KI-Nutzung.
 ---
 
 # Prompt Engineering
+
+> **Archiviert am 29.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Verantwortung und Trigger
 

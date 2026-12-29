@@ -1,10 +1,12 @@
 ---
 name: database-operations
-description: Plant oder prüft Datenbankbetrieb rund um Connections, Pooling, Ressourcen, Backup, Restore, Recovery und kontrollierte Maintenance. Verwenden bei Connection Exhaustion, Backup-/Restore-Planung, Betriebsproblemen oder administrativen Datenbankaktionen. Nicht für reine Query-Optimierung verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Plant oder prüft Datenbankbetrieb rund um Connections, Pooling, Ressourcen, Backup, Restore, Recovery und kontrollierte Maintenance. Verwenden bei Connection Exhaustion, Backup-/Restore-Planung, Betriebsproblemen oder administrativen Datenbankaktionen. Nicht für reine Query-Optimierung verwenden.
 compatibility: Für reale Betriebsaktionen sind Engine-/Plattformversion, Zielumgebung und lokale Berechtigungen/Runbooks erforderlich. Standardmäßig read-only diagnostizieren.
 ---
 
 # Database Operations
+
+> **Archiviert am 29.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

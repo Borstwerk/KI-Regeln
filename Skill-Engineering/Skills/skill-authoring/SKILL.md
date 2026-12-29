@@ -1,9 +1,11 @@
 ---
 name: skill-authoring
-description: Entwirft oder überarbeitet einen wiederverwendbaren Agent-Skill mit klarer Verantwortung, Triggerlogik, Inputs/Outputs, Capabilities, Fallbacks und prüfbarem Ergebnis. Verwenden wenn ein neuer SKILL.md entstehen oder ein bestehender Skill strukturell verbessert werden soll; nicht für projektspezifische Anweisungen, die nur lokal gelten.
+description: Archiviert, nicht für neue Aufgaben wählen. Entwirft oder überarbeitet einen wiederverwendbaren Agent-Skill mit klarer Verantwortung, Triggerlogik, Inputs/Outputs, Capabilities, Fallbacks und prüfbarem Ergebnis. Verwenden wenn ein neuer SKILL.md entstehen oder ein bestehender Skill strukturell verbessert werden soll; nicht für projektspezifische Anweisungen, die nur lokal gelten.
 ---
 
 # Skill Authoring
+
+> **Archiviert am 29.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 
