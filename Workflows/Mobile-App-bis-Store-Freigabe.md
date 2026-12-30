@@ -1,6 +1,6 @@
 # Workflow – Mobile App von der Idee bis zur Store-Freigabe
 
-> **Archiviert:** `requirements-baseline`. Nicht mehr wählen; wo der Text den Skill nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+> **Archiviert:** `requirements-elicitation`, `requirements-baseline`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Zweck und Abgrenzung
 

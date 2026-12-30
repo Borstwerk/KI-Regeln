@@ -1,6 +1,6 @@
 # Workflow: Requirements Baseline und Spezifikation
 
-> **Archiviert:** `requirements-baseline`, `requirements-specification`, `requirements-traceability`, `requirements-validation`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+> **Archiviert:** `requirements-baseline`, `requirements-elicitation`, `requirements-specification`, `requirements-traceability`, `requirements-validation`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

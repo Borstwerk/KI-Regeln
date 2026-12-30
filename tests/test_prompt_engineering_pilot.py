@@ -57,7 +57,7 @@ class PromptEngineeringPilotStaticTests(unittest.TestCase):
     def test_registered_as_experimental_and_not_global_overlay(self):
         catalog = (ROOT / "skill-catalog.yml").read_text(encoding="utf-8")
         self.assertIn("id: prompt-engineering, area: Arbeitsweisen", catalog)
-        self.assertIn("path: Arbeitsweisen/Skills/prompt-engineering/SKILL.md, maturity: experimental", catalog)
+        self.assertIn("path: Arbeitsweisen/Skills/prompt-engineering/SKILL.md, maturity: retired", catalog)
         self.assertIn("name: prompt-engineering", self.skill)
         self.assertIn("description:", self.skill)
         overlay = (ROOT / "routing-overlays.yml").read_text(encoding="utf-8")

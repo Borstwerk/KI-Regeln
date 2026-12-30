@@ -1,6 +1,6 @@
 # Skill-Handbuch – Reliability und System-Observability
 
-> **Archiviert:** `resilience-experiment`. Nicht mehr wählen; wo der Text den Skill nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+> **Archiviert:** `slo-design`, `system-observability-design`, `alert-design`, `incident-postmortem`, `capacity-planning`, `resilience-experiment`, `reliability-review`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Wann dieser Bereich hilft
 

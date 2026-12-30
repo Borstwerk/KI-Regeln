@@ -1,5 +1,7 @@
 # Skill Engineering
 
+> **Archiviert:** `skill-authoring`, `skill-review`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 Dieser Bereich beschreibt, wie wiederverwendbare KI-Skills entworfen, strukturiert, geprüft, kombiniert und über ihren Lebenszyklus gepflegt werden.
 
 ## Einstieg nach Arbeitsfrage

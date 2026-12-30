@@ -96,13 +96,13 @@ Der optionale Index ersetzt keinen Router-Read und ist keine Voraussetzung für 
 | „Baue oder prüfe diese Website.“ | Webentwicklung |
 | „Finde die Ursache dieses Fehlers.“ | Programmieren / Diagnose, je nach System weitere Fachdomänen |
 | „Räum diesen gewachsenen Code auf, er soll danach dasselbe tun.“ / „Wie steht es um unsere Codequalität?“ | Programmieren → `refactoring` |
-| „Was steckt in dieser kompilierten EXE/DLL ohne Quellcode?“ | Reverse Engineering und Binäranalyse → `binary-analysis`; `binary-triage` ist archiviert, einen unbekannten Typ zuerst ohne Skill einordnen |
+| „Was steckt in dieser kompilierten EXE/DLL ohne Quellcode?“ | Reverse Engineering und Binäranalyse ; ohne eigenen Skill, `binary-triage` und `binary-analysis` sind archiviert |
 | „Dokumentiere diese Datenbanktabelle.“ | Dokumentationserstellung + Datenbanken |
 | „Mach diese komplexe Erklärung, Entscheidung oder Review auf einen Blick erfassbar.“ | Dokumentationserstellung → `visual-answer` |
 | „Kläre, was dieses Feature eigentlich können soll.“ | Requirements und Spezifikations-Engineering |
 | „Baue eine langfristig nutzbare Wissensbasis.“ | Wissensmanagement |
-| „Welche Provenienz-, Geräte- oder Bearbeitungshinweise stecken in dieser Datei?“ | Sicherheit → `inhaltsprovenienz-review` |
-| „Erstelle aus meiner Datei eine Sharing-Kopie ohne GPS- oder unnötige Autor-Metadaten.“ | Sicherheit; Bereinigung ohne eigenen Skill (`metadaten-hygiene` ist archiviert), bei Bedarf vorher `inhaltsprovenienz-review` |
+| „Welche Provenienz-, Geräte- oder Bearbeitungshinweise stecken in dieser Datei?“ | Sicherheit; ohne eigenen Skill, `inhaltsprovenienz-review` ist archiviert |
+| „Erstelle aus meiner Datei eine Sharing-Kopie ohne GPS- oder unnötige Autor-Metadaten.“ | Sicherheit; ohne eigenen Skill, `metadaten-hygiene` ist archiviert |
 
 Die Tabelle ist keine vollständige Routingmatrix. Ein Auftrag kann mehrere Domänen berühren; trotzdem gilt: **so wenig Werkzeuge wie möglich, so viele wie nötig**.
 

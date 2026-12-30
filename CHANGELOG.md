@@ -6,6 +6,13 @@ Die Versionierung ist datumsbasiert. Eine Version beschreibt einen bewusst nutzb
 
 ## Unreleased
 
+### 35 weitere Skills archiviert (29.12.2026)
+
+- 35 Skills, die nur in einem der durchsuchten Projekte vorkommen, stehen im Katalog auf `retired`. Damit sind 82 Skills aktiv, 71 archiviert und 3 abgelöst. Es gilt dieselbe Regel wie am 28.12.2026: nichts gelöscht oder verschoben, alle Links bleiben gültig. Übersicht: [Skill-Streichliste](Dokumentation/Skill-Streichliste.md);
+- vorerst aktiv bleiben fünf `knowledge-*`-Skills und `database-query-review`. Sie werden vor allem in einem Projekt benutzt und zuerst mit den Fassungen dort abgeglichen;
+- Hinweise in Workflows, Handbüchern und Bereichsseiten sowie Vorlage und Suchauswahl nachgezogen;
+- vorhandene Evals bleiben unverändert. Zusätzlich zu den am 28.12.2026 genannten erwarten jetzt auch die Golden Tasks GT-12 und GT-18 sowie weitere Fälle in `rule-routing-cases.json` archivierte Skills; vor einem neuen Lauf anpassen.
+
 ### 36 Skills archiviert (28.12.2026)
 
 - 36 Skills, die in keinem der durchsuchten Projekte vorkommen, stehen im Katalog auf `retired`. **Nichts wurde gelöscht oder verschoben**, alle Links bleiben gültig. Welche es sind und warum: [Skill-Streichliste](Dokumentation/Skill-Streichliste.md);

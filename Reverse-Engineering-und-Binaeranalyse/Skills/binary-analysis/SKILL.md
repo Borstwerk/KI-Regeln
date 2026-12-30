@@ -1,9 +1,11 @@
 ---
 name: binary-analysis
-description: Verwenden, wenn bei bereits eingeordneten kompilierten Programmen ohne verlässlichen Quellcode konkretes Verhalten oder Versionsunterschiede anhand von Disassembly-, Decompiler-, IL-, Referenz- und Kontrollfluss-Evidence untersucht werden. Für bloße Formaterkennung zuerst binary-triage; nicht für Code-Review oder normale Bugdiagnose.
+description: Archiviert, nicht für neue Aufgaben wählen. Verwenden, wenn bei bereits eingeordneten kompilierten Programmen ohne verlässlichen Quellcode konkretes Verhalten oder Versionsunterschiede anhand von Disassembly-, Decompiler-, IL-, Referenz- und Kontrollfluss-Evidence untersucht werden. Für bloße Formaterkennung zuerst binary-triage; nicht für Code-Review oder normale Bugdiagnose.
 ---
 
 # Binary Analysis
+
+> **Archiviert am 29.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 Ziel: Eine konkrete Frage zu Verhalten, Schnittstellen, Pfaden oder Versionsänderungen eines kompilierten Artefakts **falsifizierbar** beantworten.
 

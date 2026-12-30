@@ -1,9 +1,11 @@
 ---
 name: ruecklagenplanung
-description: Plant oder prüft liquide Rücklagen für unerwartete Ausgaben, Einkommensausfälle und absehbare unregelmäßige Belastungen. Verwenden bei Notgroschen-, Liquiditätspuffer- oder Reservefragen; nicht für langfristige Renditeoptimierung oder Portfolioallokation.
+description: Archiviert, nicht für neue Aufgaben wählen. Plant oder prüft liquide Rücklagen für unerwartete Ausgaben, Einkommensausfälle und absehbare unregelmäßige Belastungen. Verwenden bei Notgroschen-, Liquiditätspuffer- oder Reservefragen; nicht für langfristige Renditeoptimierung oder Portfolioallokation.
 ---
 
 # Rücklagenplanung
+
+> **Archiviert am 29.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 Dieser Skill nutzt `../../Finanzplanung-Grundsaetze.md` und `../../Ruecklagen-und-Liquiditaet.md`.
 

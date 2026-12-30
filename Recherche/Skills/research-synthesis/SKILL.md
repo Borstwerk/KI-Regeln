@@ -1,9 +1,11 @@
 ---
 name: research-synthesis
-description: Führt mehrere Research-Funde zu einem strukturierten, entscheidungsrelevanten Wissensbild mit sichtbaren Fakten, Interpretationen, Konflikten und Unsicherheiten zusammen. Verwenden bei mehreren Quellen oder Teilfragen, wenn Findings nach Erkenntnis statt nach Quelle synthetisiert werden sollen.
+description: Archiviert, nicht für neue Aufgaben wählen. Führt mehrere Research-Funde zu einem strukturierten, entscheidungsrelevanten Wissensbild mit sichtbaren Fakten, Interpretationen, Konflikten und Unsicherheiten zusammen. Verwenden bei mehreren Quellen oder Teilfragen, wenn Findings nach Erkenntnis statt nach Quelle synthetisiert werden sollen.
 ---
 
 # Skill: research-synthesis
+
+> **Archiviert am 29.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Zweck
 

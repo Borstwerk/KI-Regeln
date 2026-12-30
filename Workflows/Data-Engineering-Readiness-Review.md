@@ -1,5 +1,7 @@
 # Workflow – Data Engineering Readiness Review
 
+> **Archiviert:** `data-engineering-review`. Nicht mehr wählen; wo der Text den Skill nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Ziel
 
 Vor Go-Live, größerem Cutover oder relevanter Änderung unabhängig prüfen, ob ein Datenfluss fachlich, technisch und betrieblich ausreichend belegt ist.

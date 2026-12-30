@@ -1,5 +1,7 @@
 # Finanzen
 
+> **Archiviert:** `finanzstatus-und-cashflow`, `ruecklagenplanung`, `schuldenstrategie`, `vermoegensprojektion`, `unternehmensanalyse`, `bewertungsanalyse`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 Dieser Bereich beschreibt allgemeine, tool- und jurisdiktionsneutrale Regeln für persönliche Finanzplanung, Vermögensentwicklung und sachliche Investmentanalyse.
 
 Er soll Entscheidungen nachvollziehbarer machen, nicht Rendite versprechen oder eine regulierte Beratung simulieren. Konkrete Steuern, Renten-/Sozialsysteme, Produktbedingungen, Marktpreise, Unternehmensdaten und Rechtsregeln bleiben aktuelle lokale beziehungsweise externe Sources of Truth.

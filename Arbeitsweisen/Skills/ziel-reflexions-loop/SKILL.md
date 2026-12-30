@@ -1,9 +1,11 @@
 ---
 name: ziel-reflexions-loop
-description: Verbindet Zielklärung, Hindernisanalyse, kleine Wenn-Dann-Pläne, reale Erfahrung und anschließende Anpassung zu einem wiederholbaren Lernloop.
+description: Archiviert, nicht für neue Aufgaben wählen. Verbindet Zielklärung, Hindernisanalyse, kleine Wenn-Dann-Pläne, reale Erfahrung und anschließende Anpassung zu einem wiederholbaren Lernloop.
 ---
 
 # Ziel-Reflexions-Loop
+
+> **Archiviert am 29.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `candidate`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 Dieser Skill nutzt `../../Zielarbeit-und-Umsetzung.md` und bei Bedarf `../../Reflexion-und-Selbstverbesserung.md`.
 

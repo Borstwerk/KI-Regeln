@@ -1,9 +1,11 @@
 ---
 name: data-engineering-review
-description: Auditiert Datenpipelines und analytische Datenprodukte unabhängig auf Source of Truth, Grain, Ingestion, Transformation, Quality, Contracts, Lineage, Orchestrierung, Replay, Publish, Lifecycle und Runtime-Evidence. Verwenden für größere Data-Engineering- oder Produktionsreife-Reviews. Nicht als Implementierungs-, DB-Tuning- oder produktiver Änderungsskill verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Auditiert Datenpipelines und analytische Datenprodukte unabhängig auf Source of Truth, Grain, Ingestion, Transformation, Quality, Contracts, Lineage, Orchestrierung, Replay, Publish, Lifecycle und Runtime-Evidence. Verwenden für größere Data-Engineering- oder Produktionsreife-Reviews. Nicht als Implementierungs-, DB-Tuning- oder produktiver Änderungsskill verwenden.
 ---
 
 # Data Engineering Review
+
+> **Archiviert am 29.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

@@ -1,9 +1,11 @@
 ---
 name: alert-design
-description: Entwirft oder prüft actionable Alerts aus Reliability-Zielen, realer Nutzer-/Systemwirkung, Signalbasis, Threshold-Begründung, Auswertungsfenster, Routing, Noise und Verifikation. Verwenden bei Paging-/Alerting-Fragen. Nicht zur Erfindung lokaler Severitymodelle, universeller Schwellen oder ungefragter produktiver Alertänderungen verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Entwirft oder prüft actionable Alerts aus Reliability-Zielen, realer Nutzer-/Systemwirkung, Signalbasis, Threshold-Begründung, Auswertungsfenster, Routing, Noise und Verifikation. Verwenden bei Paging-/Alerting-Fragen. Nicht zur Erfindung lokaler Severitymodelle, universeller Schwellen oder ungefragter produktiver Alertänderungen verwenden.
 ---
 
 # Alert Design
+
+> **Archiviert am 29.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

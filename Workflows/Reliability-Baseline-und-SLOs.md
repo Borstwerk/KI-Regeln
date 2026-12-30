@@ -1,5 +1,7 @@
 # Workflow – Reliability Baseline und SLOs
 
+> **Archiviert:** `slo-design`, `system-observability-design`, `alert-design`, `capacity-planning`, `reliability-review`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Ziel
 
 Für einen Service oder kritischen Flow erstmals eine belastbare Reliability-Baseline aus Zielen, Messbarkeit, Alerting und relevanten Capacity-/Dependency-Risiken aufbauen.

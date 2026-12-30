@@ -1,6 +1,6 @@
 # Schnittstellen und Verträge
 
-> **Archiviert:** `http-api-design`, `event-contract-design`, `interface-review`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+> **Archiviert:** `interface-design`, `http-api-design`, `event-contract-design`, `contract-change-review`, `interface-review`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Zweck
 

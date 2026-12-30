@@ -1,6 +1,6 @@
 # Requirements und Spezifikations-Engineering
 
-> **Archiviert:** `requirements-baseline`, `requirements-specification`, `requirements-traceability`, `requirements-change-analysis`, `requirements-validation`, `requirements-review`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+> **Archiviert:** `requirements-baseline`, `requirements-elicitation`, `requirements-specification`, `requirements-traceability`, `requirements-change-analysis`, `requirements-validation`, `requirements-review`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 Dieser Bereich beschreibt allgemeine, technologie- und methodenneutrale Arbeitsweisen, um Stakeholderbedarfe in belastbare, nachvollziehbare und verifizierbare Anforderungen zu überführen und über ihren Lebenszyklus zu pflegen.
 

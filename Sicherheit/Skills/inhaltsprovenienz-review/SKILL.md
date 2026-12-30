@@ -1,9 +1,11 @@
 ---
 name: inhaltsprovenienz-review
-description: Vorhandene Dateien oder Inhalte read-only auf sichtbare und maschinenlesbare Provenienzsignale, Metadaten, Content Credentials, ungewöhnliche Unicode-Artefakte und dokumentierte Herkunftshinweise prüfen. Verwenden wenn der Nutzer wissen will, welche Provenienz-, Generator-, Geräte- oder Bearbeitungshinweise in einer Datei stecken, ohne diese bereits zu entfernen oder zu verändern.
+description: Archiviert, nicht für neue Aufgaben wählen. Vorhandene Dateien oder Inhalte read-only auf sichtbare und maschinenlesbare Provenienzsignale, Metadaten, Content Credentials, ungewöhnliche Unicode-Artefakte und dokumentierte Herkunftshinweise prüfen. Verwenden wenn der Nutzer wissen will, welche Provenienz-, Generator-, Geräte- oder Bearbeitungshinweise in einer Datei stecken, ohne diese bereits zu entfernen oder zu verändern.
 ---
 
 # Inhaltsprovenienz-Review
+
+> **Archiviert am 29.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 Nutze die Regeln aus `../../Inhaltsprovenienz-und-Metadatenhygiene.md`.
 

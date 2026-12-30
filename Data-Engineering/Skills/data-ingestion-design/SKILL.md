@@ -1,9 +1,11 @@
 ---
 name: data-ingestion-design
-description: Entwirft oder prüft Ingestion aus Dateien, APIs, Snapshots, CDC oder Streams mit Identität, Änderungs-/Delete-Semantik, Cursor/Offsets, Ordering, Duplikaten, Late Data und Replay. Verwenden bei Source-Anbindung und Capture-Fragen. Nicht als Source-DB-Tuning-, Event-Contract- oder produktiver Offset-/Replay-Skill verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Entwirft oder prüft Ingestion aus Dateien, APIs, Snapshots, CDC oder Streams mit Identität, Änderungs-/Delete-Semantik, Cursor/Offsets, Ordering, Duplikaten, Late Data und Replay. Verwenden bei Source-Anbindung und Capture-Fragen. Nicht als Source-DB-Tuning-, Event-Contract- oder produktiver Offset-/Replay-Skill verwenden.
 ---
 
 # Data Ingestion Design
+
+> **Archiviert am 29.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

@@ -1,6 +1,6 @@
 # Workflow – Datenqualitätsstörung und Reconciliation
 
-> **Archiviert:** `data-transformation-design`. Nicht mehr wählen; wo der Text den Skill nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+> **Archiviert:** `data-quality-design`, `data-lineage-analysis`, `data-transformation-design`, `data-ingestion-design`, `data-contract-design`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

@@ -1,9 +1,11 @@
 ---
 name: slo-design
-description: Entwirft oder prüft messbare Reliability Objectives mit SLI-Spezifikation, Messimplementierung, SLO, Messfenster und optionalem Error Budget. Verwenden bei SLI-/SLO-/Error-Budget-Fragen oder wenn "zuverlässig genug" operationalisiert werden soll. Nicht zur Erfindung geschäftlicher Zielwerte, SLAs oder RTO/RPO verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Entwirft oder prüft messbare Reliability Objectives mit SLI-Spezifikation, Messimplementierung, SLO, Messfenster und optionalem Error Budget. Verwenden bei SLI-/SLO-/Error-Budget-Fragen oder wenn "zuverlässig genug" operationalisiert werden soll. Nicht zur Erfindung geschäftlicher Zielwerte, SLAs oder RTO/RPO verwenden.
 ---
 
 # SLO Design
+
+> **Archiviert am 29.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

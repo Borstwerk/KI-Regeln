@@ -1,9 +1,11 @@
 ---
 name: interface-design
-description: Entwirft oder präzisiert einen technologieübergreifenden Vertrag an einer bestehenden oder vorgesehenen Systemgrenze. Verwenden bei Consumer-/Provider-Fragen, Wahl von HTTP, GraphQL, RPC, Events oder Webhooks und beim Definieren der gemeinsamen Semantik. Nicht für große Systemzerlegung oder reine Implementierungsdetails verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Entwirft oder präzisiert einen technologieübergreifenden Vertrag an einer bestehenden oder vorgesehenen Systemgrenze. Verwenden bei Consumer-/Provider-Fragen, Wahl von HTTP, GraphQL, RPC, Events oder Webhooks und beim Definieren der gemeinsamen Semantik. Nicht für große Systemzerlegung oder reine Implementierungsdetails verwenden.
 ---
 
 # Interface Design
+
+> **Archiviert am 29.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

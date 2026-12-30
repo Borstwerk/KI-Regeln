@@ -1,9 +1,11 @@
 ---
 name: schuldenstrategie
-description: Vergleicht und priorisiert Strategien zur Rückzahlung oder Refinanzierung bestehender Schulden anhand von Kosten, Liquidität, Risiko, Vertragsbedingungen und Umsetzbarkeit. Verwenden bei Tilgungsreihenfolge, Sondertilgung oder Umschuldungsvergleich; nicht für Insolvenz-/Rechtsberatung oder automatische Finanzaktionen.
+description: Archiviert, nicht für neue Aufgaben wählen. Vergleicht und priorisiert Strategien zur Rückzahlung oder Refinanzierung bestehender Schulden anhand von Kosten, Liquidität, Risiko, Vertragsbedingungen und Umsetzbarkeit. Verwenden bei Tilgungsreihenfolge, Sondertilgung oder Umschuldungsvergleich; nicht für Insolvenz-/Rechtsberatung oder automatische Finanzaktionen.
 ---
 
 # Schuldenstrategie
+
+> **Archiviert am 29.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 Dieser Skill nutzt `../../Finanzplanung-Grundsaetze.md` und `../../Schulden-und-Rueckzahlung.md`.
 

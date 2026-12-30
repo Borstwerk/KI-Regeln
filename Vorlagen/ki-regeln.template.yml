@@ -15,8 +15,8 @@ rules:
 skills:
   # Arbeitsweisen
   # - Arbeitsweisen/Skills/reflektierender-dialog  # archiviert
-  # - Arbeitsweisen/Skills/entscheidungsunterstuetzung
-  # - Arbeitsweisen/Skills/ziel-reflexions-loop
+  # - Arbeitsweisen/Skills/entscheidungsunterstuetzung  # archiviert
+  # - Arbeitsweisen/Skills/ziel-reflexions-loop  # archiviert
 
   # Agentenarbeit
   # - Agentenarbeit/Skills/context-engineering
@@ -32,7 +32,7 @@ skills:
   # - Recherche/Skills/research-plan
   # - Recherche/Skills/deep-research
   # - Recherche/Skills/claim-verification
-  # - Recherche/Skills/research-synthesis
+  # - Recherche/Skills/research-synthesis  # archiviert
   # - Recherche/Skills/citation-audit
 
   # Wissensmanagement
@@ -45,41 +45,41 @@ skills:
   # - Wissensmanagement/Skills/knowledge-base-review
 
   # Schnittstellen und Verträge
-  # - Schnittstellen-und-Vertraege/Skills/interface-design
+  # - Schnittstellen-und-Vertraege/Skills/interface-design  # archiviert
   # - Schnittstellen-und-Vertraege/Skills/http-api-design  # archiviert
   # - Schnittstellen-und-Vertraege/Skills/event-contract-design  # archiviert
-  # - Schnittstellen-und-Vertraege/Skills/contract-change-review
+  # - Schnittstellen-und-Vertraege/Skills/contract-change-review  # archiviert
   # - Schnittstellen-und-Vertraege/Skills/interface-review  # archiviert
 
   # Infrastruktur und DevOps
   # - Infrastruktur-und-DevOps/Skills/infrastructure-as-code  # archiviert
   # - Infrastruktur-und-DevOps/Skills/infrastructure-change-review  # archiviert
-  # - Infrastruktur-und-DevOps/Skills/ci-pipeline-design
+  # - Infrastruktur-und-DevOps/Skills/ci-pipeline-design  # archiviert
   # - Infrastruktur-und-DevOps/Skills/container-build  # archiviert
   # - Infrastruktur-und-DevOps/Skills/deployment-strategy
   # - Infrastruktur-und-DevOps/Skills/gitops-design  # archiviert
   # - Infrastruktur-und-DevOps/Skills/infrastructure-review  # archiviert
 
   # Reliability und System-Observability
-  # - Reliability-und-System-Observability/Skills/slo-design
-  # - Reliability-und-System-Observability/Skills/system-observability-design
-  # - Reliability-und-System-Observability/Skills/alert-design
+  # - Reliability-und-System-Observability/Skills/slo-design  # archiviert
+  # - Reliability-und-System-Observability/Skills/system-observability-design  # archiviert
+  # - Reliability-und-System-Observability/Skills/alert-design  # archiviert
   # - Reliability-und-System-Observability/Skills/incident-response
-  # - Reliability-und-System-Observability/Skills/incident-postmortem
-  # - Reliability-und-System-Observability/Skills/capacity-planning
+  # - Reliability-und-System-Observability/Skills/incident-postmortem  # archiviert
+  # - Reliability-und-System-Observability/Skills/capacity-planning  # archiviert
   # - Reliability-und-System-Observability/Skills/resilience-experiment  # archiviert
-  # - Reliability-und-System-Observability/Skills/reliability-review
+  # - Reliability-und-System-Observability/Skills/reliability-review  # archiviert
 
   # Data Engineering
   # - Data-Engineering/Skills/data-pipeline-design  # archiviert
-  # - Data-Engineering/Skills/data-ingestion-design
+  # - Data-Engineering/Skills/data-ingestion-design  # archiviert
   # - Data-Engineering/Skills/data-transformation-design  # archiviert
   # - Data-Engineering/Skills/analytical-data-modeling  # archiviert
-  # - Data-Engineering/Skills/data-quality-design
-  # - Data-Engineering/Skills/data-contract-design
-  # - Data-Engineering/Skills/data-lineage-analysis
+  # - Data-Engineering/Skills/data-quality-design  # archiviert
+  # - Data-Engineering/Skills/data-contract-design  # archiviert
+  # - Data-Engineering/Skills/data-lineage-analysis  # archiviert
   # - Data-Engineering/Skills/data-orchestration-design  # archiviert
-  # - Data-Engineering/Skills/data-engineering-review
+  # - Data-Engineering/Skills/data-engineering-review  # archiviert
 
   # Software Architecture und System Design
   # - Software-Architecture-und-System-Design/Skills/architecture-baseline
@@ -87,12 +87,12 @@ skills:
   # - Software-Architecture-und-System-Design/Skills/architecture-decomposition  # archiviert
   # - Software-Architecture-und-System-Design/Skills/architecture-tradeoff-analysis
   # - Software-Architecture-und-System-Design/Skills/architecture-evolution
-  # - Software-Architecture-und-System-Design/Skills/architecture-conformance-review
+  # - Software-Architecture-und-System-Design/Skills/architecture-conformance-review  # archiviert
   # - Software-Architecture-und-System-Design/Skills/architecture-review  # archiviert
 
   # Requirements und Spezifikations-Engineering
   # - Requirements-und-Spezifikations-Engineering/Skills/requirements-baseline  # archiviert
-  # - Requirements-und-Spezifikations-Engineering/Skills/requirements-elicitation
+  # - Requirements-und-Spezifikations-Engineering/Skills/requirements-elicitation  # archiviert
   # - Requirements-und-Spezifikations-Engineering/Skills/requirements-specification  # archiviert
   # - Requirements-und-Spezifikations-Engineering/Skills/acceptance-criteria-design
   # - Requirements-und-Spezifikations-Engineering/Skills/requirements-traceability  # archiviert
@@ -150,13 +150,13 @@ skills:
   # - Programmieren/Skills/code-review
 
   # Datenbanken
-  # - Datenbanken/Skills/database-design
+  # - Datenbanken/Skills/database-design  # archiviert
   # - Datenbanken/Skills/database-query-review
-  # - Datenbanken/Skills/query-performance
+  # - Datenbanken/Skills/query-performance  # archiviert
   # - Datenbanken/Skills/schema-migration
   # - Datenbanken/Skills/transaction-review
-  # - Datenbanken/Skills/database-operations
-  # - Datenbanken/Skills/database-review
+  # - Datenbanken/Skills/database-operations  # archiviert
+  # - Datenbanken/Skills/database-review  # archiviert
 
   # Testing und QA
   # - Testing-und-QA/Skills/test-strategy
@@ -166,12 +166,12 @@ skills:
   # - Testing-und-QA/Skills/e2e-testing  # archiviert
   # - Testing-und-QA/Skills/flaky-test-diagnosis  # archiviert
   # - Testing-und-QA/Skills/failure-testing
-  # - Testing-und-QA/Skills/exploratory-testing
+  # - Testing-und-QA/Skills/exploratory-testing  # archiviert
   # - Testing-und-QA/Skills/test-suite-review
 
   # Skill Engineering / Governance
-  # - Skill-Engineering/Skills/skill-authoring
-  # - Skill-Engineering/Skills/skill-review
+  # - Skill-Engineering/Skills/skill-authoring  # archiviert
+  # - Skill-Engineering/Skills/skill-review  # archiviert
 
   # Sicherheit
   # - Sicherheit/Skills/skill-security-review

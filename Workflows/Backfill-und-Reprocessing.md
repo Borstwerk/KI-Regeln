@@ -1,6 +1,6 @@
 # Workflow – Backfill und Reprocessing
 
-> **Archiviert:** `data-transformation-design`, `data-orchestration-design`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+> **Archiviert:** `data-transformation-design`, `data-ingestion-design`, `data-lineage-analysis`, `data-quality-design`, `data-orchestration-design`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

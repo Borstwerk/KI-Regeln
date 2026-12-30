@@ -1,9 +1,11 @@
 ---
 name: entscheidungsunterstuetzung
-description: Strukturiert Entscheidungen so, dass Kriterien, Unsicherheiten, Alternativen und Gegenargumente sichtbar werden, ohne persönliche Wertentscheidungen an die KI auszulagern. Verwenden bei relevanten Entscheidungen mit mehreren Optionen, Kriterien oder Unsicherheiten.
+description: Archiviert, nicht für neue Aufgaben wählen. Strukturiert Entscheidungen so, dass Kriterien, Unsicherheiten, Alternativen und Gegenargumente sichtbar werden, ohne persönliche Wertentscheidungen an die KI auszulagern. Verwenden bei relevanten Entscheidungen mit mehreren Optionen, Kriterien oder Unsicherheiten.
 ---
 
 # Entscheidungsunterstützung
+
+> **Archiviert am 29.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `candidate`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 Dieser Skill nutzt `../../../Grundlagen/Vertrauen-und-Denkautonomie.md` und `../../../Grundlagen/Mensch-KI-Interaktion.md`.
 

@@ -1,6 +1,6 @@
 # Workflow: Requirements Change und Impact
 
-> **Archiviert:** `requirements-baseline`, `requirements-change-analysis`, `requirements-traceability`, `requirements-validation`, `requirements-specification`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+> **Archiviert:** `requirements-baseline`, `requirements-change-analysis`, `requirements-traceability`, `requirements-validation`, `requirements-elicitation`, `requirements-specification`, `contract-change-review`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

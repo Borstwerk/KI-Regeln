@@ -1,9 +1,11 @@
 ---
 name: unternehmensanalyse
-description: Analysiert ein Unternehmen anhand aktueller Primärquellen auf Geschäftsmodell, Economics, finanzielle Entwicklung, Wettbewerb, Risiken, Kapitalallokation und eine optional falsifizierbare Investmentthese. Verwenden bei "Analysiere Unternehmen X", Fundamentalanalyse oder Earnings-Update; nicht für reine Fair-Value-Berechnung, Produktvergleich oder automatische Buy/Hold/Sell-Entscheidungen.
+description: Archiviert, nicht für neue Aufgaben wählen. Analysiert ein Unternehmen anhand aktueller Primärquellen auf Geschäftsmodell, Economics, finanzielle Entwicklung, Wettbewerb, Risiken, Kapitalallokation und eine optional falsifizierbare Investmentthese. Verwenden bei "Analysiere Unternehmen X", Fundamentalanalyse oder Earnings-Update; nicht für reine Fair-Value-Berechnung, Produktvergleich oder automatische Buy/Hold/Sell-Entscheidungen.
 ---
 
 # Unternehmensanalyse
+
+> **Archiviert am 29.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 Dieser Skill nutzt `../../Finanzplanung-Grundsaetze.md` und `../../Unternehmensanalyse.md`.
 

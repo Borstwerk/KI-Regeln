@@ -1,9 +1,11 @@
 ---
 name: data-quality-design
-description: Entwirft oder prüft datenfachliche Quality- und Reconciliation-Evidence aus Consumerinvarianten, Contracts, Freshness, Completeness, Validity, Uniqueness und bekannten Failure Modes. Verwenden bei Data-Quality-, Freshness- oder Reconciliation-Fragen. Nicht zur Erfindung universeller Thresholds oder als allgemeiner Software-Testskill verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Entwirft oder prüft datenfachliche Quality- und Reconciliation-Evidence aus Consumerinvarianten, Contracts, Freshness, Completeness, Validity, Uniqueness und bekannten Failure Modes. Verwenden bei Data-Quality-, Freshness- oder Reconciliation-Fragen. Nicht zur Erfindung universeller Thresholds oder als allgemeiner Software-Testskill verwenden.
 ---
 
 # Data Quality Design
+
+> **Archiviert am 29.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

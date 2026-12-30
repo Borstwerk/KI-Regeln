@@ -1,9 +1,11 @@
 ---
 name: requirements-elicitation
-description: Gewinnt und klärt Stakeholderbedarfe, Ziele, Constraints, Scope und Requirement Candidates aus geeigneten Quellen mit fokussierten Interviews, Workshops, Dokument-/Systemanalyse oder anderen passenden Techniken. Verwenden bei neuen, unklaren oder widersprüchlichen Anforderungen. Nicht als Architektur-, Lösungsdesign- oder automatischer PRD-Generator verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Gewinnt und klärt Stakeholderbedarfe, Ziele, Constraints, Scope und Requirement Candidates aus geeigneten Quellen mit fokussierten Interviews, Workshops, Dokument-/Systemanalyse oder anderen passenden Techniken. Verwenden bei neuen, unklaren oder widersprüchlichen Anforderungen. Nicht als Architektur-, Lösungsdesign- oder automatischer PRD-Generator verwenden.
 ---
 
 # Requirements Elicitation
+
+> **Archiviert am 29.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

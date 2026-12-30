@@ -1,6 +1,6 @@
 # Software Architecture und System Design
 
-> **Archiviert:** `architecture-decomposition`, `architecture-review`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+> **Archiviert:** `architecture-decomposition`, `architecture-conformance-review`, `architecture-review`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 Dieser Bereich beschreibt allgemeine, technologie- und providerneutrale Arbeitsweisen für die strukturelle Gestaltung, Bewertung und evolutionäre Veränderung von Softwaresystemen.
 

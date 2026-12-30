@@ -1,5 +1,7 @@
 # Workflow – Wiederkehrende Aufgabe zum überprüfbaren Playbook
 
+> **Archiviert:** `skill-authoring`, `requirements-elicitation`, `skill-review`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Zweck und Abgrenzung
 
 Ein wiederholt benötigtes menschliches Vorgehen **gezielt erheben**,

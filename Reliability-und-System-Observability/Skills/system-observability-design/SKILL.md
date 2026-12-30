@@ -1,9 +1,11 @@
 ---
 name: system-observability-design
-description: Entwirft oder prüft die System-Observability eines laufenden Services aus kritischen Flows, Betriebsfragen, Health-Modell, benötigter Evidence, Signalquellen, Korrelation, Coverage und Blind Spots. Verwenden bei Monitoring-/Telemetry-/Instrumentation-Design. Nicht als OpenTelemetry-, Prometheus-, Grafana- oder Vendor-Konfigurationsskill verwenden.
+description: Archiviert, nicht für neue Aufgaben wählen. Entwirft oder prüft die System-Observability eines laufenden Services aus kritischen Flows, Betriebsfragen, Health-Modell, benötigter Evidence, Signalquellen, Korrelation, Coverage und Blind Spots. Verwenden bei Monitoring-/Telemetry-/Instrumentation-Design. Nicht als OpenTelemetry-, Prometheus-, Grafana- oder Vendor-Konfigurationsskill verwenden.
 ---
 
 # System Observability Design
+
+> **Archiviert am 29.12.2026.** Nicht für neue Aufgaben wählen. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. Bisheriger Status: `experimental`. [Was Archivieren heißt](../../../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

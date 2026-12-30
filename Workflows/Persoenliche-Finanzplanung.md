@@ -1,5 +1,7 @@
 # Workflow: Persönliche Finanzplanung
 
+> **Archiviert:** `finanzstatus-und-cashflow`, `ruecklagenplanung`, `schuldenstrategie`, `vermoegensprojektion`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Zweck
 
 Ein wiederholbarer Ablauf für persönliche Finanzplanung von der Ausgangslage bis zu Szenarien und optionaler Anlageanalyse, ohne aus Analyse automatisch Finanzaktionen abzuleiten.

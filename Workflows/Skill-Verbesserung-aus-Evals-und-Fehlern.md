@@ -1,5 +1,7 @@
 # Skill-Verbesserung aus Evals und Fehlern
 
+> **Archiviert:** `skill-authoring`, `skill-review`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
 ## Zweck
 
 Wiederkehrende Fehler, Eval-Funde oder belastbare Praxisbeobachtungen in kontrollierte Skillverbesserungen überführen, ohne aktive Skills autonom selbst zu verändern.

@@ -1,6 +1,6 @@
 # Skill-Handbuch – Skill Engineering und Sicherheit
 
-> **Archiviert:** `metadaten-hygiene`. Nicht mehr wählen; wo der Text den Skill nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+> **Archiviert:** `skill-authoring`, `skill-review`, `inhaltsprovenienz-review`, `metadaten-hygiene`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 Diese Ergänzung erklärt die Meta- und Security-Skills in verständlicher Form.
 

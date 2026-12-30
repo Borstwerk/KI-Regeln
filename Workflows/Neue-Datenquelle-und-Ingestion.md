@@ -1,6 +1,6 @@
 # Workflow – Neue Datenquelle und Ingestion
 
-> **Archiviert:** `data-orchestration-design`, `data-pipeline-design`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+> **Archiviert:** `data-ingestion-design`, `data-contract-design`, `data-quality-design`, `data-lineage-analysis`, `data-orchestration-design`, `data-pipeline-design`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 
