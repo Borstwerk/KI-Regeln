@@ -121,7 +121,9 @@ Skills werden archiviert, nicht gelöscht. Archiviert heißt `retired`:
 - **Verweise bleiben stehen.** Workflows, Handbücher und Bereichsseiten, die den Skill nennen, tragen oben einen Hinweis.
 - **Keine Pflicht zum Skill.** Nennt ein Workflow einen archivierten Skill als Schritt, bleibt der Schritt nötig; er wird ohne Skill bearbeitet.
 
-Zurückholen: Hinweise entfernen und im Katalog den bisherigen Status eintragen.
+Workflows werden genauso archiviert, sobald alle ihre Skills archiviert oder abgelöst sind: Hinweis oben in der Datei, Eintrag im `workflow-index.yml` unter `archived` statt `workflows`. Router und Suche lassen sie dann aus.
+
+Zurückholen: Hinweise entfernen und im Katalog den bisherigen Status eintragen, beim Workflow den Eintrag zurück nach `workflows` verschieben.
 
 ## Upstream ist nicht Lifecycle
 

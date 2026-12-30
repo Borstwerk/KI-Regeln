@@ -8,6 +8,11 @@
       "type": "array",
       "items": {"type": "string", "pattern": "^Workflows/.+\\.md$"},
       "uniqueItems": true
+    },
+    "archived": {
+      "type": "array",
+      "items": {"type": "string", "pattern": "^Workflows/.+\\.md$"},
+      "uniqueItems": true
     }
   },
   "additionalProperties": false

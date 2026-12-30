@@ -100,7 +100,7 @@ Eigene/autorisierte Datei gezielt für Privacy/Sharing bereinigen
 → metadaten-hygiene
 ```
 
-Bei kombiniertem Review + Clean ist `Workflows/Inhaltsprovenienz-und-Metadatenhygiene.md` der bevorzugte Ablauf.
+Der Ablauf für kombiniertes Review + Clean, `Workflows/Inhaltsprovenienz-und-Metadatenhygiene.md`, ist archiviert und dient nur noch zum Nachschlagen.
 
 ## Zusammenspiel
 

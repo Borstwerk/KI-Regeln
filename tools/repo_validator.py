@@ -206,7 +206,11 @@ def validate_workflows() -> int:
     validate_schema(data, ROOT / "Schemas/workflow-index.schema.json", "workflow-index.yml")
     if not isinstance(data, dict):
         return 0
-    indexed = set(data.get("workflows") or [])
+    active = set(data.get("workflows") or [])
+    archived = set(data.get("archived") or [])
+    for path in sorted(active & archived):
+        err("WORKFLOW_INDEX", f"workflow is both active and archived: {path}")
+    indexed = active | archived
     real = {
         str(path.relative_to(ROOT)).replace("\\", "/")
         for path in (ROOT / "Workflows").glob("*.md")
@@ -333,7 +337,10 @@ def validate_golden_tasks(by_id: dict[str, dict[str, Any]]) -> int:
         err("GOLDEN_SUITE", f"indexed task does not exist: {extra}")
 
     workflow_data = load_yaml(ROOT / "workflow-index.yml") or {}
-    indexed_workflows = set(workflow_data.get("workflows") or []) if isinstance(workflow_data, dict) else set()
+    # Recorded tasks may still name archived workflows.
+    indexed_workflows = {
+        path for key in ("workflows", "archived") for path in workflow_data.get(key) or []
+    } if isinstance(workflow_data, dict) else set()
     areas = {item.get("area") for item in by_id.values()}
     seen_ids: set[str] = set()
 

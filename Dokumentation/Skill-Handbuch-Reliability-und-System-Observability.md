@@ -172,7 +172,7 @@ Kein Verdict ist automatische Deploy-/Releasefreigabe.
 
 ### Reliability Baseline und SLOs
 
-`../Workflows/Reliability-Baseline-und-SLOs.md`
+`../Workflows/Reliability-Baseline-und-SLOs.md` (archiviert)
 
 ```text
 Requirements / Critical Journeys

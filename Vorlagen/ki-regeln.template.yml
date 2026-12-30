@@ -193,16 +193,16 @@ workflows:
   # - Workflows/Schnittstellenvertrag-Entwerfen-und-Aendern.md
   # - Workflows/Infrastruktur-Aenderung.md
   # - Workflows/Build-Deploy-und-Promotion.md
-  # - Workflows/Reliability-Baseline-und-SLOs.md
+  # - Workflows/Reliability-Baseline-und-SLOs.md  # archiviert
   # - Workflows/Produktionsincident.md
   # - Workflows/Post-Incident-Learning.md
   # - Workflows/Resilience-Game-Day.md
   # - Workflows/Operational-Readiness-Review.md
-  # - Workflows/Data-Pipeline-Baseline-und-Design.md
-  # - Workflows/Neue-Datenquelle-und-Ingestion.md
+  # - Workflows/Data-Pipeline-Baseline-und-Design.md  # archiviert
+  # - Workflows/Neue-Datenquelle-und-Ingestion.md  # archiviert
   # - Workflows/Datenqualitaetsstoerung-und-Reconciliation.md
-  # - Workflows/Backfill-und-Reprocessing.md
-  # - Workflows/Data-Engineering-Readiness-Review.md
+  # - Workflows/Backfill-und-Reprocessing.md  # archiviert
+  # - Workflows/Data-Engineering-Readiness-Review.md  # archiviert
   # - Workflows/Architektur-Baseline-und-Systemdesign.md
   # - Workflows/Architekturentscheidung-und-Tradeoff.md
   # - Workflows/Systemgrenze-und-Dekomposition.md
@@ -213,11 +213,11 @@ workflows:
   # - Workflows/Acceptance-Traceability-und-Handoff.md
   # - Workflows/Requirements-Change-und-Impact.md
   # - Workflows/Requirements-Readiness-Review.md
-  # - Workflows/Content-Praesenz-Baseline-und-Strategie.md
+  # - Workflows/Content-Praesenz-Baseline-und-Strategie.md  # archiviert
   # - Workflows/Editorialplan-und-Content-Produktion.md
-  # - Workflows/Cross-Platform-Adaption-und-Repurposing.md
-  # - Workflows/Community-Engagement-und-Eskalation.md
-  # - Workflows/Content-Performance-und-Readiness-Review.md
+  # - Workflows/Cross-Platform-Adaption-und-Repurposing.md  # archiviert
+  # - Workflows/Community-Engagement-und-Eskalation.md  # archiviert
+  # - Workflows/Content-Performance-und-Readiness-Review.md  # archiviert
 
 quality_policy:
   minimum_maturity: "<project-decision>"

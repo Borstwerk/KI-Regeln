@@ -25,7 +25,7 @@ Nicht automatisch zuständig für:
 | „Welche Analyse-Rechte benötigt ein neuer MCP-Server?“ | `tool-permission-review` + allgemeine MCP-Admission, nur bei eigenständiger Rechtescope-Frage |
 | „Wie unterscheiden sich zwei Binärversionen?“ | `binary-analysis` mit unabhängiger Diff-Evidence; kein neuer Spezialskill ohne separate Eval-Evidence |
 
-Workflow `../Workflows/Binaerdatei-verstehen.md` benutzen, wenn Triage, Untersuchung, Verifikation und Bericht als zusammenhängender Prozess gebraucht werden. Bei klar begrenzter Einzelfrage genügt der passende Skill.
+Der Workflow `../Workflows/Binaerdatei-verstehen.md` mit Triage, Untersuchung, Verifikation und Bericht ist archiviert und dient nur noch zum Nachschlagen.
 
 ## Fachliche Grundlagen
 

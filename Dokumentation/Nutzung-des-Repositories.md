@@ -1,6 +1,6 @@
 # Nutzung des Repositories
 
-> **Hinweis:** Dieser Text nennt auch archivierte Skills (im [Katalog](../skill-catalog.yml) `retired`). Diese nicht mehr wählen und den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+> **Hinweis:** Dieser Text nennt auch archivierte Skills (im [Katalog](../skill-catalog.yml) `retired`) und Workflows (im [Workflow-Index](../workflow-index.yml) unter `archived`). Diese nicht mehr wählen und den Schritt ohne sie bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Zweck
 

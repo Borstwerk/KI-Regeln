@@ -46,7 +46,6 @@ Der verbindliche Beitrags- und Reviewweg steht in [CONTRIBUTING.md](../CONTRIBUT
 - `Bestehende-Website-Review.md`
 - `Software-Feature.md`
 - `Bugdiagnose.md`
-- `Binaerdatei-verstehen.md`
 - `Bildserie.md`
 - `Datenbank-Aenderung.md`
 - `Teststrategie-und-QA.md`
@@ -56,16 +55,11 @@ Der verbindliche Beitrags- und Reviewweg steht in [CONTRIBUTING.md](../CONTRIBUT
 - `Schnittstellenvertrag-Entwerfen-und-Aendern.md`
 - `Infrastruktur-Aenderung.md`
 - `Build-Deploy-und-Promotion.md`
-- `Reliability-Baseline-und-SLOs.md`
 - `Produktionsincident.md`
 - `Post-Incident-Learning.md`
 - `Resilience-Game-Day.md`
 - `Operational-Readiness-Review.md`
-- `Data-Pipeline-Baseline-und-Design.md`
-- `Neue-Datenquelle-und-Ingestion.md`
 - `Datenqualitaetsstoerung-und-Reconciliation.md`
-- `Backfill-und-Reprocessing.md`
-- `Data-Engineering-Readiness-Review.md`
 - `Architektur-Baseline-und-Systemdesign.md`
 - `Architekturentscheidung-und-Tradeoff.md`
 - `Systemgrenze-und-Dekomposition.md`
@@ -76,11 +70,23 @@ Der verbindliche Beitrags- und Reviewweg steht in [CONTRIBUTING.md](../CONTRIBUT
 - `Acceptance-Traceability-und-Handoff.md`
 - `Requirements-Change-und-Impact.md`
 - `Requirements-Readiness-Review.md`
-- `Content-Praesenz-Baseline-und-Strategie.md`
 - `Editorialplan-und-Content-Produktion.md`
-- `Cross-Platform-Adaption-und-Repurposing.md`
+
+## Archiviert
+
+Nur zum Nachschlagen, nicht mehr wählen. [Was Archivieren heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+
+- `Backfill-und-Reprocessing.md`
+- `Binaerdatei-verstehen.md`
 - `Community-Engagement-und-Eskalation.md`
 - `Content-Performance-und-Readiness-Review.md`
+- `Content-Praesenz-Baseline-und-Strategie.md`
+- `Cross-Platform-Adaption-und-Repurposing.md`
+- `Data-Engineering-Readiness-Review.md`
+- `Data-Pipeline-Baseline-und-Design.md`
+- `Inhaltsprovenienz-und-Metadatenhygiene.md`
+- `Neue-Datenquelle-und-Ingestion.md`
+- `Reliability-Baseline-und-SLOs.md`
 
 ## Workflow-Handoff
 

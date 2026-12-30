@@ -6,6 +6,12 @@ Die Versionierung ist datumsbasiert. Eine Version beschreibt einen bewusst nutzb
 
 ## Unreleased
 
+### 11 Workflows archiviert (30.12.2026)
+
+- elf Workflows, deren Skills alle archiviert oder abgelöst sind, stehen im `workflow-index.yml` jetzt unter `archived`; 39 Workflows bleiben aktiv. Dateien und Texte bleiben am selben Ort, Links gültig. Liste: [Workflows](Workflows/README.md#archiviert);
+- Schema und `repo_validator.py` kennen `archived` und melden Workflows, die in beiden Listen oder in keiner stehen. Golden Tasks dürfen archivierte Workflows weiter nennen, damit alte Läufe vergleichbar bleiben;
+- `AGENTS.md`, Master-Router, Handbücher und Vorlage nachgezogen.
+
 ### 35 weitere Skills archiviert (29.12.2026)
 
 - 35 Skills, die nur in einem der durchsuchten Projekte vorkommen, stehen im Katalog auf `retired`. Damit sind 82 Skills aktiv, 71 archiviert und 3 abgelöst. Es gilt dieselbe Regel wie am 28.12.2026: nichts gelöscht oder verschoben, alle Links bleiben gültig. Übersicht: [Skill-Streichliste](Dokumentation/Skill-Streichliste.md);

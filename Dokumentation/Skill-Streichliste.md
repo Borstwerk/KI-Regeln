@@ -1,6 +1,6 @@
 # Skill-Streichliste
 
-**Stand:** 28.12.2026 · **Status:** Es wird **archiviert, nicht gelöscht**, und die Links bleiben gültig. Umgesetzt sind 71 Archivierungen (36 Skills, die kein durchsuchtes Projekt nennt, und 35, die nur eines nennt) und drei Zusammenlegungen. Alles andere ist noch ein Vorschlag.
+**Stand:** 30.12.2026 · **Status:** Es wird **archiviert, nicht gelöscht**, und die Links bleiben gültig. Umgesetzt sind 71 Archivierungen (36 Skills, die kein durchsuchtes Projekt nennt, und 35, die nur eines nennt), drei Zusammenlegungen und elf archivierte Workflows. Alles andere ist noch ein Vorschlag.
 
 Das Repository entstand, als Modelle noch mehr Anleitung brauchten. Diese Liste schlägt für jeden der 156 Skills vor, was mit ihm geschehen soll.
 
@@ -404,8 +404,9 @@ Erledigt:
 
 - Die 36 nirgends genannten und 35 nur in einem Projekt genannte Skills sind archiviert, Suche, Handbücher und Workflows angepasst.
 - `how-to`, `source-evaluation` und `task-graph` sind in anderen Skills aufgegangen ([PR 123](https://github.com/Borstwerk/KI-Regeln/pull/123)). Ihr bisheriger Text steht weiter in der jeweiligen Datei.
+- Elf Workflows, deren Skills alle archiviert oder abgelöst sind, sind ebenfalls archiviert.
 
 Offen:
 
 1. **Je ein Bereich pro Änderung.** Kern übernehmen, dann den alten Skill als abgelöst kennzeichnen und seinen Text stehen lassen.
-2. **Workflows mitziehen.** Mindestens 47 von 51 Workflow-Dateien nennen einen Skill, der nicht bleiben soll. Workflows, die fast nur aus archivierten Skills bestehen, danach einzeln entscheiden.
+2. **Workflows mitziehen.** Mindestens 36 der 39 aktiven Workflows nennen einen Skill, der nicht bleiben soll. Nennt einer nur noch archivierte oder abgelöste Skills, wird er auch archiviert.

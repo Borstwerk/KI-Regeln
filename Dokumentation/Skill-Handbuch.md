@@ -175,7 +175,7 @@ Für Bereiche ohne eigenes Spezialhandbuch ist `Skill-Katalog.md` der menschlich
 
 ## Workflow oder Skill?
 
-- **Workflow** wählen, wenn der Auftrag mehrere klar aufeinanderfolgende Arbeitsphasen verbindet. Vorhandene Workflows ausschließlich aus `../workflow-index.yml` beziehen.
+- **Workflow** wählen, wenn der Auftrag mehrere klar aufeinanderfolgende Arbeitsphasen verbindet. Vorhandene Workflows ausschließlich aus `../workflow-index.yml` beziehen, ohne die Einträge unter `archived`.
 - **Skill** wählen, wenn eine klar begrenzte Fähigkeit genügt.
 - **Mehrere Skills** nur dann kombinieren, wenn jeder Skill einen notwendigen Teil des Auftrags abdeckt. `related` ist ein Hinweis, kein Ladebefehl.
 - **Keinen Skill** erzwingen, wenn der Auftrag mit allgemeinen Regeln zuverlässig direkt bearbeitet werden kann.

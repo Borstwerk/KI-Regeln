@@ -1,6 +1,6 @@
 # Workflow – Reliability Baseline und SLOs
 
-> **Archiviert:** `slo-design`, `system-observability-design`, `alert-design`, `capacity-planning`, `reliability-review`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+> **Archiviert am 30.12.2026.** Nicht für neue Aufgaben wählen; die Skills dieses Ablaufs sind archiviert oder abgelöst. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. [Was Archivieren heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 

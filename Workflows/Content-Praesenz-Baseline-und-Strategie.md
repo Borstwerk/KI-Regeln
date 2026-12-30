@@ -1,6 +1,6 @@
 # Workflow: Content-Präsenz Baseline und Strategie
 
-> **Archiviert:** `content-presence-baseline`, `social-content-strategy`, `content-presence-review`. Nicht mehr wählen; wo der Text einen davon nennt, den Schritt ohne Skill bearbeiten. [Was das heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
+> **Archiviert am 30.12.2026.** Nicht für neue Aufgaben wählen; die Skills dieses Ablaufs sind archiviert oder abgelöst. Der Text bleibt zum Nachschlagen stehen, Links hierher bleiben gültig. [Was Archivieren heißt](../Skill-Engineering/Skill-Lifecycle-und-Deprecation.md#archivieren)
 
 ## Ziel
 
